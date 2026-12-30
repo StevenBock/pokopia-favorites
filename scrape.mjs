@@ -52,6 +52,7 @@ const favIndex = await get(`${BASE}/favorites.shtml`)
 const categories = [...favIndex.matchAll(/\/pokemonpokopia\/favorites\/(\w+)\.shtml"><u>([^<]+)<\/u>/g)]
   .map(m => ({ slug: m[1], name: ent(m[2]) }))
 const seen = new Set(); const cats = categories.filter(c => !seen.has(c.slug) && seen.add(c.slug))
+const catName = new Map(cats.map(c => [c.slug, c.name]))
 console.log(`categories: ${cats.length}`)
 
 // 2. each category page -> items (with category) + pokemon slugs
@@ -88,7 +89,8 @@ await pool(list, 6, async (p) => {
   const seg = html.slice(s0, end > s0 ? end : s0 + 2000)
   const hab = seg.match(/\/pokedex\/idealhabitat\/(\w+)\.shtml"><u>([^<]+)</)
   p.habitat = hab ? ent(hab[2]) : null
-  p.favorites = [...seg.matchAll(/\/pokemonpokopia\/favorites\/\w+\.shtml"><u>([^<]+)<\/u>/g)].map(m => ent(m[1]))
+  // resolve by slug: dex pages vary the capitalization ("Group activities"), which would not match the item categories
+  p.favorites = [...seg.matchAll(/\/pokemonpokopia\/favorites\/(\w+)\.shtml"><u>([^<]+)<\/u>/g)].map(m => catName.get(m[1]) || ent(m[2]))
   const fl = seg.match(/flavors\.shtml"><u>([^<]+)<\/u>/)
   p.flavor = fl ? ent(fl[1]).replace(/ flavors?$/i, '') : null
   // "Habitats & Locations" section = the in-game spots this Pokémon spawns at
@@ -111,7 +113,7 @@ const outItems = [...items.values()].sort((a, b) => a.name.localeCompare(b.name)
 const habNames = new Map()
 for (const p of outPokemon) for (const s of p.spawns) if (!habNames.has(s.slug)) habNames.set(s.slug, s.name)
 const habitats = {}
-const find = {}   // pokemonSlug -> { locations, rarity, time, weather } from "Available Pokémon" cells
+const avail = {}  // habitatSlug -> pokemonSlug -> { locations, rarity, time, weather } from "Available Pokémon" cells
 await pool([...habNames.keys()], 6, async (slug) => {
   const html = await get(`${BASE}/habitatdex/${slug}.shtml`)
   if (!html) return
@@ -145,13 +147,22 @@ await pool([...habNames.keys()], 6, async (slug) => {
       const words = s => [...(s || '').matchAll(/<br \/>\s*([A-Za-z]+)/g)].map(y => y[1])
       return { time: words(tds[0]), weather: words(tds[1]) }
     })
-    for (let i = 0; i < names.length; i++) if (!find[names[i]]) find[names[i]] = {
+    const here = avail[slug] = {}
+    for (let i = 0; i < names.length; i++) if (!here[names[i]]) here[names[i]] = {
       locations: locs[i] || [], rarity: rars[i] || '',
       time: tws[i] ? tws[i].time : [], weather: tws[i] ? tws[i].weather : []
     }
   }
 })
-for (const p of outPokemon) if (find[p.slug]) p.find = find[p.slug]
+// combine every habitat a Pokémon appears in: all its locations/times/weather, and its easiest rarity
+for (const p of outPokemon) {
+  const slugs = new Set([...p.spawns.map(s => s.slug), ...habNames.keys()])
+  const recs = [...slugs].map(h => avail[h]?.[p.slug]).filter(Boolean)
+  if (!recs.length) continue
+  const all = k => [...new Set(recs.map(r => r[k]).sort((a, b) => b.length - a.length).flat())]
+  const rarity = ['Common', 'Rare', 'Very Rare'].find(x => recs.some(r => r.rarity === x)) || recs[0].rarity
+  p.find = { locations: all('locations'), rarity, time: all('time'), weather: all('weather') }
+}
 
 // cooking meals -> recipes (Picture | Name | Description | PP | Main + Secondary ingredients | Specialty)
 const recipes = []
@@ -208,4 +219,4 @@ for (const r of refs) { const info = uniq.get(r.url); r.obj.icon = info.ok ? inf
 
 await writeFile(new URL('./data.json', import.meta.url),
   JSON.stringify({ scrapedAt: new Date().toISOString(), source: 'serebii.net', pokemon: outPokemon, items: outItems, habitats, recipes }, null, 2))
-console.log(`wrote data.json: ${outPokemon.length} pokemon, ${outItems.length} items, ${Object.keys(habitats).length} habitats, ${Object.keys(find).length} find-records, ${recipes.length} recipes`)
+console.log(`wrote data.json: ${outPokemon.length} pokemon, ${outItems.length} items, ${Object.keys(habitats).length} habitats, ${outPokemon.filter(p => p.find).length} find-records, ${recipes.length} recipes`)

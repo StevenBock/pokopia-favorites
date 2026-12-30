@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-01T22:47:02.182Z",
+  "scrapedAt": "2026-12-30T22:49:39.908Z",
   "source": "serebii.net",
   "pokemon": [
     {
@@ -262,7 +262,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -413,6 +413,138 @@
       }
     },
     {
+      "id": 10,
+      "name": "Caterpie",
+      "slug": "caterpie",
+      "icon": "assets/pokemon/010.png",
+      "habitat": "Bright",
+      "favorites": [
+        "Lots of nature",
+        "Wooden stuff",
+        "Watching stuff",
+        "Lots of dirt",
+        "Looks like food"
+      ],
+      "flavor": "Dry",
+      "spawns": [
+        {
+          "slug": "stylishflowerbed",
+          "name": "Stylish flower bed"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Common",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "name": "Metapod",
+      "slug": "metapod",
+      "icon": "assets/pokemon/011.png",
+      "habitat": "Bright",
+      "favorites": [
+        "Lots of nature",
+        "Wooden stuff",
+        "Watching stuff",
+        "Wobbly stuff",
+        "Blocky stuff"
+      ],
+      "flavor": "Bitter",
+      "spawns": [
+        {
+          "slug": "tree-shadedstylishflowerbed",
+          "name": "Tree-shaded stylish flower bed"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Common",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "name": "Butterfree",
+      "slug": "butterfree",
+      "icon": "assets/pokemon/012.png",
+      "habitat": "Bright",
+      "favorites": [
+        "Lots of nature",
+        "Wooden stuff",
+        "Pretty flowers",
+        "Cute stuff",
+        "Colorful stuff"
+      ],
+      "flavor": "Sour",
+      "spawns": [
+        {
+          "slug": "floweryconcert",
+          "name": "Flowery concert"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Rare",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
       "id": 16,
       "name": "Pidgey",
       "slug": "pidgey",
@@ -449,7 +581,8 @@
         "time": [
           "Morning",
           "Day",
-          "Evening"
+          "Evening",
+          "Night"
         ],
         "weather": [
           "Sun",
@@ -807,7 +940,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
         "time": [
           "Night"
         ],
@@ -894,7 +1027,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -1470,7 +1603,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -1740,7 +1873,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -1873,7 +2006,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -1975,7 +2108,7 @@
           "Sparkling Skylands",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -2198,7 +2331,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -2245,7 +2378,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -2464,7 +2597,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -2554,7 +2687,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -2598,6 +2731,94 @@
           "Cloud Island"
         ],
         "rarity": "Common",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
+      "id": 84,
+      "name": "Doduo",
+      "slug": "doduo",
+      "icon": "assets/pokemon/084.png",
+      "habitat": "Warm",
+      "favorites": [
+        "Soft stuff",
+        "Nice breezes",
+        "Group Activities",
+        "Round stuff",
+        "Rides"
+      ],
+      "flavor": "Sour",
+      "spawns": [
+        {
+          "slug": "balloonartdisplay",
+          "name": "Balloon art display"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Common",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
+      "id": 85,
+      "name": "Dodrio",
+      "slug": "dodrio",
+      "icon": "assets/pokemon/085.png",
+      "habitat": "Warm",
+      "favorites": [
+        "Soft stuff",
+        "Nice breezes",
+        "Group Activities",
+        "Round stuff",
+        "Gatherings"
+      ],
+      "flavor": "Spicy",
+      "spawns": [
+        {
+          "slug": "accessoryexhibition",
+          "name": "Accessory exhibition"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -2862,7 +3083,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Night"
         ],
@@ -3036,7 +3257,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -3130,7 +3351,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -3384,7 +3605,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -3464,11 +3685,11 @@
       "icon": "assets/pokemon/116.png",
       "habitat": "Humid",
       "favorites": [
-        "Lots of Water",
+        "Lots of water",
         "Slender objects",
         "Spinning stuff",
         "Play spaces",
-        "Group activities"
+        "Group Activities"
       ],
       "flavor": "Sweet",
       "spawns": [
@@ -3721,7 +3942,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -3925,12 +4146,7 @@
       ],
       "find": {
         "locations": [
-          "Withered Wastelands",
-          "Bleak Beach",
-          "Rocky Ridges",
-          "Sparkling Skylands",
-          "Palette Town",
-          "Cloud Island"
+          "Bleak Beach"
         ],
         "rarity": "Common",
         "time": [
@@ -4352,7 +4568,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -4588,7 +4804,7 @@
         "Lots of water",
         "Sharp stuff",
         "Play spaces",
-        "Group activities",
+        "Group Activities",
         "Wobbly stuff"
       ],
       "flavor": "Spicy",
@@ -4712,7 +4928,7 @@
           "Cloud Island",
           "Bubbly Basin"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -4809,6 +5025,9 @@
         ],
         "rarity": "Rare",
         "time": [
+          "Morning",
+          "Day",
+          "Evening",
           "Night"
         ],
         "weather": [
@@ -4937,7 +5156,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
         "time": [
           "Night"
         ],
@@ -5191,7 +5410,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -5238,7 +5457,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -5371,7 +5590,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -5459,7 +5678,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -5510,7 +5729,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -5600,7 +5819,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -5647,7 +5866,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -5859,7 +6078,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -6004,6 +6223,88 @@
       }
     },
     {
+      "id": 209,
+      "name": "Snubbull",
+      "slug": "snubbull",
+      "icon": "assets/pokemon/209.png",
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Colorful stuff",
+        "Fabric",
+        "Containers",
+        "Play spaces"
+      ],
+      "flavor": "Spicy",
+      "spawns": [
+        {
+          "slug": "readyfornight-night",
+          "name": "Ready for night-night"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands"
+        ],
+        "rarity": "Common",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
+      "id": 210,
+      "name": "Granbull",
+      "slug": "granbull",
+      "icon": "assets/pokemon/210.png",
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Colorful stuff",
+        "Fabric",
+        "Containers",
+        "Looks like food"
+      ],
+      "flavor": "Spicy",
+      "spawns": [
+        {
+          "slug": "breezyrelaxationzone",
+          "name": "Breezy relaxation zone"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Rare",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
       "id": 212,
       "name": "Scizor",
       "slug": "scizor",
@@ -6134,6 +6435,50 @@
       }
     },
     {
+      "id": 225,
+      "name": "Delibird",
+      "slug": "delibird",
+      "icon": "assets/pokemon/225.png",
+      "habitat": "Cool",
+      "favorites": [
+        "Lots of water",
+        "Nice breezes",
+        "Shiny stuff",
+        "Looks like food",
+        "Group Activities"
+      ],
+      "flavor": "Sour",
+      "spawns": [
+        {
+          "slug": "presentdelivery",
+          "name": "Present delivery"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Common",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
       "id": 230,
       "name": "Kingdra",
       "slug": "kingdra",
@@ -6167,7 +6512,7 @@
           "Cloud Island",
           "Bubbly Basin"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -6645,7 +6990,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -6771,7 +7116,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -6818,7 +7163,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -6914,7 +7259,7 @@
           "Cloud Island",
           "Bubbly Basin"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -6962,7 +7307,7 @@
           "Cloud Island",
           "Bubbly Basin"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -7060,7 +7405,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -7285,7 +7630,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -7474,6 +7819,94 @@
           "Cloud Island"
         ],
         "rarity": "Common",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
+      "id": 300,
+      "name": "Skitty",
+      "slug": "skitty",
+      "icon": "assets/pokemon/300.png",
+      "habitat": "Bright",
+      "favorites": [
+        "Soft stuff",
+        "Cute stuff",
+        "Wobbly stuff",
+        "Spinning stuff",
+        "Noisy stuff"
+      ],
+      "flavor": "Sour",
+      "spawns": [
+        {
+          "slug": "heartphotospot",
+          "name": "Heart photo spot"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Common",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
+      "id": 301,
+      "name": "Delcatty",
+      "slug": "delcatty",
+      "icon": "assets/pokemon/301.png",
+      "habitat": "Bright",
+      "favorites": [
+        "Soft stuff",
+        "Cute stuff",
+        "Cleanliness",
+        "Looks like food",
+        "Watching stuff"
+      ],
+      "flavor": "Dry",
+      "spawns": [
+        {
+          "slug": "fluffyplaytime",
+          "name": "Fluffy playtime"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -7834,7 +8267,7 @@
         "Sharp stuff",
         "Exercise",
         "Ocean vibes",
-        "Group activities"
+        "Group Activities"
       ],
       "flavor": "Spicy",
       "spawns": [
@@ -8449,7 +8882,7 @@
         "Shiny stuff",
         "Glass stuff",
         "Lots of nature",
-        "Group activities"
+        "Group Activities"
       ],
       "flavor": "Sweet",
       "spawns": [
@@ -8659,7 +9092,7 @@
         "Lots of water",
         "Cute stuff",
         "Healing",
-        "Group activities",
+        "Group Activities",
         "Play spaces"
       ],
       "flavor": "Sweet",
@@ -8836,6 +9269,132 @@
       }
     },
     {
+      "id": 387,
+      "name": "Turtwig",
+      "slug": "turtwig",
+      "icon": "assets/pokemon/387.png",
+      "habitat": "Humid",
+      "favorites": [
+        "Lots of nature",
+        "Wooden stuff",
+        "Lots of dirt",
+        "Lots of water",
+        "Stone stuff"
+      ],
+      "flavor": "Dry",
+      "spawns": [
+        {
+          "slug": "stylishflowerbed",
+          "name": "Stylish flower bed"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands"
+        ],
+        "rarity": "Common",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
+      "id": 388,
+      "name": "Grotle",
+      "slug": "grotle",
+      "icon": "assets/pokemon/388.png",
+      "habitat": "Humid",
+      "favorites": [
+        "Lots of nature",
+        "Wooden stuff",
+        "Lots of dirt",
+        "Lots of water",
+        "Stone stuff"
+      ],
+      "flavor": "Bitter",
+      "spawns": [
+        {
+          "slug": "hydratedstylishflowers",
+          "name": "Hydrated stylish flowers"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Common",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
+      "id": 389,
+      "name": "Torterra",
+      "slug": "torterra",
+      "icon": "assets/pokemon/389.png",
+      "habitat": "Humid",
+      "favorites": [
+        "Lots of nature",
+        "Wooden stuff",
+        "Lots of dirt",
+        "Lots of water",
+        "Construction"
+      ],
+      "flavor": "Dry",
+      "spawns": [
+        {
+          "slug": "wabi-sabizone",
+          "name": "Wabi-sabi zone"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Rare",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
       "id": 393,
       "name": "Piplup",
       "slug": "piplup",
@@ -8857,12 +9416,7 @@
       ],
       "find": {
         "locations": [
-          "Withered Wastelands",
-          "Bleak Beach",
-          "Rocky Ridges",
-          "Sparkling Skylands",
-          "Palette Town",
-          "Cloud Island"
+          "Bleak Beach"
         ],
         "rarity": "Common",
         "time": [
@@ -8958,7 +9512,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -9050,7 +9604,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -9333,7 +9887,7 @@
         "Soft stuff",
         "Spinning stuff",
         "Play spaces",
-        "Group activities"
+        "Group Activities"
       ],
       "flavor": "Dry",
       "spawns": [
@@ -9356,7 +9910,7 @@
           "Cloud Island",
           "Bubbly Basin"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -9712,7 +10266,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
         "time": [
           "Night"
         ],
@@ -9758,9 +10312,7 @@
         ],
         "rarity": "Rare",
         "time": [
-          "Morning",
-          "Day",
-          "Evening"
+          "Night"
         ],
         "weather": [
           "Sun",
@@ -9981,7 +10533,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -10119,7 +10671,7 @@
           "Cloud Island",
           "Bubbly Basin"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -10144,7 +10696,7 @@
         "Colorful stuff",
         "Shiny stuff",
         "Glass stuff",
-        "Group activities"
+        "Group Activities"
       ],
       "flavor": "Dry",
       "spawns": [
@@ -10214,7 +10766,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -10620,6 +11172,22 @@
       }
     },
     {
+      "id": 488,
+      "name": "Cresselia",
+      "slug": "cresselia",
+      "icon": "assets/pokemon/488.png",
+      "habitat": "Dark",
+      "favorites": [
+        "Strange stuff",
+        "Shiny stuff",
+        "Glass stuff",
+        "Letters and words",
+        "Symbols"
+      ],
+      "flavor": "Dry",
+      "spawns": []
+    },
+    {
       "id": 489,
       "name": "Phione",
       "slug": "phione",
@@ -10770,7 +11338,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -10989,7 +11557,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -11047,6 +11615,94 @@
       }
     },
     {
+      "id": 548,
+      "name": "Petilil",
+      "slug": "petilil",
+      "icon": "assets/pokemon/548.png",
+      "habitat": "Humid",
+      "favorites": [
+        "Lots of nature",
+        "Pretty flowers",
+        "Lots of dirt",
+        "Lots of water",
+        "Round stuff"
+      ],
+      "flavor": "Sweet",
+      "spawns": [
+        {
+          "slug": "squeezy-horntraintracks",
+          "name": "Squeezy-horn train tracks"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Common",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
+      "id": 549,
+      "name": "Lilligant",
+      "slug": "lilligant",
+      "icon": "assets/pokemon/549.png",
+      "habitat": "Humid",
+      "favorites": [
+        "Lots of nature",
+        "Pretty flowers",
+        "Lots of dirt",
+        "Luxury",
+        "Cleanliness"
+      ],
+      "flavor": "Sour",
+      "spawns": [
+        {
+          "slug": "fittingroomandclothes",
+          "name": "Fitting room and clothes"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Rare",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
       "id": 568,
       "name": "Trubbish",
       "slug": "trubbish",
@@ -11068,12 +11724,7 @@
       ],
       "find": {
         "locations": [
-          "Withered Wastelands",
-          "Bleak Beach",
-          "Rocky Ridges",
-          "Sparkling Skylands",
-          "Palette Town",
-          "Cloud Island"
+          "Bleak Beach"
         ],
         "rarity": "Common",
         "time": [
@@ -11620,7 +12271,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Rare",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -11930,7 +12581,133 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
+      "id": 653,
+      "name": "Fennekin",
+      "slug": "fennekin",
+      "icon": "assets/pokemon/653.png",
+      "habitat": "Warm",
+      "favorites": [
+        "Lots of fire",
+        "Cute stuff",
+        "Slender objects",
+        "Wooden stuff",
+        "Play spaces"
+      ],
+      "flavor": "Sweet",
+      "spawns": [
+        {
+          "slug": "all-grown-upmakeupstand",
+          "name": "All-grown-up makeup stand"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Common",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
+      "id": 654,
+      "name": "Braixen",
+      "slug": "braixen",
+      "icon": "assets/pokemon/654.png",
+      "habitat": "Warm",
+      "favorites": [
+        "Lots of fire",
+        "Strange stuff",
+        "Slender objects",
+        "Wooden stuff",
+        "Containers"
+      ],
+      "flavor": "Spicy",
+      "spawns": [
+        {
+          "slug": "fittingroomandclothes",
+          "name": "Fitting room and clothes"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands"
+        ],
+        "rarity": "Common",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
+      "id": 655,
+      "name": "Delphox",
+      "slug": "delphox",
+      "icon": "assets/pokemon/655.png",
+      "habitat": "Warm",
+      "favorites": [
+        "Lots of fire",
+        "Strange stuff",
+        "Slender objects",
+        "Wooden stuff",
+        "Complicated stuff"
+      ],
+      "flavor": "Bitter",
+      "spawns": [
+        {
+          "slug": "mysteriousmagicshow",
+          "name": "Mysterious magic show"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -12556,7 +13333,7 @@
         "Spooky stuff",
         "Lots of nature",
         "Pretty flowers",
-        "Group activities",
+        "Group Activities",
         "Containers"
       ],
       "flavor": "Sweet",
@@ -12600,7 +13377,7 @@
         "Spooky stuff",
         "Lots of nature",
         "Pretty flowers",
-        "Group activities",
+        "Group Activities",
         "Noisy stuff"
       ],
       "flavor": "Dry",
@@ -12851,7 +13628,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -12922,7 +13699,7 @@
       "favorites": [
         "Lots of water",
         "Play spaces",
-        "Group activities",
+        "Group Activities",
         "Noisy stuff",
         "Cleanliness"
       ],
@@ -13034,7 +13811,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "",
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -13227,7 +14004,7 @@
       "favorites": [
         "Lots of nature",
         "Lots of water",
-        "Group activities",
+        "Group Activities",
         "Garbage",
         "Ocean vibes"
       ],
@@ -13296,7 +14073,7 @@
           "Cloud Island",
           "Bubbly Basin"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -13564,7 +14341,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -13752,7 +14529,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "",
+        "rarity": "Very Rare",
         "time": [
           "Morning",
           "Day",
@@ -13971,7 +14748,147 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "Very Rare",
+        "rarity": "Rare",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
+      "id": 840,
+      "name": "Applin",
+      "slug": "applin",
+      "icon": "assets/pokemon/840.png",
+      "habitat": "Bright",
+      "favorites": [
+        "Lots of nature",
+        "Wooden stuff",
+        "Looks like food",
+        "Pretty flowers",
+        "Containers"
+      ],
+      "flavor": "Sour",
+      "spawns": [
+        {
+          "slug": "abundantapples",
+          "name": "Abundant apples"
+        },
+        {
+          "slug": "sweetapplepie",
+          "name": "Sweet apple pie"
+        },
+        {
+          "slug": "applekitchen",
+          "name": "Apple kitchen"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Common",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
+      "id": 841,
+      "name": "Flapple",
+      "slug": "flapple",
+      "icon": "assets/pokemon/841.png",
+      "habitat": "Bright",
+      "favorites": [
+        "Lots of nature",
+        "Wooden stuff",
+        "Looks like food",
+        "Healing",
+        "Exercise"
+      ],
+      "flavor": "Sour",
+      "spawns": [
+        {
+          "slug": "applekitchen",
+          "name": "Apple kitchen"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Common",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
+      "id": 842,
+      "name": "Appletun",
+      "slug": "appletun",
+      "icon": "assets/pokemon/842.png",
+      "habitat": "Bright",
+      "favorites": [
+        "Lots of nature",
+        "Wooden stuff",
+        "Looks like food",
+        "Pretty flowers",
+        "Watching stuff"
+      ],
+      "flavor": "Sweet",
+      "spawns": [
+        {
+          "slug": "sweetapplepie",
+          "name": "Sweet apple pie"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -14136,6 +15053,94 @@
           "Cloud Island"
         ],
         "rarity": "Rare",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
+      "id": 868,
+      "name": "Milcery",
+      "slug": "milcery",
+      "icon": "assets/pokemon/868.png",
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Soft stuff",
+        "Shiny stuff",
+        "Looks like food",
+        "Glass stuff"
+      ],
+      "flavor": "Sweet",
+      "spawns": [
+        {
+          "slug": "sweetsoverload",
+          "name": "Sweets overload"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Rare",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
+      "id": 869,
+      "name": "Alcremie",
+      "slug": "alcremie",
+      "icon": "assets/pokemon/869-galcremie.png",
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Luxury",
+        "Group Activities",
+        "Shiny stuff",
+        "Symbols"
+      ],
+      "flavor": "Sweet",
+      "spawns": [
+        {
+          "slug": "accessoryshop",
+          "name": "Accessory shop"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Common",
         "time": [
           "Morning",
           "Day",
@@ -14925,7 +15930,7 @@
           "Palette Town",
           "Cloud Island"
         ],
-        "rarity": "",
+        "rarity": "Rare",
         "time": [
           "Morning",
           "Day",
@@ -14992,7 +15997,7 @@
         "Lots of water",
         "Gatherings",
         "Slender objects",
-        "Group activities",
+        "Group Activities",
         "Lots of dirt"
       ],
       "flavor": "Dry",
@@ -15036,7 +16041,7 @@
         "Lots of water",
         "Gatherings",
         "Slender objects",
-        "Group activities",
+        "Group Activities",
         "Stone stuff"
       ],
       "flavor": "Sweet",
@@ -15303,7 +16308,7 @@
         "Lots of water",
         "Ocean vibes",
         "Group Activities",
-        "Slender Objects",
+        "Slender objects",
         "Gatherings"
       ],
       "flavor": "Sour",
@@ -15511,9 +16516,159 @@
           "Rain"
         ]
       }
+    },
+    {
+      "id": 1011,
+      "name": "Dipplin",
+      "slug": "dipplin",
+      "icon": "assets/pokemon/1011.png",
+      "habitat": "Bright",
+      "favorites": [
+        "Lots of nature",
+        "Wooden stuff",
+        "Looks like food",
+        "Gatherings",
+        "Containers"
+      ],
+      "flavor": "Sweet",
+      "spawns": [
+        {
+          "slug": "abundantapples",
+          "name": "Abundant apples"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Rare",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
+    },
+    {
+      "id": 1019,
+      "name": "Hydrapple",
+      "slug": "hydrapple",
+      "icon": "assets/pokemon/1019.png",
+      "habitat": "Bright",
+      "favorites": [
+        "Lots of nature",
+        "Wooden stuff",
+        "Slender objects",
+        "Gatherings",
+        "Containers"
+      ],
+      "flavor": "Sweet",
+      "spawns": [
+        {
+          "slug": "abundantapples",
+          "name": "Abundant apples"
+        }
+      ],
+      "find": {
+        "locations": [
+          "Withered Wastelands",
+          "Bleak Beach",
+          "Rocky Ridges",
+          "Sparkling Skylands",
+          "Palette Town",
+          "Cloud Island",
+          "Bubbly Basin"
+        ],
+        "rarity": "Rare",
+        "time": [
+          "Morning",
+          "Day",
+          "Evening",
+          "Night"
+        ],
+        "weather": [
+          "Sun",
+          "Cloud",
+          "Rain"
+        ]
+      }
     }
   ],
   "items": [
+    {
+      "name": "Accessory case",
+      "slug": "accessorycase",
+      "icon": "assets/items/accessorycase.png",
+      "categories": [
+        "Blocky stuff",
+        "Containers",
+        "Cute stuff",
+        "Luxury",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Accessory display",
+      "slug": "accessorydisplay",
+      "icon": "assets/items/accessorydisplay.png",
+      "categories": [
+        "Blocky stuff",
+        "Metal stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Acrylic poster",
+      "slug": "acrylicposter",
+      "icon": "assets/items/acrylicposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Luxury",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Adorable hedge",
+      "slug": "adorablehedge",
+      "icon": "assets/items/adorablehedge.png",
+      "categories": [
+        "Colorful stuff",
+        "Lots of nature",
+        "Pretty flowers",
+        "Round stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Adorable hedge sapling",
+      "slug": "adorablehedgesapling",
+      "icon": "assets/items/adorablehedgesapling.png",
+      "categories": [
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Adorable-hedge seeds",
+      "slug": "adorable-hedgeseeds",
+      "icon": "assets/items/adorable-hedgeseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
     {
       "name": "Adrenaline Orb",
       "slug": "adrenalineorb",
@@ -15676,6 +16831,25 @@
       ]
     },
     {
+      "name": "Apple pie",
+      "slug": "applepie",
+      "icon": "assets/items/applepie.png",
+      "categories": [
+        "Looks like food",
+        "Luxury",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Appley blender",
+      "slug": "appleyblender",
+      "icon": "assets/items/appleyblender.png",
+      "categories": [
+        "Glass stuff",
+        "Looks like food"
+      ]
+    },
+    {
       "name": "Arcade machine",
       "slug": "arcademachine",
       "icon": "assets/items/arcademachine.png",
@@ -15739,6 +16913,45 @@
       ]
     },
     {
+      "name": "Aspear seeds",
+      "slug": "aspearseeds",
+      "icon": "assets/items/aspearseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
+    {
+      "name": "Aspear tree",
+      "slug": "aspeartree",
+      "icon": "assets/items/aspeartree.png",
+      "categories": [
+        "Hard stuff",
+        "Looks like food",
+        "Lots of nature",
+        "Round stuff",
+        "Wobbly stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Aspear tree sapling",
+      "slug": "aspeartreesapling",
+      "icon": "assets/items/aspeartreesapling.png",
+      "categories": [
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Aspear tree stump",
+      "slug": "aspeartreestump",
+      "icon": "assets/items/aspeartreestump.png",
+      "categories": [
+        "Lots of nature",
+        "Round stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
       "name": "Audio mixer",
       "slug": "audiomixer",
       "icon": "assets/items/audiomixer.png",
@@ -15760,6 +16973,32 @@
         "Metal stuff",
         "Shiny stuff",
         "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Balloon art",
+      "slug": "balloonart",
+      "icon": "assets/items/balloonart.png",
+      "categories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Gatherings",
+        "Group Activities",
+        "Play spaces",
+        "Round stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Balloon Poster",
+      "slug": "balloonposter",
+      "icon": "assets/items/balloonposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Spooky stuff",
         "Watching stuff"
       ]
     },
@@ -15813,6 +17052,20 @@
       ]
     },
     {
+      "name": "Battle poster",
+      "slug": "battleposter",
+      "icon": "assets/items/battleposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Exercise",
+        "Letters and words",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Beach chair",
       "slug": "beachchair",
       "icon": "assets/items/beachchair.png",
@@ -15833,6 +17086,19 @@
       ]
     },
     {
+      "name": "Beach poster",
+      "slug": "beachposter",
+      "icon": "assets/items/beachposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Ocean vibes",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Beach volleyball set",
       "slug": "beachvolleyballset",
       "icon": "assets/items/beachvolleyballset.png",
@@ -15846,11 +17112,40 @@
       ]
     },
     {
+      "name": "Bean seeds",
+      "slug": "beanseeds",
+      "icon": "assets/items/beanseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
+    {
+      "name": "Bean sprout",
+      "slug": "beansprout",
+      "icon": "assets/items/beansprout.png",
+      "categories": [
+        "Lots of dirt",
+        "Lots of nature"
+      ]
+    },
+    {
       "name": "Beautiful flower",
       "slug": "beautifulflower",
       "icon": "assets/items/beautifulflower.png",
       "categories": [
-        "Pretty flowers"
+        "Colorful stuff",
+        "Gatherings",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Beautiful-flower seeds",
+      "slug": "beautiful-flowerseeds",
+      "icon": "assets/items/beautiful-flowerseeds.png",
+      "categories": [
+        "Complicated stuff"
       ]
     },
     {
@@ -16015,6 +17310,21 @@
       ]
     },
     {
+      "name": "Big photo cutout board",
+      "slug": "bigphotocutoutboard",
+      "icon": "assets/items/bigphotocutoutboard.png",
+      "categories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Group Activities",
+        "Play spaces",
+        "Slender objects",
+        "Symbols",
+        "Watching stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
       "name": "Big Root",
       "slug": "bigroot",
       "icon": "assets/items/bigroot.png",
@@ -16055,6 +17365,20 @@
       ]
     },
     {
+      "name": "Bike poster",
+      "slug": "bikeposter",
+      "icon": "assets/items/bikeposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Exercise",
+        "Letters and words",
+        "Lots of nature",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Black paint",
       "slug": "blackpaint",
       "icon": "assets/items/blackpaint.png",
@@ -16092,6 +17416,39 @@
       ]
     },
     {
+      "name": "Blooming bean plant",
+      "slug": "bloomingbeanplant",
+      "icon": "assets/items/bloomingbeanplant.png",
+      "categories": [
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Blooming potato plant",
+      "slug": "bloomingpotatoplant",
+      "icon": "assets/items/bloomingpotatoplant.png",
+      "categories": [
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Blooming Tomato plant",
+      "slug": "bloomingtomatoplant",
+      "icon": "assets/items/bloomingtomatoplant.png",
+      "categories": [
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Blooming watermelon plant",
+      "slug": "bloomingwatermelonplant",
+      "icon": "assets/items/bloomingwatermelonplant.png",
+      "categories": [
+        "Lots of nature",
+        "Round stuff"
+      ]
+    },
+    {
       "name": "Blue meteor lamp",
       "slug": "bluemeteorlamp",
       "icon": "assets/items/bluemeteorlamp.png",
@@ -16109,6 +17466,15 @@
       "categories": [
         "Colorful stuff",
         "Lots of dirt"
+      ]
+    },
+    {
+      "name": "Blue-green shoots",
+      "slug": "blue-greenshoots",
+      "icon": "assets/items/blue-greenshoots.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature"
       ]
     },
     {
@@ -16224,11 +17590,35 @@
       ]
     },
     {
+      "name": "Broken bookcase",
+      "slug": "brokenbookcase",
+      "icon": "assets/items/brokenbookcase.png",
+      "categories": [
+        "Blocky stuff",
+        "Letters and words",
+        "Wooden stuff"
+      ]
+    },
+    {
       "name": "Broken streetlight",
       "slug": "brokenstreetlight",
       "icon": "assets/items/brokenstreetlight.png",
       "categories": [
+        "Metal stuff",
         "Slender objects"
+      ]
+    },
+    {
+      "name": "Bubble blaster",
+      "slug": "bubbleblaster",
+      "icon": "assets/items/bubbleblaster.png",
+      "categories": [
+        "Cleanliness",
+        "Cute stuff",
+        "Hard stuff",
+        "Lots of water",
+        "Metal stuff",
+        "Strange stuff"
       ]
     },
     {
@@ -16241,6 +17631,28 @@
         "Round stuff",
         "Spinning stuff",
         "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Buried pearl",
+      "slug": "buriedpearl",
+      "icon": "assets/items/buriedpearl.png",
+      "categories": [
+        "Lots of dirt",
+        "Ocean vibes",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Butterfree doll",
+      "slug": "butterfreedoll",
+      "icon": "assets/items/butterfreedoll.png",
+      "categories": [
+        "Cute stuff",
+        "Fabric",
+        "Soft stuff",
+        "Symbols",
         "Watching stuff"
       ]
     },
@@ -16401,6 +17813,19 @@
       ]
     },
     {
+      "name": "Ceiling spotlight",
+      "slug": "ceilingspotlight",
+      "icon": "assets/items/ceilingspotlight.png",
+      "categories": [
+        "Blocky stuff",
+        "Electronics",
+        "Glass stuff",
+        "Hard stuff",
+        "Metal stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
       "name": "Cell phone",
       "slug": "cellphone",
       "icon": "assets/items/cellphone.png",
@@ -16445,6 +17870,56 @@
       "icon": "assets/items/charcoal.png",
       "categories": [
         "Lots of fire"
+      ]
+    },
+    {
+      "name": "Charizard rug",
+      "slug": "charizardrug",
+      "icon": "assets/items/charizardrug.png",
+      "categories": [
+        "Blocky stuff",
+        "Cute stuff",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Chesto seeds",
+      "slug": "chestoseeds",
+      "icon": "assets/items/chestoseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
+    {
+      "name": "Chesto tree",
+      "slug": "chestotree",
+      "icon": "assets/items/chestotree.png",
+      "categories": [
+        "Hard stuff",
+        "Looks like food",
+        "Lots of nature",
+        "Round stuff",
+        "Wobbly stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Chesto tree sapling",
+      "slug": "chestotreesapling",
+      "icon": "assets/items/chestotreesapling.png",
+      "categories": [
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Chesto tree stump",
+      "slug": "chestotreestump",
+      "icon": "assets/items/chestotreestump.png",
+      "categories": [
+        "Lots of nature",
+        "Round stuff",
+        "Wooden stuff"
       ]
     },
     {
@@ -16563,6 +18038,19 @@
       ]
     },
     {
+      "name": "Clothing rack",
+      "slug": "clothingrack",
+      "icon": "assets/items/clothingrack.png",
+      "categories": [
+        "Colorful stuff",
+        "Fabric",
+        "Gatherings",
+        "Metal stuff",
+        "Slender objects",
+        "Wobbly stuff"
+      ]
+    },
+    {
       "name": "Cloud cannon",
       "slug": "cloudcannon",
       "icon": "assets/items/cloudcannon.png",
@@ -16583,6 +18071,25 @@
         "Metal stuff",
         "Shiny stuff",
         "Spooky stuff"
+      ]
+    },
+    {
+      "name": "Coiffure Clips",
+      "slug": "coiffureclips",
+      "icon": "assets/items/coiffureclips.png",
+      "categories": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Colorful corals",
+      "slug": "colorfulcorals",
+      "icon": "assets/items/colorfulcorals.png",
+      "categories": [
+        "Colorful stuff",
+        "Gatherings",
+        "Lots of nature",
+        "Ocean vibes"
       ]
     },
     {
@@ -16617,6 +18124,19 @@
       ]
     },
     {
+      "name": "Confetti blaster",
+      "slug": "confettiblaster",
+      "icon": "assets/items/confettiblaster.png",
+      "categories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Play spaces",
+        "Pretty flowers",
+        "Strange stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
       "name": "Construction supplies",
       "slug": "constructionsupplies",
       "icon": "assets/items/constructionsupplies.png",
@@ -16626,6 +18146,14 @@
         "Gatherings",
         "Group Activities",
         "Metal stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Contest Hall",
+      "slug": "contesthall",
+      "icon": "assets/items/contesthall.png",
+      "categories": [
         "Round stuff"
       ]
     },
@@ -16660,6 +18188,17 @@
       ]
     },
     {
+      "name": "Cooking utensils",
+      "slug": "cookingutensils",
+      "icon": "assets/items/cookingutensils.png",
+      "categories": [
+        "Colorful stuff",
+        "Slender objects",
+        "Wobbly stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
       "name": "Cool bass guitar",
       "slug": "coolbassguitar",
       "icon": "assets/items/coolbassguitar.png",
@@ -16679,6 +18218,16 @@
         "Metal stuff",
         "Noisy stuff",
         "Strange stuff"
+      ]
+    },
+    {
+      "name": "Cooled molten rock",
+      "slug": "cooledmoltenrock",
+      "icon": "assets/items/cooledmoltenrock.png",
+      "categories": [
+        "Hard stuff",
+        "Lots of nature",
+        "Stone stuff"
       ]
     },
     {
@@ -16736,6 +18285,21 @@
       ]
     },
     {
+      "name": "Countdown fireworks launcher",
+      "slug": "countdownfireworkslauncher",
+      "icon": "assets/items/countdownfireworkslauncher.png",
+      "categories": [
+        "Lots of water",
+        "Metal stuff",
+        "Noisy stuff",
+        "Round stuff",
+        "Shiny stuff",
+        "Spinning stuff",
+        "Strange stuff",
+        "Symbols"
+      ]
+    },
+    {
       "name": "Crystal ball",
       "slug": "crystalball",
       "icon": "assets/items/crystalball.png",
@@ -16746,6 +18310,16 @@
         "Shiny stuff",
         "Strange stuff",
         "Watching stuff"
+      ]
+    },
+    {
+      "name": "Crystal cluster",
+      "slug": "crystalcluster",
+      "icon": "assets/items/crystalcluster.png",
+      "categories": [
+        "Glass stuff",
+        "Hard stuff",
+        "Shiny stuff"
       ]
     },
     {
@@ -16817,8 +18391,11 @@
       "slug": "cuteflower",
       "icon": "assets/items/cuteflower.png",
       "categories": [
-        "Cute stuff",
-        "Pretty flowers"
+        "Colorful stuff",
+        "Gatherings",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff"
       ]
     },
     {
@@ -16848,6 +18425,14 @@
       "icon": "assets/items/cutetable.png",
       "categories": [
         "Cute stuff"
+      ]
+    },
+    {
+      "name": "Cute-flower seeds",
+      "slug": "cute-flowerseeds",
+      "icon": "assets/items/cute-flowerseeds.png",
+      "categories": [
+        "Complicated stuff"
       ]
     },
     {
@@ -16882,6 +18467,77 @@
       ]
     },
     {
+      "name": "Damp hedge",
+      "slug": "damphedge",
+      "icon": "assets/items/damphedge.png",
+      "categories": [
+        "Colorful stuff",
+        "Lots of nature",
+        "Pretty flowers",
+        "Round stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Damp hedge sapling",
+      "slug": "damphedgesapling",
+      "icon": "assets/items/damphedgesapling.png",
+      "categories": [
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Damp Rock",
+      "slug": "damprock",
+      "icon": "assets/items/damprock.png",
+      "categories": [
+        "Hard stuff",
+        "Shiny stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Damp-hedge seeds",
+      "slug": "damp-hedgeseeds",
+      "icon": "assets/items/damp-hedgeseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
+    {
+      "name": "Dance poster",
+      "slug": "danceposter",
+      "icon": "assets/items/danceposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Exercise",
+        "Group Activities",
+        "Luxury",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Dandy flower seeds",
+      "slug": "dandyflowerseeds",
+      "icon": "assets/items/dandyflowerseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
+    {
+      "name": "Dandy flowers",
+      "slug": "dandyflowers",
+      "icon": "assets/items/dandyflowers.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Pretty flowers",
+        "Wobbly stuff"
+      ]
+    },
+    {
       "name": "Dangling streetlight",
       "slug": "danglingstreetlight",
       "icon": "assets/items/danglingstreetlight.png",
@@ -16899,6 +18555,19 @@
       "icon": "assets/items/deckchair.png",
       "categories": [
         "Ocean vibes"
+      ]
+    },
+    {
+      "name": "Decorated tree",
+      "slug": "decoratedtree",
+      "icon": "assets/items/decoratedtree.png",
+      "categories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Glass stuff",
+        "Luxury",
+        "Shiny stuff",
+        "Watching stuff"
       ]
     },
     {
@@ -17089,6 +18758,29 @@
       ]
     },
     {
+      "name": "Delibird clock",
+      "slug": "delibirdclock",
+      "icon": "assets/items/delibirdclock.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Noisy stuff",
+        "Slender objects",
+        "Strange stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Dense vines",
+      "slug": "densevines",
+      "icon": "assets/items/densevines.png",
+      "categories": [
+        "Lots of nature",
+        "Slender objects"
+      ]
+    },
+    {
       "name": "Desk light",
       "slug": "desklight",
       "icon": "assets/items/desklight.png",
@@ -17135,6 +18827,54 @@
       ]
     },
     {
+      "name": "Diploma",
+      "slug": "diploma",
+      "icon": "assets/items/diploma.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Letters and words",
+        "Luxury",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Dipplin mixing bowl",
+      "slug": "dipplinmixingbowl",
+      "icon": "assets/items/dipplinmixingbowl.png",
+      "categories": [
+        "Round stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Dippy Cramorant",
+      "slug": "dippycramorant",
+      "icon": "assets/items/dippycramorant.png",
+      "categories": [
+        "Containers",
+        "Glass stuff",
+        "Lots of water",
+        "Ocean vibes",
+        "Watching stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Ditto balloon",
+      "slug": "dittoballoon",
+      "icon": "assets/items/dittoballoon.png",
+      "categories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Nice breezes",
+        "Round stuff",
+        "Soft stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
       "name": "Ditto doll",
       "slug": "dittodoll",
       "icon": "assets/items/dittodoll.png",
@@ -17152,6 +18892,29 @@
       "icon": "assets/items/dittoflag.png",
       "categories": [
         "Stone stuff"
+      ]
+    },
+    {
+      "name": "Ditto rug",
+      "slug": "dittorug",
+      "icon": "assets/items/dittorug.png",
+      "categories": [
+        "Cute stuff",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Ditto sign",
+      "slug": "dittosign",
+      "icon": "assets/items/dittosign.png",
+      "categories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Lots of water",
+        "Pretty flowers"
       ]
     },
     {
@@ -17195,11 +18958,292 @@
       ]
     },
     {
+      "name": "Drifloon sticker",
+      "slug": "drifloonsticker",
+      "icon": "assets/items/drifloonsticker.png",
+      "categories": [
+        "Cute stuff",
+        "Spooky stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Driftveil City",
       "slug": "driftveilcity",
       "icon": "assets/items/driftveilcity.png",
       "categories": [
         "Round stuff"
+      ]
+    },
+    {
+      "name": "Driftwood",
+      "slug": "driftwood",
+      "icon": "assets/items/driftwood.png",
+      "categories": [
+        "Lots of nature",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Drink poster",
+      "slug": "drinkposter",
+      "icon": "assets/items/drinkposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Letters and words",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Dry adorable hedge",
+      "slug": "dryadorablehedge",
+      "icon": "assets/items/dryadorablehedge.png",
+      "categories": [
+        "Lots of nature",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Dry Aspear tree",
+      "slug": "dryaspeartree",
+      "icon": "assets/items/dryaspeartree.png",
+      "categories": [
+        "Hard stuff",
+        "Looks like food",
+        "Lots of nature",
+        "Round stuff",
+        "Spooky stuff",
+        "Wobbly stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Dry bean plant",
+      "slug": "drybeanplant",
+      "icon": "assets/items/drybeanplant.png",
+      "categories": [
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Dry blue-green shoots",
+      "slug": "dryblue-greenshoots",
+      "icon": "assets/items/dryblue-greenshoots.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Dry Chesto tree",
+      "slug": "drychestotree",
+      "icon": "assets/items/drychestotree.png",
+      "categories": [
+        "Hard stuff",
+        "Looks like food",
+        "Lots of nature",
+        "Round stuff",
+        "Spooky stuff",
+        "Wobbly stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Dry damp hedge",
+      "slug": "drydamphedge",
+      "icon": "assets/items/drydamphedge.png",
+      "categories": [
+        "Lots of nature",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Dry green shoots",
+      "slug": "drygreenshoots",
+      "icon": "assets/items/drygreenshoots.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Dry healthy hedge",
+      "slug": "dryhealthyhedge",
+      "icon": "assets/items/dryhealthyhedge.png",
+      "categories": [
+        "Lots of nature",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Dry Leppa tree",
+      "slug": "dryleppatree",
+      "icon": "assets/items/dryleppatree.png",
+      "categories": [
+        "Hard stuff",
+        "Looks like food",
+        "Lots of nature",
+        "Round stuff",
+        "Spooky stuff",
+        "Wobbly stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Dry Lum tree",
+      "slug": "drylumtree",
+      "icon": "assets/items/drylumtree.png",
+      "categories": [
+        "Hard stuff",
+        "Looks like food",
+        "Lots of nature",
+        "Round stuff",
+        "Spooky stuff",
+        "Wobbly stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Dry Pecha tree",
+      "slug": "drypechatree",
+      "icon": "assets/items/drypechatree.png",
+      "categories": [
+        "Hard stuff",
+        "Looks like food",
+        "Lots of nature",
+        "Round stuff",
+        "Spooky stuff",
+        "Wobbly stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Dry pink tall grass",
+      "slug": "drypinktallgrass",
+      "icon": "assets/items/drypinktallgrass.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Dry potato plant",
+      "slug": "drypotatoplant",
+      "icon": "assets/items/drypotatoplant.png",
+      "categories": [
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Dry Rawst tree",
+      "slug": "dryrawsttree",
+      "icon": "assets/items/dryrawsttree.png",
+      "categories": [
+        "Hard stuff",
+        "Looks like food",
+        "Lots of nature",
+        "Round stuff",
+        "Spooky stuff",
+        "Wobbly stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Dry red tall grass",
+      "slug": "dryredtallgrass",
+      "icon": "assets/items/dryredtallgrass.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Dry stylish hedge",
+      "slug": "drystylishhedge",
+      "icon": "assets/items/drystylishhedge.png",
+      "categories": [
+        "Lots of nature",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Dry tall grass",
+      "slug": "drytallgrass",
+      "icon": "assets/items/drytallgrass.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Dry tomato plant",
+      "slug": "drytomatoplant",
+      "icon": "assets/items/drytomatoplant.png",
+      "categories": [
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Dry verdant shoots",
+      "slug": "dryverdantshoots",
+      "icon": "assets/items/dryverdantshoots.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Dry wheat",
+      "slug": "drywheat",
+      "icon": "assets/items/drywheat.png",
+      "categories": [
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Dry wildflowers",
+      "slug": "drywildflowers",
+      "icon": "assets/items/drywildflowers.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Pretty flowers",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Dry yellow tall grass",
+      "slug": "dryyellowtallgrass",
+      "icon": "assets/items/dryyellowtallgrass.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Dry yellow-green shoots",
+      "slug": "dryyellow-greenshoots",
+      "icon": "assets/items/dryyellow-greenshoots.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Duckweed",
+      "slug": "duckweed",
+      "icon": "assets/items/duckweed.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature"
       ]
     },
     {
@@ -17251,7 +19295,19 @@
       "slug": "elegantflower",
       "icon": "assets/items/elegantflower.png",
       "categories": [
-        "Pretty flowers"
+        "Colorful stuff",
+        "Gatherings",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Elegant-flower seeds",
+      "slug": "elegant-flowerseeds",
+      "icon": "assets/items/elegant-flowerseeds.png",
+      "categories": [
+        "Complicated stuff"
       ]
     },
     {
@@ -17262,6 +19318,15 @@
         "Metal stuff",
         "Sharp stuff",
         "Strange stuff"
+      ]
+    },
+    {
+      "name": "Exclamation mark sticker",
+      "slug": "exclamationmarksticker",
+      "icon": "assets/items/exclamationmarksticker.png",
+      "categories": [
+        "Letters and words",
+        "Watching stuff"
       ]
     },
     {
@@ -17320,12 +19385,83 @@
       ]
     },
     {
+      "name": "Fern",
+      "slug": "fern",
+      "icon": "assets/items/fern.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Festive awning",
+      "slug": "festiveawning",
+      "icon": "assets/items/festiveawning.png",
+      "categories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Electronics",
+        "Luxury",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Festive wall decoration",
+      "slug": "festivewalldecoration",
+      "icon": "assets/items/festivewalldecoration.png",
+      "categories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Electronics",
+        "Lots of nature",
+        "Luxury",
+        "Pretty flowers",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Fiery Magby statue",
       "slug": "fierymagbystatue",
       "icon": "assets/items/fierymagbystatue.png",
       "categories": [
         "Lots of fire",
         "Stone stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Fighting poster",
+      "slug": "fightingposter",
+      "icon": "assets/items/fightingposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Exercise",
+        "Letters and words",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Filming Underway at Pokéstar Studios",
+      "slug": "filmingunderwayatpokestarstudios",
+      "icon": "assets/items/filmingunderwayatpokestarstudios.png",
+      "categories": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Fire blaster",
+      "slug": "fireblaster",
+      "icon": "assets/items/fireblaster.png",
+      "categories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Hard stuff",
+        "Lots of fire",
+        "Slender objects",
         "Strange stuff"
       ]
     },
@@ -17374,6 +19510,19 @@
         "Ocean vibes",
         "Slender objects",
         "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Fitting room",
+      "slug": "fittingroom",
+      "icon": "assets/items/fittingroom.png",
+      "categories": [
+        "Containers",
+        "Fabric",
+        "Luxury",
+        "Slender objects",
+        "Strange stuff",
+        "Wooden stuff"
       ]
     },
     {
@@ -17452,6 +19601,29 @@
       ]
     },
     {
+      "name": "Flower sticker",
+      "slug": "flowersticker",
+      "icon": "assets/items/flowersticker.png",
+      "categories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Lots of nature",
+        "Pretty flowers",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Flowering Duckweed",
+      "slug": "floweringduckweed",
+      "icon": "assets/items/floweringduckweed.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Pretty flowers"
+      ]
+    },
+    {
       "name": "Flowery table setting",
       "slug": "flowerytablesetting",
       "icon": "assets/items/flowerytablesetting.png",
@@ -17502,6 +19674,19 @@
       "icon": "assets/items/foodcounter.png",
       "categories": [
         "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Food poster",
+      "slug": "foodposter",
+      "icon": "assets/items/foodposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Letters and words",
+        "Looks like food",
+        "Symbols",
+        "Watching stuff"
       ]
     },
     {
@@ -17565,6 +19750,16 @@
         "Metal stuff",
         "Round stuff",
         "Strange stuff"
+      ]
+    },
+    {
+      "name": "Futon",
+      "slug": "futon",
+      "icon": "assets/items/futon.png",
+      "categories": [
+        "Blocky stuff",
+        "Fabric",
+        "Soft stuff"
       ]
     },
     {
@@ -17729,6 +19924,17 @@
       ]
     },
     {
+      "name": "Gengar sticker",
+      "slug": "gengarsticker",
+      "icon": "assets/items/gengarsticker.png",
+      "categories": [
+        "Cute stuff",
+        "Spooky stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Ghost smoke projector",
       "slug": "ghostsmokeprojector",
       "icon": "assets/items/ghostsmokeprojector.png",
@@ -17807,6 +20013,31 @@
       ]
     },
     {
+      "name": "Golden poster",
+      "slug": "goldenposter",
+      "icon": "assets/items/goldenposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Letters and words",
+        "Luxury",
+        "Nice breezes",
+        "Ocean vibes",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Grand piano",
+      "slug": "grandpiano",
+      "icon": "assets/items/grandpiano.png",
+      "categories": [
+        "Luxury",
+        "Noisy stuff",
+        "Play spaces"
+      ]
+    },
+    {
       "name": "Gravestone",
       "slug": "gravestone",
       "icon": "assets/items/gravestone.png",
@@ -17835,6 +20066,28 @@
       "categories": [
         "Colorful stuff",
         "Lots of dirt"
+      ]
+    },
+    {
+      "name": "Green shoots",
+      "slug": "greenshoots",
+      "icon": "assets/items/greenshoots.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Growth poster",
+      "slug": "growthposter",
+      "icon": "assets/items/growthposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Letters and words",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff"
       ]
     },
     {
@@ -18034,11 +20287,73 @@
       ]
     },
     {
+      "name": "Harvest basket",
+      "slug": "harvestbasket",
+      "icon": "assets/items/harvestbasket.png",
+      "categories": [
+        "Colorful stuff",
+        "Containers",
+        "Gatherings",
+        "Looks like food",
+        "Lots of nature",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Healthy hedge",
+      "slug": "healthyhedge",
+      "icon": "assets/items/healthyhedge.png",
+      "categories": [
+        "Colorful stuff",
+        "Lots of nature",
+        "Pretty flowers",
+        "Round stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Healthy hedge sapling",
+      "slug": "healthyhedgesapling",
+      "icon": "assets/items/healthyhedgesapling.png",
+      "categories": [
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Healthy-hedge seeds",
+      "slug": "healthy-hedgeseeds",
+      "icon": "assets/items/healthy-hedgeseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
+    {
       "name": "Heart Scale",
       "slug": "heartscale",
       "icon": "assets/items/heartscale.png",
       "categories": [
         "Cute stuff"
+      ]
+    },
+    {
+      "name": "Heart sticker",
+      "slug": "heartsticker",
+      "icon": "assets/items/heartsticker.png",
+      "categories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Heat Rock",
+      "slug": "heatrock",
+      "icon": "assets/items/heatrock.png",
+      "categories": [
+        "Hard stuff",
+        "Shiny stuff",
+        "Stone stuff"
       ]
     },
     {
@@ -18086,6 +20401,20 @@
       ]
     },
     {
+      "name": "Huge wall monitor",
+      "slug": "hugewallmonitor",
+      "icon": "assets/items/hugewallmonitor.png",
+      "categories": [
+        "Blocky stuff",
+        "Electronics",
+        "Glass stuff",
+        "Group Activities",
+        "Noisy stuff",
+        "Shiny stuff",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Humidifier",
       "slug": "humidifier",
       "icon": "assets/items/humidifier.png",
@@ -18097,6 +20426,53 @@
         "Lots of water",
         "Round stuff",
         "Strange stuff"
+      ]
+    },
+    {
+      "name": "Hyper Beam sticker",
+      "slug": "hyperbeamsticker",
+      "icon": "assets/items/hyperbeamsticker.png",
+      "categories": [
+        "Colorful stuff",
+        "Shiny stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Ice cream poster",
+      "slug": "icecreamposter",
+      "icon": "assets/items/icecreamposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Letters and words",
+        "Looks like food",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Icicle",
+      "slug": "icicle",
+      "icon": "assets/items/icicle.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Shiny stuff",
+        "Slender objects",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Icy Rock",
+      "slug": "icyrock",
+      "icon": "assets/items/icyrock.png",
+      "categories": [
+        "Hard stuff",
+        "Shiny stuff",
+        "Stone stuff"
       ]
     },
     {
@@ -18146,6 +20522,18 @@
       "icon": "assets/items/industrialdesk.png",
       "categories": [
         "Metal stuff"
+      ]
+    },
+    {
+      "name": "Industrial shelf",
+      "slug": "industrialshelf",
+      "icon": "assets/items/industrialshelf.png",
+      "categories": [
+        "Blocky stuff",
+        "Hard stuff",
+        "Metal stuff",
+        "Soft stuff",
+        "Wooden stuff"
       ]
     },
     {
@@ -18411,6 +20799,21 @@
       ]
     },
     {
+      "name": "Jukebox",
+      "slug": "jukebox",
+      "icon": "assets/items/jukebox.png",
+      "categories": [
+        "Containers",
+        "Electronics",
+        "Gatherings",
+        "Group Activities",
+        "Lots of fire",
+        "Metal stuff",
+        "Noisy stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
       "name": "Jumbled cords",
       "slug": "jumbledcords",
       "icon": "assets/items/jumbledcords.png",
@@ -18449,6 +20852,17 @@
         "Round stuff",
         "Soft stuff",
         "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Lace rug",
+      "slug": "lacerug",
+      "icon": "assets/items/lacerug.png",
+      "categories": [
+        "Fabric",
+        "Luxury",
+        "Round stuff",
+        "Soft stuff"
       ]
     },
     {
@@ -18496,10 +20910,38 @@
       ]
     },
     {
+      "name": "Large boulder",
+      "slug": "largeboulder",
+      "icon": "assets/items/largeboulder.png",
+      "categories": [
+        "Hard stuff",
+        "Lots of nature",
+        "Stone stuff"
+      ]
+    },
+    {
       "name": "Large Lost Relic",
       "slug": "largelostrelic",
       "icon": "assets/items/largelostrelic.png",
       "categories": [
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Large lost stylish relic",
+      "slug": "largeloststylishrelic",
+      "icon": "assets/items/largeloststylishrelic.png",
+      "categories": [
+        "Garbage",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Large lost sunken relic",
+      "slug": "largelostsunkenrelic",
+      "icon": "assets/items/largelostsunkenrelic.png",
+      "categories": [
+        "Garbage",
         "Strange stuff"
       ]
     },
@@ -18513,6 +20955,34 @@
         "Glass stuff",
         "Luxury",
         "Strange stuff"
+      ]
+    },
+    {
+      "name": "Large narrow rug",
+      "slug": "largenarrowrug",
+      "icon": "assets/items/largenarrowrug.png",
+      "categories": [
+        "Blocky stuff",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Large round rug",
+      "slug": "largeroundrug",
+      "icon": "assets/items/largeroundrug.png",
+      "categories": [
+        "Fabric"
+      ]
+    },
+    {
+      "name": "Large square rug",
+      "slug": "largesquarerug",
+      "icon": "assets/items/largesquarerug.png",
+      "categories": [
+        "Blocky stuff",
+        "Fabric",
+        "Soft stuff"
       ]
     },
     {
@@ -18553,6 +21023,45 @@
       "icon": "assets/items/leftovers.png",
       "categories": [
         "Looks like food"
+      ]
+    },
+    {
+      "name": "Leppa seeds",
+      "slug": "leppaseeds",
+      "icon": "assets/items/leppaseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
+    {
+      "name": "Leppa tree",
+      "slug": "leppatree",
+      "icon": "assets/items/leppatree.png",
+      "categories": [
+        "Hard stuff",
+        "Looks like food",
+        "Lots of nature",
+        "Round stuff",
+        "Wobbly stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Leppa tree sapling",
+      "slug": "leppatreesapling",
+      "icon": "assets/items/leppatreesapling.png",
+      "categories": [
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Leppa tree stump",
+      "slug": "leppatreestump",
+      "icon": "assets/items/leppatreestump.png",
+      "categories": [
+        "Lots of nature",
+        "Round stuff",
+        "Wooden stuff"
       ]
     },
     {
@@ -18615,12 +21124,41 @@
       ]
     },
     {
+      "name": "Log seesaw",
+      "slug": "logseesaw",
+      "icon": "assets/items/logseesaw.png",
+      "categories": [
+        "Blocky stuff",
+        "Gatherings",
+        "Group Activities",
+        "Hard stuff",
+        "Play spaces",
+        "Rides",
+        "Slender objects",
+        "Wobbly stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
       "name": "Log table",
       "slug": "logtable",
       "icon": "assets/items/logtable.png",
       "categories": [
         "Lots of nature",
         "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Lovely flowers",
+      "slug": "lovelyflowers",
+      "icon": "assets/items/lovelyflowers.png",
+      "categories": [
+        "Colorful stuff",
+        "Gatherings",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff",
+        "Wobbly stuff"
       ]
     },
     {
@@ -18632,11 +21170,66 @@
       ]
     },
     {
+      "name": "Lum seeds",
+      "slug": "lumseeds",
+      "icon": "assets/items/lumseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
+    {
+      "name": "Lum tree",
+      "slug": "lumtree",
+      "icon": "assets/items/lumtree.png",
+      "categories": [
+        "Hard stuff",
+        "Looks like food",
+        "Lots of nature",
+        "Round stuff",
+        "Wobbly stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Lum tree sapling",
+      "slug": "lumtreesapling",
+      "icon": "assets/items/lumtreesapling.png",
+      "categories": [
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Lum tree stump",
+      "slug": "lumtreestump",
+      "icon": "assets/items/lumtreestump.png",
+      "categories": [
+        "Lots of nature",
+        "Round stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
       "name": "Lumber",
       "slug": "lumber",
       "icon": "assets/items/lumber.png",
       "categories": [
         "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Luminous heart",
+      "slug": "luminousheart",
+      "icon": "assets/items/luminousheart.png",
+      "categories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Luxury",
+        "Metal stuff",
+        "Play spaces",
+        "Shiny stuff",
+        "Symbols"
       ]
     },
     {
@@ -18657,6 +21250,17 @@
         "Cute stuff",
         "Gatherings",
         "Looks like food"
+      ]
+    },
+    {
+      "name": "Lush seaweed",
+      "slug": "lushseaweed",
+      "icon": "assets/items/lushseaweed.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Ocean vibes",
+        "Wobbly stuff"
       ]
     },
     {
@@ -18741,6 +21345,21 @@
         "Letters and words",
         "Watching stuff",
         "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Magic box",
+      "slug": "magicbox",
+      "icon": "assets/items/magicbox.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Containers",
+        "Group Activities",
+        "Lots of fire",
+        "Metal stuff",
+        "Shiny stuff",
+        "Strange stuff"
       ]
     },
     {
@@ -18844,6 +21463,19 @@
       ]
     },
     {
+      "name": "Meadow poster",
+      "slug": "meadowposter",
+      "icon": "assets/items/meadowposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Menu board",
       "slug": "menuboard",
       "icon": "assets/items/menuboard.png",
@@ -18852,6 +21484,18 @@
         "Complicated stuff",
         "Letters and words",
         "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Meowth sticker",
+      "slug": "meowthsticker",
+      "icon": "assets/items/meowthsticker.png",
+      "categories": [
+        "Cute stuff",
+        "Shiny stuff",
+        "Spooky stuff",
+        "Symbols",
+        "Watching stuff"
       ]
     },
     {
@@ -18876,6 +21520,9 @@
       "slug": "metaldebris",
       "icon": "assets/items/metaldebris.png",
       "categories": [
+        "Blocky stuff",
+        "Garbage",
+        "Gatherings",
         "Hard stuff",
         "Metal stuff",
         "Stone stuff"
@@ -18897,6 +21544,9 @@
       "slug": "metalfragments",
       "icon": "assets/items/metalfragments.png",
       "categories": [
+        "Garbage",
+        "Gatherings",
+        "Hard stuff",
         "Metal stuff"
       ]
     },
@@ -19064,6 +21714,16 @@
       ]
     },
     {
+      "name": "Molten rock",
+      "slug": "moltenrock",
+      "icon": "assets/items/moltenrock.png",
+      "categories": [
+        "Hard stuff",
+        "Lots of nature",
+        "Stone stuff"
+      ]
+    },
+    {
       "name": "Moon clock",
       "slug": "moonclock",
       "icon": "assets/items/moonclock.png",
@@ -19075,11 +21735,87 @@
       ]
     },
     {
+      "name": "Moonlight Poster",
+      "slug": "moonlightposter",
+      "icon": "assets/items/moonlightposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Moss",
+      "slug": "moss",
+      "icon": "assets/items/moss.png",
+      "categories": [
+        "Blocky stuff",
+        "Gatherings",
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Mossy boulder",
+      "slug": "mossyboulder",
+      "icon": "assets/items/mossyboulder.png",
+      "categories": [
+        "Hard stuff",
+        "Lots of nature",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Mossy ocean boulder",
+      "slug": "mossyoceanboulder",
+      "icon": "assets/items/mossyoceanboulder.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Ocean vibes",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Mossy Stone",
+      "slug": "mossystone",
+      "icon": "assets/items/mossystone.png",
+      "categories": [
+        "Gatherings",
+        "Hard stuff",
+        "Lots of nature",
+        "Round stuff",
+        "Stone stuff"
+      ]
+    },
+    {
       "name": "Mountain flowers",
       "slug": "mountainflowers",
       "icon": "assets/items/mountainflowers.png",
       "categories": [
-        "Pretty flowers"
+        "Colorful stuff",
+        "Gatherings",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mountain poster",
+      "slug": "mountainposter",
+      "icon": "assets/items/mountainposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Lots of nature",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mountain-flower seeds",
+      "slug": "mountain-flowerseeds",
+      "icon": "assets/items/mountain-flowerseeds.png",
+      "categories": [
+        "Complicated stuff"
       ]
     },
     {
@@ -19087,7 +21823,8 @@
       "slug": "mud",
       "icon": "assets/items/mud.png",
       "categories": [
-        "Lots of dirt"
+        "Lots of dirt",
+        "Soft stuff"
       ]
     },
     {
@@ -19147,6 +21884,303 @@
       ]
     },
     {
+      "name": "Mysterious Slate",
+      "slug": "mysteriousslate",
+      "icon": "assets/items/mysteriousslate.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate A",
+      "slug": "mysteriousslatea",
+      "icon": "assets/items/mysteriousslatea.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate B",
+      "slug": "mysteriousslateb",
+      "icon": "assets/items/mysteriousslateb.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate C",
+      "slug": "mysteriousslatec",
+      "icon": "assets/items/mysteriousslatec.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate D",
+      "slug": "mysteriousslated",
+      "icon": "assets/items/mysteriousslated.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate E",
+      "slug": "mysteriousslatee",
+      "icon": "assets/items/mysteriousslatee.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate F",
+      "slug": "mysteriousslatef",
+      "icon": "assets/items/mysteriousslatef.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate G",
+      "slug": "mysteriousslateg",
+      "icon": "assets/items/mysteriousslateg.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate H",
+      "slug": "mysteriousslateh",
+      "icon": "assets/items/mysteriousslateh.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate I",
+      "slug": "mysteriousslatei",
+      "icon": "assets/items/mysteriousslatei.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate J",
+      "slug": "mysteriousslatej",
+      "icon": "assets/items/mysteriousslatej.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate K",
+      "slug": "mysteriousslatek",
+      "icon": "assets/items/mysteriousslatek.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate L",
+      "slug": "mysteriousslatel",
+      "icon": "assets/items/mysteriousslatel.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate M",
+      "slug": "mysteriousslatem",
+      "icon": "assets/items/mysteriousslatem.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate N",
+      "slug": "mysteriousslaten",
+      "icon": "assets/items/mysteriousslaten.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate O",
+      "slug": "mysteriousslateo",
+      "icon": "assets/items/mysteriousslateo.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate P",
+      "slug": "mysteriousslatep",
+      "icon": "assets/items/mysteriousslatep.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate Q",
+      "slug": "mysteriousslateq",
+      "icon": "assets/items/mysteriousslateq.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate R",
+      "slug": "mysteriousslater",
+      "icon": "assets/items/mysteriousslater.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate S",
+      "slug": "mysteriousslates",
+      "icon": "assets/items/mysteriousslates.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate T",
+      "slug": "mysteriousslatet",
+      "icon": "assets/items/mysteriousslatet.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate U",
+      "slug": "mysteriousslateu",
+      "icon": "assets/items/mysteriousslateu.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate V",
+      "slug": "mysteriousslatev",
+      "icon": "assets/items/mysteriousslatev.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate W",
+      "slug": "mysteriousslatew",
+      "icon": "assets/items/mysteriousslatew.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate X",
+      "slug": "mysteriousslatex",
+      "icon": "assets/items/mysteriousslatex.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate Y",
+      "slug": "mysteriousslatey",
+      "icon": "assets/items/mysteriousslatey.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mysterious Slate Z",
+      "slug": "mysteriousslatez",
+      "icon": "assets/items/mysteriousslatez.png",
+      "categories": [
+        "Blocky stuff",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Mysterious statue",
       "slug": "mysteriousstatue",
       "icon": "assets/items/mysteriousstatue.png",
@@ -19187,6 +22221,18 @@
       ]
     },
     {
+      "name": "Ninja poster",
+      "slug": "ninjaposter",
+      "icon": "assets/items/ninjaposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Luxury",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Nonburnable garbage",
       "slug": "nonburnablegarbage",
       "icon": "assets/items/nonburnablegarbage.png",
@@ -19212,6 +22258,40 @@
       "categories": [
         "Round stuff",
         "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Oblong rug",
+      "slug": "oblongrug",
+      "icon": "assets/items/oblongrug.png",
+      "categories": [
+        "Blocky stuff",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Ocean pals rug",
+      "slug": "oceanpalsrug",
+      "icon": "assets/items/oceanpalsrug.png",
+      "categories": [
+        "Blocky stuff",
+        "Cute stuff",
+        "Ocean vibes",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Ocean poster",
+      "slug": "oceanposter",
+      "icon": "assets/items/oceanposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Group Activities",
+        "Ocean vibes",
+        "Watching stuff"
       ]
     },
     {
@@ -19281,6 +22361,18 @@
       ]
     },
     {
+      "name": "Oil painting poster",
+      "slug": "oilpaintingposter",
+      "icon": "assets/items/oilpaintingposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Looks like food",
+        "Lots of nature",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Open Book",
       "slug": "openbook",
       "icon": "assets/items/openbook.png",
@@ -19300,6 +22392,19 @@
         "Electronics",
         "Glass stuff",
         "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Ornamental Stantler",
+      "slug": "ornamentalstantler",
+      "icon": "assets/items/ornamentalstantler.png",
+      "categories": [
+        "Electronics",
+        "Glass stuff",
+        "Noisy stuff",
+        "Play spaces",
+        "Symbols",
+        "Watching stuff"
       ]
     },
     {
@@ -19370,6 +22475,24 @@
       ]
     },
     {
+      "name": "Palm seeds",
+      "slug": "palmseeds",
+      "icon": "assets/items/palmseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
+    {
+      "name": "Palm tree stump",
+      "slug": "palmtreestump",
+      "icon": "assets/items/palmtreestump.png",
+      "categories": [
+        "Lots of nature",
+        "Round stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
       "name": "Paper",
       "slug": "paper",
       "icon": "assets/items/paper.png",
@@ -19390,6 +22513,16 @@
       ]
     },
     {
+      "name": "Paper-chain wall decoration",
+      "slug": "paper-chainwalldecoration",
+      "icon": "assets/items/paper-chainwalldecoration.png",
+      "categories": [
+        "Colorful stuff",
+        "Gatherings",
+        "Round stuff"
+      ]
+    },
+    {
       "name": "Papers",
       "slug": "papers",
       "icon": "assets/items/papers.png",
@@ -19398,6 +22531,26 @@
         "Complicated stuff",
         "Letters and words",
         "Watching stuff"
+      ]
+    },
+    {
+      "name": "Partition",
+      "slug": "partition",
+      "icon": "assets/items/partition.png",
+      "categories": [
+        "Blocky stuff",
+        "Slender objects",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Partition shelves",
+      "slug": "partitionshelves",
+      "icon": "assets/items/partitionshelves.png",
+      "categories": [
+        "Blocky stuff",
+        "Slender objects",
+        "Wooden stuff"
       ]
     },
     {
@@ -19424,12 +22577,63 @@
       ]
     },
     {
+      "name": "Passionate poster",
+      "slug": "passionateposter",
+      "icon": "assets/items/passionateposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Letters and words",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Pearl streetlight",
       "slug": "pearlstreetlight",
       "icon": "assets/items/pearlstreetlight.png",
       "categories": [
         "Ocean vibes",
         "Slender objects"
+      ]
+    },
+    {
+      "name": "Pecha seeds",
+      "slug": "pechaseeds",
+      "icon": "assets/items/pechaseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
+    {
+      "name": "Pecha tree",
+      "slug": "pechatree",
+      "icon": "assets/items/pechatree.png",
+      "categories": [
+        "Hard stuff",
+        "Looks like food",
+        "Lots of nature",
+        "Round stuff",
+        "Wobbly stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Pecha tree sapling",
+      "slug": "pechatreesapling",
+      "icon": "assets/items/pechatreesapling.png",
+      "categories": [
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Pecha tree stump",
+      "slug": "pechatreestump",
+      "icon": "assets/items/pechatreestump.png",
+      "categories": [
+        "Lots of nature",
+        "Round stuff",
+        "Wooden stuff"
       ]
     },
     {
@@ -19488,6 +22692,16 @@
       ]
     },
     {
+      "name": "Picnic blanket",
+      "slug": "picnicblanket",
+      "icon": "assets/items/picnicblanket.png",
+      "categories": [
+        "Blocky stuff",
+        "Group Activities",
+        "Looks like food"
+      ]
+    },
+    {
       "name": "Pikachu doll",
       "slug": "pikachudoll",
       "icon": "assets/items/pikachudoll.png",
@@ -19512,12 +22726,33 @@
       ]
     },
     {
+      "name": "Pikachu sticker",
+      "slug": "pikachusticker",
+      "icon": "assets/items/pikachusticker.png",
+      "categories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Pink paint",
       "slug": "pinkpaint",
       "icon": "assets/items/pinkpaint.png",
       "categories": [
         "Colorful stuff",
         "Lots of dirt"
+      ]
+    },
+    {
+      "name": "Pink tall grass",
+      "slug": "pinktallgrass",
+      "icon": "assets/items/pinktallgrass.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Wobbly stuff"
       ]
     },
     {
@@ -19657,6 +22892,24 @@
       ]
     },
     {
+      "name": "Pointy tree stump",
+      "slug": "pointytreestump",
+      "icon": "assets/items/pointytreestump.png",
+      "categories": [
+        "Lots of nature",
+        "Round stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Pointy-tree seeds",
+      "slug": "pointy-treeseeds",
+      "icon": "assets/items/pointy-treeseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
+    {
       "name": "Poké Ball bed",
       "slug": "pokeballbed",
       "icon": "assets/items/pokeballbed.png",
@@ -19678,6 +22931,16 @@
         "Cute stuff",
         "Metal stuff",
         "Round stuff"
+      ]
+    },
+    {
+      "name": "Poké Ball Doormat",
+      "slug": "pokeballdoormat",
+      "icon": "assets/items/pokeballdoormat.png",
+      "categories": [
+        "Cute stuff",
+        "Fabric",
+        "Soft stuff"
       ]
     },
     {
@@ -19709,6 +22972,17 @@
       ]
     },
     {
+      "name": "Poké Ball Mat",
+      "slug": "pokeballmat",
+      "icon": "assets/items/pokeballmat.png",
+      "categories": [
+        "Cute stuff",
+        "Fabric",
+        "Round stuff",
+        "Soft stuff"
+      ]
+    },
+    {
       "name": "Poké Ball Sofa",
       "slug": "pokeballsofa",
       "icon": "assets/items/pokeballsofa.png",
@@ -19716,6 +22990,19 @@
         "Group Activities",
         "Metal stuff",
         "Round stuff"
+      ]
+    },
+    {
+      "name": "Poke Toy",
+      "slug": "poketoy",
+      "icon": "assets/items/poketoy.png",
+      "categories": [
+        "Cute stuff",
+        "Fabric",
+        "Metal stuff",
+        "Noisy stuff",
+        "Slender objects",
+        "Wobbly stuff"
       ]
     },
     {
@@ -19748,6 +23035,19 @@
       "icon": "assets/items/pokemongym.png",
       "categories": [
         "Round stuff"
+      ]
+    },
+    {
+      "name": "Poliwag incense",
+      "slug": "poliwagincense",
+      "icon": "assets/items/poliwagincense.png",
+      "categories": [
+        "Lots of water",
+        "Metal stuff",
+        "Ocean vibes",
+        "Round stuff",
+        "Spinning stuff",
+        "Strange stuff"
       ]
     },
     {
@@ -19817,6 +23117,49 @@
       ]
     },
     {
+      "name": "Porygon sticker",
+      "slug": "porygonsticker",
+      "icon": "assets/items/porygonsticker.png",
+      "categories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Potato seeds",
+      "slug": "potatoseeds",
+      "icon": "assets/items/potatoseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
+    {
+      "name": "Potato sprout",
+      "slug": "potatosprout",
+      "icon": "assets/items/potatosprout.png",
+      "categories": [
+        "Lots of dirt",
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Presents",
+      "slug": "presents",
+      "icon": "assets/items/presents.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Containers",
+        "Gatherings",
+        "Luxury",
+        "Round stuff",
+        "Symbols",
+        "Wobbly stuff"
+      ]
+    },
+    {
       "name": "Primarina statue",
       "slug": "primarinastatue",
       "icon": "assets/items/primarinastatue.png",
@@ -19845,6 +23188,17 @@
       "icon": "assets/items/prismscale.png",
       "categories": [
         "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Psyduck sticker",
+      "slug": "psyducksticker",
+      "icon": "assets/items/psyducksticker.png",
+      "categories": [
+        "Cute stuff",
+        "Ocean vibes",
+        "Symbols",
+        "Watching stuff"
       ]
     },
     {
@@ -19908,6 +23262,29 @@
       ]
     },
     {
+      "name": "Question mark sticker",
+      "slug": "questionmarksticker",
+      "icon": "assets/items/questionmarksticker.png",
+      "categories": [
+        "Letters and words",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Raging sea poster",
+      "slug": "ragingseaposter",
+      "icon": "assets/items/ragingseaposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Ocean vibes",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Raichu sign",
       "slug": "raichusign",
       "icon": "assets/items/raichusign.png",
@@ -19956,6 +23333,55 @@
       ]
     },
     {
+      "name": "Ratan rug",
+      "slug": "ratanrug",
+      "icon": "assets/items/ratanrug.png",
+      "categories": [
+        "Blocky stuff",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Rawst seeds",
+      "slug": "rawstseeds",
+      "icon": "assets/items/rawstseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
+    {
+      "name": "Rawst tree",
+      "slug": "rawsttree",
+      "icon": "assets/items/rawsttree.png",
+      "categories": [
+        "Hard stuff",
+        "Looks like food",
+        "Lots of nature",
+        "Round stuff",
+        "Wobbly stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Rawst tree sapling",
+      "slug": "rawsttreesapling",
+      "icon": "assets/items/rawsttreesapling.png",
+      "categories": [
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Rawst tree stump",
+      "slug": "rawsttreestump",
+      "icon": "assets/items/rawsttreestump.png",
+      "categories": [
+        "Lots of nature",
+        "Round stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
       "name": "Recycling bin",
       "slug": "recyclingbin",
       "icon": "assets/items/recyclingbin.png",
@@ -19966,11 +23392,30 @@
       ]
     },
     {
+      "name": "Red crystal cluster",
+      "slug": "redcrystalcluster",
+      "icon": "assets/items/redcrystalcluster.png",
+      "categories": [
+        "Glass stuff",
+        "Hard stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
       "name": "Red crystal fragment",
       "slug": "redcrystalfragment",
       "icon": "assets/items/redcrystalfragment.png",
       "categories": [
+        "Hard stuff",
         "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Red gift box",
+      "slug": "redgiftbox",
+      "icon": "assets/items/redgiftbox.png",
+      "categories": [
+        "Blocky stuff"
       ]
     },
     {
@@ -19991,6 +23436,16 @@
       "categories": [
         "Colorful stuff",
         "Lots of dirt"
+      ]
+    },
+    {
+      "name": "Red tall grass",
+      "slug": "redtallgrass",
+      "icon": "assets/items/redtallgrass.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Wobbly stuff"
       ]
     },
     {
@@ -20025,13 +23480,16 @@
         "Luxury",
         "Metal stuff",
         "Ocean vibes",
+        "Play spaces",
         "Pretty flowers",
+        "Rides",
         "Round stuff",
         "Shiny stuff",
         "Soft stuff",
         "Spinning stuff",
         "Spooky stuff",
         "Stone stuff",
+        "Watching stuff",
         "Wobbly stuff",
         "Wooden stuff"
       ]
@@ -20128,6 +23586,19 @@
       ]
     },
     {
+      "name": "Retro television",
+      "slug": "retrotelevision",
+      "icon": "assets/items/retrotelevision.png",
+      "categories": [
+        "Blocky stuff",
+        "Electronics",
+        "Glass stuff",
+        "Group Activities",
+        "Shiny stuff",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Ribbon cake",
       "slug": "ribboncake",
       "icon": "assets/items/ribboncake.png",
@@ -20143,6 +23614,64 @@
       "slug": "ringtarget",
       "icon": "assets/items/ringtarget.png",
       "categories": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Ripe bean plant",
+      "slug": "ripebeanplant",
+      "icon": "assets/items/ripebeanplant.png",
+      "categories": [
+        "Gatherings",
+        "Looks like food",
+        "Lots of dirt",
+        "Lots of nature",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Ripe potato plant",
+      "slug": "ripepotatoplant",
+      "icon": "assets/items/ripepotatoplant.png",
+      "categories": [
+        "Gatherings",
+        "Looks like food",
+        "Lots of dirt",
+        "Lots of nature",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Ripe Tomato plant",
+      "slug": "ripetomatoplant",
+      "icon": "assets/items/ripetomatoplant.png",
+      "categories": [
+        "Gatherings",
+        "Looks like food",
+        "Lots of dirt",
+        "Lots of nature",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Ripe watermelon plant",
+      "slug": "ripewatermelonplant",
+      "icon": "assets/items/ripewatermelonplant.png",
+      "categories": [
+        "Looks like food",
+        "Lots of nature",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Ripe wheat",
+      "slug": "ripewheat",
+      "icon": "assets/items/ripewheat.png",
+      "categories": [
+        "Gatherings",
+        "Looks like food",
+        "Lots of dirt",
+        "Lots of nature",
         "Round stuff"
       ]
     },
@@ -20182,11 +23711,35 @@
       ]
     },
     {
+      "name": "Roaring flame poster",
+      "slug": "roaringflameposter",
+      "icon": "assets/items/roaringflameposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Robust flower",
       "slug": "robustflower",
       "icon": "assets/items/robustflower.png",
       "categories": [
-        "Pretty flowers"
+        "Colorful stuff",
+        "Gatherings",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Robust-flower seeds",
+      "slug": "robust-flowerseeds",
+      "icon": "assets/items/robust-flowerseeds.png",
+      "categories": [
+        "Complicated stuff"
       ]
     },
     {
@@ -20246,6 +23799,21 @@
       ]
     },
     {
+      "name": "Safari poster",
+      "slug": "safariposter",
+      "icon": "assets/items/safariposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Letters and words",
+        "Lots of nature",
+        "Pretty flowers",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Sail Fossil",
       "slug": "sailfossil",
       "icon": "assets/items/sailfossil.png",
@@ -20253,6 +23821,19 @@
         "Hard stuff",
         "Lots of dirt",
         "Stone stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Sampler",
+      "slug": "sampler",
+      "icon": "assets/items/sampler.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Complicated stuff",
+        "Electronics",
+        "Noisy stuff",
         "Strange stuff"
       ]
     },
@@ -20323,6 +23904,19 @@
       ]
     },
     {
+      "name": "School handbag",
+      "slug": "schoolhandbag",
+      "icon": "assets/items/schoolhandbag.png",
+      "categories": [
+        "Blocky stuff",
+        "Containers",
+        "Cute stuff",
+        "Fabric",
+        "Group Activities",
+        "Shiny stuff"
+      ]
+    },
+    {
       "name": "Science experiment",
       "slug": "scienceexperiment",
       "icon": "assets/items/scienceexperiment.png",
@@ -20341,6 +23935,71 @@
       "icon": "assets/items/seaglassfragments.png",
       "categories": [
         "Glass stuff"
+      ]
+    },
+    {
+      "name": "Sea moss",
+      "slug": "seamoss",
+      "icon": "assets/items/seamoss.png",
+      "categories": [
+        "Blocky stuff",
+        "Gatherings",
+        "Lots of nature",
+        "Ocean vibes"
+      ]
+    },
+    {
+      "name": "Seabed flower seeds",
+      "slug": "seabedflowerseeds",
+      "icon": "assets/items/seabedflowerseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
+    {
+      "name": "Seabed flowers",
+      "slug": "seabedflowers",
+      "icon": "assets/items/seabedflowers.png",
+      "categories": [
+        "Colorful stuff",
+        "Gatherings",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Seabed shoots",
+      "slug": "seabedshoots",
+      "icon": "assets/items/seabedshoots.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Ocean vibes"
+      ]
+    },
+    {
+      "name": "Seabed tall grass",
+      "slug": "seabedtallgrass",
+      "icon": "assets/items/seabedtallgrass.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Ocean vibes",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Seagrape stalk",
+      "slug": "seagrapestalk",
+      "icon": "assets/items/seagrapestalk.png",
+      "categories": [
+        "Gatherings",
+        "Looks like food",
+        "Lots of nature",
+        "Ocean vibes",
+        "Round stuff",
+        "Slender objects"
       ]
     },
     {
@@ -20369,7 +24028,19 @@
       "slug": "seashoreflowers",
       "icon": "assets/items/seashoreflowers.png",
       "categories": [
-        "Pretty flowers"
+        "Colorful stuff",
+        "Gatherings",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Seashore-flower seeds",
+      "slug": "seashore-flowerseeds",
+      "icon": "assets/items/seashore-flowerseeds.png",
+      "categories": [
+        "Complicated stuff"
       ]
     },
     {
@@ -20378,6 +24049,19 @@
       "icon": "assets/items/securitycamera.png",
       "categories": [
         "Electronics"
+      ]
+    },
+    {
+      "name": "Security poster",
+      "slug": "securityposter",
+      "icon": "assets/items/securityposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Letters and words",
+        "Symbols",
+        "Watching stuff"
       ]
     },
     {
@@ -20425,6 +24109,18 @@
         "Glass stuff",
         "Ocean vibes",
         "Stone stuff"
+      ]
+    },
+    {
+      "name": "Shirt stack",
+      "slug": "shirtstack",
+      "icon": "assets/items/shirtstack.png",
+      "categories": [
+        "Blocky stuff",
+        "Cleanliness",
+        "Cute stuff",
+        "Fabric",
+        "Gatherings"
       ]
     },
     {
@@ -20575,7 +24271,27 @@
       "slug": "skylandflowers",
       "icon": "assets/items/skylandflowers.png",
       "categories": [
-        "Pretty flowers"
+        "Colorful stuff",
+        "Gatherings",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Skyland-flower seeds",
+      "slug": "skyland-flowerseeds",
+      "icon": "assets/items/skyland-flowerseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
+    {
+      "name": "Slateport City",
+      "slug": "slateportcity",
+      "icon": "assets/items/slateportcity.png",
+      "categories": [
+        "Round stuff"
       ]
     },
     {
@@ -20585,6 +24301,22 @@
       "categories": [
         "Fabric",
         "Soft stuff"
+      ]
+    },
+    {
+      "name": "Sleigh",
+      "slug": "sleigh",
+      "icon": "assets/items/sleigh.png",
+      "categories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Fabric",
+        "Group Activities",
+        "Luxury",
+        "Play spaces",
+        "Rides",
+        "Soft stuff",
+        "Watching stuff"
       ]
     },
     {
@@ -20623,6 +24355,59 @@
       ]
     },
     {
+      "name": "Slowpoke rug",
+      "slug": "slowpokerug",
+      "icon": "assets/items/slowpokerug.png",
+      "categories": [
+        "Cute stuff",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Slowpoke sticker",
+      "slug": "slowpokesticker",
+      "icon": "assets/items/slowpokesticker.png",
+      "categories": [
+        "Cute stuff",
+        "Ocean vibes",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Small Aspear tree",
+      "slug": "smallaspeartree",
+      "icon": "assets/items/smallaspeartree.png",
+      "categories": [
+        "Healing",
+        "Lots of nature",
+        "Round stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Small Chesto tree",
+      "slug": "smallchestotree",
+      "icon": "assets/items/smallchestotree.png",
+      "categories": [
+        "Healing",
+        "Lots of nature",
+        "Round stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Small coral",
+      "slug": "smallcoral",
+      "icon": "assets/items/smallcoral.png",
+      "categories": [
+        "Colorful stuff",
+        "Lots of nature",
+        "Ocean vibes"
+      ]
+    },
+    {
       "name": "Small garbage can",
       "slug": "smallgarbagecan",
       "icon": "assets/items/smallgarbagecan.png",
@@ -20631,6 +24416,17 @@
         "Garbage",
         "Metal stuff",
         "Round stuff"
+      ]
+    },
+    {
+      "name": "Small Leppa tree",
+      "slug": "smallleppatree",
+      "icon": "assets/items/smallleppatree.png",
+      "categories": [
+        "Healing",
+        "Lots of nature",
+        "Round stuff",
+        "Wooden stuff"
       ]
     },
     {
@@ -20647,6 +24443,69 @@
       "icon": "assets/items/smalllostrelic.png",
       "categories": [
         "Strange stuff"
+      ]
+    },
+    {
+      "name": "Small Lum tree",
+      "slug": "smalllumtree",
+      "icon": "assets/items/smalllumtree.png",
+      "categories": [
+        "Healing",
+        "Lots of nature",
+        "Round stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Small narrow rug",
+      "slug": "smallnarrowrug",
+      "icon": "assets/items/smallnarrowrug.png",
+      "categories": [
+        "Blocky stuff",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Small Pecha tree",
+      "slug": "smallpechatree",
+      "icon": "assets/items/smallpechatree.png",
+      "categories": [
+        "Healing",
+        "Lots of nature",
+        "Round stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Small Rawst tree",
+      "slug": "smallrawsttree",
+      "icon": "assets/items/smallrawsttree.png",
+      "categories": [
+        "Healing",
+        "Lots of nature",
+        "Round stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Small round rug",
+      "slug": "smallroundrug",
+      "icon": "assets/items/smallroundrug.png",
+      "categories": [
+        "Fabric",
+        "Round stuff",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Small square rug",
+      "slug": "smallsquarerug",
+      "icon": "assets/items/smallsquarerug.png",
+      "categories": [
+        "Blocky stuff",
+        "Fabric",
+        "Soft stuff"
       ]
     },
     {
@@ -20675,11 +24534,42 @@
       ]
     },
     {
+      "name": "Small wheat plant",
+      "slug": "smallwheatplant",
+      "icon": "assets/items/smallwheatplant.png",
+      "categories": [
+        "Lots of nature"
+      ]
+    },
+    {
       "name": "Smelting furnace",
       "slug": "smeltingfurnace",
       "icon": "assets/items/smeltingfurnace.png",
       "categories": [
         "Lots of fire"
+      ]
+    },
+    {
+      "name": "Smoke machine",
+      "slug": "smokemachine",
+      "icon": "assets/items/smokemachine.png",
+      "categories": [
+        "Colorful stuff",
+        "Hard stuff",
+        "Lots of fire",
+        "Metal stuff",
+        "Noisy stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Smooth Rock",
+      "slug": "smoothrock",
+      "icon": "assets/items/smoothrock.png",
+      "categories": [
+        "Hard stuff",
+        "Shiny stuff",
+        "Stone stuff"
       ]
     },
     {
@@ -20698,6 +24588,29 @@
         "Colorful stuff",
         "Looks like food",
         "Lots of water"
+      ]
+    },
+    {
+      "name": "Soft dice",
+      "slug": "softdice",
+      "icon": "assets/items/softdice.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Fabric",
+        "Play spaces",
+        "Soft stuff",
+        "Spinning stuff"
+      ]
+    },
+    {
+      "name": "Soft mat",
+      "slug": "softmat",
+      "icon": "assets/items/softmat.png",
+      "categories": [
+        "Blocky stuff",
+        "Fabric",
+        "Soft stuff"
       ]
     },
     {
@@ -20761,6 +24674,17 @@
       ]
     },
     {
+      "name": "Sparkle sticker",
+      "slug": "sparklesticker",
+      "icon": "assets/items/sparklesticker.png",
+      "categories": [
+        "Cute stuff",
+        "Shiny stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Sparkling jewelry",
       "slug": "sparklingjewelry",
       "icon": "assets/items/sparklingjewelry.png",
@@ -20782,12 +24706,32 @@
       ]
     },
     {
+      "name": "Special platter",
+      "slug": "specialplatter",
+      "icon": "assets/items/specialplatter.png",
+      "categories": [
+        "Looks like food",
+        "Luxury"
+      ]
+    },
+    {
       "name": "Spectator chair",
       "slug": "spectatorchair",
       "icon": "assets/items/spectatorchair.png",
       "categories": [
         "Hard stuff",
         "Metal stuff"
+      ]
+    },
+    {
+      "name": "Speedy poster",
+      "slug": "speedyposter",
+      "icon": "assets/items/speedyposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Letters and words",
+        "Watching stuff"
       ]
     },
     {
@@ -20821,11 +24765,65 @@
       ]
     },
     {
+      "name": "Square plant",
+      "slug": "squareplant",
+      "icon": "assets/items/squareplant.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Square-plant seeds",
+      "slug": "square-plantseeds",
+      "icon": "assets/items/square-plantseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
+    {
+      "name": "Squeezy horn",
+      "slug": "squeezyhorn",
+      "icon": "assets/items/squeezyhorn.png",
+      "categories": [
+        "Colorful stuff",
+        "Noisy stuff",
+        "Play spaces",
+        "Round stuff",
+        "Slender objects"
+      ]
+    },
+    {
       "name": "Squishy clay",
       "slug": "squishyclay",
       "icon": "assets/items/squishyclay.png",
       "categories": [
         "Soft stuff"
+      ]
+    },
+    {
+      "name": "Stalactites",
+      "slug": "stalactites",
+      "icon": "assets/items/stalactites.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Slender objects",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Stalagmites",
+      "slug": "stalagmites",
+      "icon": "assets/items/stalagmites.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Slender objects",
+        "Stone stuff"
       ]
     },
     {
@@ -20872,6 +24870,17 @@
       "icon": "assets/items/starpiece.png",
       "categories": [
         "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Star sticker",
+      "slug": "starsticker",
+      "icon": "assets/items/starsticker.png",
+      "categories": [
+        "Cute stuff",
+        "Shiny stuff",
+        "Symbols",
+        "Watching stuff"
       ]
     },
     {
@@ -20943,6 +24952,28 @@
       ]
     },
     {
+      "name": "Sticky web",
+      "slug": "stickyweb",
+      "icon": "assets/items/stickyweb.png",
+      "categories": [
+        "Lots of nature",
+        "Spooky stuff"
+      ]
+    },
+    {
+      "name": "Stocking",
+      "slug": "stocking",
+      "icon": "assets/items/stocking.png",
+      "categories": [
+        "Colorful stuff",
+        "Containers",
+        "Lots of dirt",
+        "Slender objects",
+        "Soft stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
       "name": "Stone",
       "slug": "stone",
       "icon": "assets/items/stone.png",
@@ -20974,6 +25005,7 @@
       "slug": "stonedebris",
       "icon": "assets/items/stonedebris.png",
       "categories": [
+        "Gatherings",
         "Hard stuff",
         "Stone stuff"
       ]
@@ -21005,6 +25037,9 @@
       "slug": "stonefragments",
       "icon": "assets/items/stonefragments.png",
       "categories": [
+        "Blocky stuff",
+        "Gatherings",
+        "Stone stuff",
         "Wooden stuff"
       ]
     },
@@ -21120,7 +25155,10 @@
       "slug": "strengthrock",
       "icon": "assets/items/strengthrock.png",
       "categories": [
-        "Hard stuff"
+        "Blocky stuff",
+        "Hard stuff",
+        "Stone stuff",
+        "Symbols"
       ]
     },
     {
@@ -21152,6 +25190,26 @@
       ]
     },
     {
+      "name": "Stylish hedge",
+      "slug": "stylishhedge",
+      "icon": "assets/items/stylishhedge.png",
+      "categories": [
+        "Colorful stuff",
+        "Lots of nature",
+        "Pretty flowers",
+        "Round stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Stylish hedge sapling",
+      "slug": "stylishhedgesapling",
+      "icon": "assets/items/stylishhedgesapling.png",
+      "categories": [
+        "Lots of nature"
+      ]
+    },
+    {
       "name": "Stylish stool",
       "slug": "stylishstool",
       "icon": "assets/items/stylishstool.png",
@@ -21165,6 +25223,14 @@
       ]
     },
     {
+      "name": "Stylish-hedge seeds",
+      "slug": "stylish-hedgeseeds",
+      "icon": "assets/items/stylish-hedgeseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
+    {
       "name": "Substitute doll",
       "slug": "substitutedoll",
       "icon": "assets/items/substitutedoll.png",
@@ -21174,6 +25240,46 @@
         "Soft stuff",
         "Symbols",
         "Watching stuff"
+      ]
+    },
+    {
+      "name": "Sunny Poster",
+      "slug": "sunnyposter",
+      "icon": "assets/items/sunnyposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Round stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Sunset poster",
+      "slug": "sunsetposter",
+      "icon": "assets/items/sunsetposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Letters and words",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Super spectacular balloons",
+      "slug": "superspectacularballoons",
+      "icon": "assets/items/superspectacularballoons.png",
+      "categories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Gatherings",
+        "Group Activities",
+        "Round stuff",
+        "Soft stuff",
+        "Symbols"
       ]
     },
     {
@@ -21199,11 +25305,88 @@
       ]
     },
     {
+      "name": "Surprise poster",
+      "slug": "surpriseposter",
+      "icon": "assets/items/surpriseposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Letters and words",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Swampert squad rug",
       "slug": "swampertsquadrug",
       "icon": "assets/items/swampertsquadrug.png",
       "categories": [
+        "Blocky stuff",
+        "Cute stuff",
+        "Ocean vibes"
+      ]
+    },
+    {
+      "name": "Sweet bed",
+      "slug": "sweetbed",
+      "icon": "assets/items/sweetbed.png",
+      "categories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Group Activities",
+        "Looks like food",
+        "Round stuff",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Sweet light",
+      "slug": "sweetlight",
+      "icon": "assets/items/sweetlight.png",
+      "categories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Looks like food",
         "Round stuff"
+      ]
+    },
+    {
+      "name": "Sweet seat",
+      "slug": "sweetseat",
+      "icon": "assets/items/sweetseat.png",
+      "categories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Looks like food",
+        "Round stuff",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Sweet sofa",
+      "slug": "sweetsofa",
+      "icon": "assets/items/sweetsofa.png",
+      "categories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Group Activities",
+        "Looks like food",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Sweet table",
+      "slug": "sweettable",
+      "icon": "assets/items/sweettable.png",
+      "categories": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Looks like food",
+        "Round stuff",
+        "Soft stuff"
       ]
     },
     {
@@ -21258,6 +25441,29 @@
       ]
     },
     {
+      "name": "Tall coral",
+      "slug": "tallcoral",
+      "icon": "assets/items/tallcoral.png",
+      "categories": [
+        "Colorful stuff",
+        "Gatherings",
+        "Lots of nature",
+        "Ocean vibes",
+        "Shiny stuff",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Tall grass",
+      "slug": "tallgrass",
+      "icon": "assets/items/tallgrass.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Wobbly stuff"
+      ]
+    },
+    {
       "name": "Tall potted plant",
       "slug": "tallpottedplant",
       "icon": "assets/items/tallpottedplant.png",
@@ -21267,6 +25473,20 @@
         "Pretty flowers",
         "Slender objects",
         "Stone stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Tall wall monitor",
+      "slug": "tallwallmonitor",
+      "icon": "assets/items/tallwallmonitor.png",
+      "categories": [
+        "Blocky stuff",
+        "Electronics",
+        "Glass stuff",
+        "Group Activities",
+        "Noisy stuff",
+        "Shiny stuff",
         "Watching stuff"
       ]
     },
@@ -21305,6 +25525,17 @@
       ]
     },
     {
+      "name": "Technology poster",
+      "slug": "technologyposter",
+      "icon": "assets/items/technologyposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Letters and words",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Telescope",
       "slug": "telescope",
       "icon": "assets/items/telescope.png",
@@ -21340,11 +25571,32 @@
       ]
     },
     {
+      "name": "The Sea",
+      "slug": "thesea",
+      "icon": "assets/items/thesea.png",
+      "categories": [
+        "Round stuff"
+      ]
+    },
+    {
       "name": "Throat Spray",
       "slug": "throatspray",
       "icon": "assets/items/throatspray.png",
       "categories": [
         "Healing"
+      ]
+    },
+    {
+      "name": "Thunder Wave poster",
+      "slug": "thunderwaveposter",
+      "icon": "assets/items/thunderwaveposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Letters and words",
+        "Symbols",
+        "Watching stuff"
       ]
     },
     {
@@ -21366,6 +25618,19 @@
       "icon": "assets/items/tinkagear.png",
       "categories": [
         "Hard stuff"
+      ]
+    },
+    {
+      "name": "Tiny stage",
+      "slug": "tinystage",
+      "icon": "assets/items/tinystage.png",
+      "categories": [
+        "Blocky stuff",
+        "Electronics",
+        "Group Activities",
+        "Metal stuff",
+        "Play spaces",
+        "Shiny stuff"
       ]
     },
     {
@@ -21410,6 +25675,23 @@
       ]
     },
     {
+      "name": "Tomato seeds",
+      "slug": "tomatoseeds",
+      "icon": "assets/items/tomatoseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
+    {
+      "name": "Tomato sprout",
+      "slug": "tomatosprout",
+      "icon": "assets/items/tomatosprout.png",
+      "categories": [
+        "Lots of dirt",
+        "Lots of nature"
+      ]
+    },
+    {
       "name": "Toolbox",
       "slug": "toolbox",
       "icon": "assets/items/toolbox.png",
@@ -21427,6 +25709,22 @@
       "icon": "assets/items/torch.png",
       "categories": [
         "Lots of fire"
+      ]
+    },
+    {
+      "name": "Torterra Bonsai",
+      "slug": "torterrabonsai",
+      "icon": "assets/items/torterrabonsai.png",
+      "categories": [
+        "Cute stuff",
+        "Hard stuff",
+        "Lots of dirt",
+        "Lots of nature",
+        "Lots of water",
+        "Pretty flowers",
+        "Slender objects",
+        "Stone stuff",
+        "Watching stuff"
       ]
     },
     {
@@ -21463,6 +25761,16 @@
       ]
     },
     {
+      "name": "Townscape poster",
+      "slug": "townscapeposter",
+      "icon": "assets/items/townscapeposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Toy",
       "slug": "toy",
       "icon": "assets/items/toy.png",
@@ -21495,6 +25803,7 @@
         "Noisy stuff",
         "Ocean vibes",
         "Play spaces",
+        "Pretty flowers",
         "Rides",
         "Round stuff",
         "Sharp stuff",
@@ -21522,6 +25831,19 @@
       ]
     },
     {
+      "name": "Toy train set",
+      "slug": "toytrainset",
+      "icon": "assets/items/toytrainset.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Group Activities",
+        "Play spaces",
+        "Slender objects"
+      ]
+    },
+    {
       "name": "Treasure",
       "slug": "treasure",
       "icon": "assets/items/treasure.png",
@@ -21542,6 +25864,19 @@
         "Slender objects",
         "Spooky stuff",
         "Watching stuff"
+      ]
+    },
+    {
+      "name": "Turntable",
+      "slug": "turntable",
+      "icon": "assets/items/turntable.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Complicated stuff",
+        "Noisy stuff",
+        "Spinning stuff",
+        "Strange stuff"
       ]
     },
     {
@@ -21571,6 +25906,17 @@
       "icon": "assets/items/twistedspoon.png",
       "categories": [
         "Strange stuff"
+      ]
+    },
+    {
+      "name": "Twisty waterweed",
+      "slug": "twistywaterweed",
+      "icon": "assets/items/twistywaterweed.png",
+      "categories": [
+        "Lots of nature",
+        "Ocean vibes",
+        "Slender objects",
+        "Wobbly stuff"
       ]
     },
     {
@@ -21609,11 +25955,29 @@
       ]
     },
     {
+      "name": "Verdant shoots",
+      "slug": "verdantshoots",
+      "icon": "assets/items/verdantshoots.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature"
+      ]
+    },
+    {
       "name": "Vermilion City Theme",
       "slug": "vermilioncitytheme",
       "icon": "assets/items/vermilioncitytheme.png",
       "categories": [
         "Round stuff"
+      ]
+    },
+    {
+      "name": "Vine",
+      "slug": "vine",
+      "icon": "assets/items/vine.png",
+      "categories": [
+        "Lots of nature",
+        "Slender objects"
       ]
     },
     {
@@ -21711,6 +26075,19 @@
       ]
     },
     {
+      "name": "Wall photo display",
+      "slug": "wallphotodisplay",
+      "icon": "assets/items/wallphotodisplay.png",
+      "categories": [
+        "Colorful stuff",
+        "Group Activities",
+        "Lots of nature",
+        "Ocean vibes",
+        "Shiny stuff",
+        "Watching stuff"
+      ]
+    },
+    {
       "name": "Wall photo frame",
       "slug": "wallphotoframe",
       "icon": "assets/items/wallphotoframe.png",
@@ -21770,6 +26147,15 @@
       ]
     },
     {
+      "name": "Wall-mounted shelf",
+      "slug": "wall-mountedshelf",
+      "icon": "assets/items/wall-mountedshelf.png",
+      "categories": [
+        "Blocky stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
       "name": "Wall-mounted tools",
       "slug": "wall-mountedtools",
       "icon": "assets/items/wall-mountedtools.png",
@@ -21825,6 +26211,37 @@
       ]
     },
     {
+      "name": "Watercolor poster",
+      "slug": "watercolorposter",
+      "icon": "assets/items/watercolorposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Luxury",
+        "Round stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Watermelon seeds",
+      "slug": "watermelonseeds",
+      "icon": "assets/items/watermelonseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
+    {
+      "name": "Watermelon sprout",
+      "slug": "watermelonsprout",
+      "icon": "assets/items/watermelonsprout.png",
+      "categories": [
+        "Lots of dirt",
+        "Lots of nature"
+      ]
+    },
+    {
       "name": "Waterproof seat",
       "slug": "waterproofseat",
       "icon": "assets/items/waterproofseat.png",
@@ -21851,6 +26268,23 @@
       ]
     },
     {
+      "name": "Wheat seeds",
+      "slug": "wheatseeds",
+      "icon": "assets/items/wheatseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
+    {
+      "name": "Wheat sprout",
+      "slug": "wheatsprout",
+      "icon": "assets/items/wheatsprout.png",
+      "categories": [
+        "Lots of dirt",
+        "Lots of nature"
+      ]
+    },
+    {
       "name": "Wheelbarrow",
       "slug": "wheelbarrow",
       "icon": "assets/items/wheelbarrow.png",
@@ -21860,6 +26294,24 @@
         "Lots of dirt",
         "Metal stuff",
         "Spinning stuff"
+      ]
+    },
+    {
+      "name": "White driftwood",
+      "slug": "whitedriftwood",
+      "icon": "assets/items/whitedriftwood.png",
+      "categories": [
+        "Lots of nature",
+        "Ocean vibes",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "White gift box",
+      "slug": "whitegiftbox",
+      "icon": "assets/items/whitegiftbox.png",
+      "categories": [
+        "Blocky stuff"
       ]
     },
     {
@@ -21884,6 +26336,17 @@
       ]
     },
     {
+      "name": "Wig-Wug rug",
+      "slug": "wig-wugrug",
+      "icon": "assets/items/wig-wugrug.png",
+      "categories": [
+        "Blocky stuff",
+        "Cute stuff",
+        "Ocean vibes",
+        "Round stuff"
+      ]
+    },
+    {
       "name": "Wiggly mirror",
       "slug": "wigglymirror",
       "icon": "assets/items/wigglymirror.png",
@@ -21896,11 +26359,49 @@
       ]
     },
     {
+      "name": "Wild poster",
+      "slug": "wildposter",
+      "icon": "assets/items/wildposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Letters and words",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Wildflower seeds",
+      "slug": "wildflowerseeds",
+      "icon": "assets/items/wildflowerseeds.png",
+      "categories": [
+        "Complicated stuff"
+      ]
+    },
+    {
       "name": "Wildflowers",
       "slug": "wildflowers",
       "icon": "assets/items/wildflowers.png",
       "categories": [
-        "Pretty flowers"
+        "Colorful stuff",
+        "Gatherings",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Windmill poster",
+      "slug": "windmillposter",
+      "icon": "assets/items/windmillposter.png",
+      "categories": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Cute stuff",
+        "Lots of nature",
+        "Pretty flowers",
+        "Watching stuff"
       ]
     },
     {
@@ -21963,13 +26464,24 @@
       ]
     },
     {
+      "name": "Wood fragments",
+      "slug": "woodfragments",
+      "icon": "assets/items/woodfragments.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Wooden stuff"
+      ]
+    },
+    {
       "name": "Wooden Bed",
       "slug": "woodenbed",
       "icon": "assets/items/woodenbed.png",
       "categories": [
         "Group Activities",
         "Lots of nature",
-        "Soft stuff"
+        "Soft stuff",
+        "Wooden stuff"
       ]
     },
     {
@@ -22013,6 +26525,17 @@
       "icon": "assets/items/woodenstool.png",
       "categories": [
         "Blocky stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Worn lumber",
+      "slug": "wornlumber",
+      "icon": "assets/items/wornlumber.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Slender objects",
         "Wooden stuff"
       ]
     },
@@ -22063,6 +26586,25 @@
         "Colorful stuff",
         "Lots of dirt"
       ]
+    },
+    {
+      "name": "Yellow tall grass",
+      "slug": "yellowtallgrass",
+      "icon": "assets/items/yellowtallgrass.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Yellow-green shoots",
+      "slug": "yellow-greenshoots",
+      "icon": "assets/items/yellow-greenshoots.png",
+      "categories": [
+        "Gatherings",
+        "Lots of nature"
+      ]
     }
   ],
   "habitats": {
@@ -22074,6 +26616,17 @@
           "name": "Tall Grass",
           "icon": "assets/items/tallgrass.png",
           "qty": 4
+        }
+      ]
+    },
+    "fieldofflowers": {
+      "name": "Field of Flowers",
+      "flavor": "A large field of flowers. Every petal emanates an ambrosial aroma",
+      "reqs": [
+        {
+          "name": "Wildflowers",
+          "icon": "assets/items/wildflowers.png",
+          "qty": 8
         }
       ]
     },
@@ -22090,17 +26643,6 @@
           "name": "Seat",
           "icon": "assets/items/seat.png",
           "qty": 1
-        }
-      ]
-    },
-    "fieldofflowers": {
-      "name": "Field of Flowers",
-      "flavor": "A large field of flowers. Every petal emanates an ambrosial aroma",
-      "reqs": [
-        {
-          "name": "Wildflowers",
-          "icon": "assets/items/wildflowers.png",
-          "qty": 8
         }
       ]
     },
@@ -22130,6 +26672,27 @@
         }
       ]
     },
+    "campsite": {
+      "name": "Campsite",
+      "flavor": "A campsite that celebrates elements of nature. Pokémon warm themselves in front of the campfire",
+      "reqs": [
+        {
+          "name": "Campfire",
+          "icon": "assets/items/campfire.png",
+          "qty": 1
+        },
+        {
+          "name": "Straw Table",
+          "icon": "assets/items/strawtable.png",
+          "qty": 1
+        },
+        {
+          "name": "Straw stool",
+          "icon": "assets/items/strawstool.png",
+          "qty": 1
+        }
+      ]
+    },
     "berry-feastcampsite": {
       "name": "Berry-feast Campsite",
       "flavor": "A cozy campfire underneat a clear sky. Prepare a big feast and have a good time!",
@@ -22152,27 +26715,6 @@
         {
           "name": "High-up Location",
           "icon": "assets/items/high-uplocation.png",
-          "qty": 1
-        }
-      ]
-    },
-    "campsite": {
-      "name": "Campsite",
-      "flavor": "A campsite that celebrates elements of nature. Pokémon warm themselves in front of the campfire",
-      "reqs": [
-        {
-          "name": "Campfire",
-          "icon": "assets/items/campfire.png",
-          "qty": 1
-        },
-        {
-          "name": "Straw Table",
-          "icon": "assets/items/strawtable.png",
-          "qty": 1
-        },
-        {
-          "name": "Straw stool",
-          "icon": "assets/items/strawstool.png",
           "qty": 1
         }
       ]
@@ -22214,6 +26756,59 @@
         }
       ]
     },
+    "stylishflowerbed": {
+      "name": "Stylish flower bed",
+      "flavor": "A colorful field full of lots of lovely flowers",
+      "reqs": [
+        {
+          "name": "Lovely flowers",
+          "icon": "assets/items/lovelyflowers.png",
+          "qty": 4
+        }
+      ]
+    },
+    "tree-shadedstylishflowerbed": {
+      "name": "Tree-shaded stylish flower bed",
+      "flavor": "The lovely flowers bloom stylishly beneath the shade of a tree",
+      "reqs": [
+        {
+          "name": "Tree",
+          "icon": "assets/items/tree.png",
+          "qty": 1
+        },
+        {
+          "name": "Lovely flowers",
+          "icon": "assets/items/lovelyflowers.png",
+          "qty": 4
+        }
+      ]
+    },
+    "floweryconcert": {
+      "name": "Flowery concert",
+      "flavor": "Let your beautiful singing voice echo from a stage surrounded by lovely flowers",
+      "reqs": [
+        {
+          "name": "Lovely flowers",
+          "icon": "assets/items/lovelyflowers.png",
+          "qty": 4
+        },
+        {
+          "name": "Standing mic",
+          "icon": "assets/items/standingmic.png",
+          "qty": 1
+        },
+        {
+          "name": "Grand piano",
+          "icon": "assets/items/grandpiano.png",
+          "qty": 1
+        },
+        {
+          "name": "Seat (wide)",
+          "icon": null,
+          "qty": 1
+        }
+      ]
+    },
     "elevatedtallgrass": {
       "name": "Elevated tall grass",
       "flavor": "Such a high elevation means this area is quite cool. The wind blows all the way through the tall grass",
@@ -22230,17 +26825,6 @@
         }
       ]
     },
-    "prettyflowerbed": {
-      "name": "Pretty flower bed",
-      "flavor": "A beautiful bed of wildflowers. A faint, sweet aroma wafts about it.",
-      "reqs": [
-        {
-          "name": "Wildflowers",
-          "icon": "assets/items/wildflowers.png",
-          "qty": 4
-        }
-      ]
-    },
     "luxurychirp-chirpmeal": {
       "name": "Luxury chirp-chirp meal",
       "flavor": "Bird Pokémon can lounge in the birdhouse after enjoying a meal of various berries",
@@ -22254,6 +26838,17 @@
           "name": "Berry Basket",
           "icon": "assets/items/berrybasket.png",
           "qty": 1
+        }
+      ]
+    },
+    "prettyflowerbed": {
+      "name": "Pretty flower bed",
+      "flavor": "A beautiful bed of wildflowers. A faint, sweet aroma wafts about it.",
+      "reqs": [
+        {
+          "name": "Wildflowers",
+          "icon": "assets/items/wildflowers.png",
+          "qty": 4
         }
       ]
     },
@@ -22544,22 +27139,6 @@
         }
       ]
     },
-    "tree-shadedredtallgrass": {
-      "name": "Tree-shaded red tall grass",
-      "flavor": "Pokmon are drawn to this place, invited by the damp aroma of the red tall grass.",
-      "reqs": [
-        {
-          "name": "Red tall grass",
-          "icon": "assets/items/redtallgrass.png",
-          "qty": 4
-        },
-        {
-          "name": "Large tree",
-          "icon": "assets/items/largetree.png",
-          "qty": 1
-        }
-      ]
-    },
     "containersnacking": {
       "name": "Container snacking",
       "flavor": "Looks like someone snuck a snack by some storage containers. Pokémon might like a spot like this",
@@ -22586,6 +27165,22 @@
         }
       ]
     },
+    "tree-shadedredtallgrass": {
+      "name": "Tree-shaded red tall grass",
+      "flavor": "Pokmon are drawn to this place, invited by the damp aroma of the red tall grass.",
+      "reqs": [
+        {
+          "name": "Red tall grass",
+          "icon": "assets/items/redtallgrass.png",
+          "qty": 4
+        },
+        {
+          "name": "Large tree",
+          "icon": "assets/items/largetree.png",
+          "qty": 1
+        }
+      ]
+    },
     "houseparty": {
       "name": "House party",
       "flavor": "Help yourself to food and drinks, and have a total blast with all your friends",
@@ -22607,22 +27202,6 @@
         }
       ]
     },
-    "workingtheregister": {
-      "name": "Working the register",
-      "flavor": "Put a register on a table, power it on, and boom! You'll be ready for business in no time",
-      "reqs": [
-        {
-          "name": "Table",
-          "icon": "assets/items/table.png",
-          "qty": 1
-        },
-        {
-          "name": "Cash register",
-          "icon": "assets/items/cashregister.png",
-          "qty": 1
-        }
-      ]
-    },
     "restingspot": {
       "name": "Resting spot",
       "flavor": "Empty cardboard boxes and a fluffy straw bed. Opinions are divided on which provides better sleep.",
@@ -22639,24 +27218,19 @@
         }
       ]
     },
-    "hot-springshower": {
-      "name": "Hot-spring shower",
-      "flavor": "You can't jump in the hot spring without rinsing off at a shower first! Pokémon might enjoy soaking here",
+    "workingtheregister": {
+      "name": "Working the register",
+      "flavor": "Put a register on a table, power it on, and boom! You'll be ready for business in no time",
       "reqs": [
         {
-          "name": "Shower",
-          "icon": "assets/items/shower.png",
+          "name": "Table",
+          "icon": "assets/items/table.png",
           "qty": 1
         },
         {
-          "name": "Seat",
-          "icon": "assets/items/seat.png",
+          "name": "Cash register",
+          "icon": "assets/items/cashregister.png",
           "qty": 1
-        },
-        {
-          "name": "Hot-spring water",
-          "icon": "assets/items/hot-springwater.png",
-          "qty": 2
         }
       ]
     },
@@ -22693,6 +27267,27 @@
         {
           "name": "Toy",
           "icon": "assets/items/toy.png",
+          "qty": 2
+        }
+      ]
+    },
+    "hot-springshower": {
+      "name": "Hot-spring shower",
+      "flavor": "You can't jump in the hot spring without rinsing off at a shower first! Pokémon might enjoy soaking here",
+      "reqs": [
+        {
+          "name": "Shower",
+          "icon": "assets/items/shower.png",
+          "qty": 1
+        },
+        {
+          "name": "Seat",
+          "icon": "assets/items/seat.png",
+          "qty": 1
+        },
+        {
+          "name": "Hot-spring water",
+          "icon": "assets/items/hot-springwater.png",
           "qty": 2
         }
       ]
@@ -22765,6 +27360,32 @@
         }
       ]
     },
+    "sewerholeinspection": {
+      "name": "Sewer hole inspection",
+      "flavor": "Looks like repairs are being carried out here. Only workers are allowed in-no exceptions!",
+      "reqs": [
+        {
+          "name": "Iron Pipes",
+          "icon": "assets/items/ironpipes.png",
+          "qty": 1
+        },
+        {
+          "name": "Sewer-hole cover",
+          "icon": "assets/items/sewer-holecover.png",
+          "qty": 1
+        },
+        {
+          "name": "Excavation tools",
+          "icon": "assets/items/excavationtools.png",
+          "qty": 1
+        },
+        {
+          "name": "Traffic cone",
+          "icon": "assets/items/trafficcone.png",
+          "qty": 1
+        }
+      ]
+    },
     "squeakyclean": {
       "name": "Squeaky clean",
       "flavor": "Put lots of cleaner on the Mareep spone and make that bathroom shine",
@@ -22794,32 +27415,6 @@
           "name": "Water",
           "icon": "assets/items/water.png",
           "qty": 2
-        }
-      ]
-    },
-    "sewerholeinspection": {
-      "name": "Sewer hole inspection",
-      "flavor": "Looks like repairs are being carried out here. Only workers are allowed in-no exceptions!",
-      "reqs": [
-        {
-          "name": "Iron Pipes",
-          "icon": "assets/items/ironpipes.png",
-          "qty": 1
-        },
-        {
-          "name": "Sewer-hole cover",
-          "icon": "assets/items/sewer-holecover.png",
-          "qty": 1
-        },
-        {
-          "name": "Excavation tools",
-          "icon": "assets/items/excavationtools.png",
-          "qty": 1
-        },
-        {
-          "name": "Traffic cone",
-          "icon": "assets/items/trafficcone.png",
-          "qty": 1
         }
       ]
     },
@@ -22876,22 +27471,6 @@
         }
       ]
     },
-    "boulder-shadedtallgrass": {
-      "name": "Boulder-shaded Tall Grass",
-      "flavor": "tall grass near a large boulder. Perfect for hide-and-seek",
-      "reqs": [
-        {
-          "name": "Tall Grass",
-          "icon": "assets/items/tallgrass.png",
-          "qty": 4
-        },
-        {
-          "name": "Large Boulder",
-          "icon": "assets/items/largeboulder.png",
-          "qty": 1
-        }
-      ]
-    },
     "boxtotherhythm": {
       "name": "Box to the rhythm",
       "flavor": "Pokémon can feel the rhythm here and get pumped for a training session",
@@ -22909,6 +27488,22 @@
         {
           "name": "CD player",
           "icon": "assets/items/cdplayer.png",
+          "qty": 1
+        }
+      ]
+    },
+    "boulder-shadedtallgrass": {
+      "name": "Boulder-shaded Tall Grass",
+      "flavor": "tall grass near a large boulder. Perfect for hide-and-seek",
+      "reqs": [
+        {
+          "name": "Tall Grass",
+          "icon": "assets/items/tallgrass.png",
+          "qty": 4
+        },
+        {
+          "name": "Large Boulder",
+          "icon": "assets/items/largeboulder.png",
           "qty": 1
         }
       ]
@@ -23061,27 +27656,6 @@
         }
       ]
     },
-    "fishingpond": {
-      "name": "Fishing pond",
-      "flavor": "Cast a line and wait patiently. Perhaps a Water-type Pokémon will appear!",
-      "reqs": [
-        {
-          "name": "Fishing Rod",
-          "icon": "assets/items/fishingrod.png",
-          "qty": 1
-        },
-        {
-          "name": "Seat",
-          "icon": "assets/items/seat.png",
-          "qty": 1
-        },
-        {
-          "name": "Water",
-          "icon": "assets/items/water.png",
-          "qty": 1
-        }
-      ]
-    },
     "factorystorage": {
       "name": "Factory Storage",
       "flavor": "The large machine doesn't seem to work, even if you plug in the cords and hit the buttons",
@@ -23108,14 +27682,24 @@
         }
       ]
     },
-    "trashcancentral": {
-      "name": "Trash can central",
-      "flavor": "Trash cans put in place to prevent littering. You can sometimes find Pokémon inside them",
+    "fishingpond": {
+      "name": "Fishing pond",
+      "flavor": "Cast a line and wait patiently. Perhaps a Water-type Pokémon will appear!",
       "reqs": [
         {
-          "name": "Garbage bin",
-          "icon": "assets/items/garbagebin.png",
-          "qty": 4
+          "name": "Fishing Rod",
+          "icon": "assets/items/fishingrod.png",
+          "qty": 1
+        },
+        {
+          "name": "Seat",
+          "icon": "assets/items/seat.png",
+          "qty": 1
+        },
+        {
+          "name": "Water",
+          "icon": "assets/items/water.png",
+          "qty": 1
         }
       ]
     },
@@ -23140,6 +27724,17 @@
         }
       ]
     },
+    "trashcancentral": {
+      "name": "Trash can central",
+      "flavor": "Trash cans put in place to prevent littering. You can sometimes find Pokémon inside them",
+      "reqs": [
+        {
+          "name": "Garbage bin",
+          "icon": "assets/items/garbagebin.png",
+          "qty": 4
+        }
+      ]
+    },
     "allpackedup": {
       "name": "All packed up",
       "flavor": "Let's pack some cardboard boxes full of stuff and stack them on top of a cart!",
@@ -23153,6 +27748,43 @@
           "name": "Cardboard boxes",
           "icon": "assets/items/cardboardboxes.png",
           "qty": 2
+        }
+      ]
+    },
+    "balloonartdisplay": {
+      "name": "Balloon art display",
+      "flavor": "Surround yourself with balloons and try your hand at making different kinds of balloon art!",
+      "reqs": [
+        {
+          "name": "Balloons",
+          "icon": "assets/items/balloons.png",
+          "qty": 2
+        },
+        {
+          "name": "Table (any)",
+          "icon": null,
+          "qty": 1
+        },
+        {
+          "name": "Balloon art",
+          "icon": "assets/items/balloonart.png",
+          "qty": 1
+        }
+      ]
+    },
+    "accessoryexhibition": {
+      "name": "Accessory exhibition",
+      "flavor": "Show off your accessories on the displays! Just looking at them makes you want to dress up",
+      "reqs": [
+        {
+          "name": "Pedestal",
+          "icon": "assets/items/pedestal.png",
+          "qty": 3
+        },
+        {
+          "name": "Accessory display",
+          "icon": "assets/items/accessorydisplay.png",
+          "qty": 3
         }
       ]
     },
@@ -23293,6 +27925,22 @@
         }
       ]
     },
+    "shadedbeach": {
+      "name": "Shaded beach",
+      "flavor": "The leaves of a palm tree serve as a parasol to Pokémon resting in the beach chair.",
+      "reqs": [
+        {
+          "name": "Large palm tree",
+          "icon": "assets/items/largepalmtree.png",
+          "qty": 1
+        },
+        {
+          "name": "Beach chair",
+          "icon": "assets/items/beachchair.png",
+          "qty": 1
+        }
+      ]
+    },
     "playingpirate": {
       "name": "Playing pirate",
       "flavor": "Stand in front of the wheel or ight by the cannons, and you'll feel like you're sailing the open seas!",
@@ -23311,22 +27959,6 @@
           "name": "Cannon",
           "icon": "assets/items/cannon.png",
           "qty": 2
-        }
-      ]
-    },
-    "shadedbeach": {
-      "name": "Shaded beach",
-      "flavor": "The leaves of a palm tree serve as a parasol to Pokémon resting in the beach chair.",
-      "reqs": [
-        {
-          "name": "Large palm tree",
-          "icon": "assets/items/largepalmtree.png",
-          "qty": 1
-        },
-        {
-          "name": "Beach chair",
-          "icon": "assets/items/beachchair.png",
-          "qty": 1
         }
       ]
     },
@@ -23651,6 +28283,22 @@
         }
       ]
     },
+    "simplebathroom": {
+      "name": "Simple bathroom",
+      "flavor": "An ordinary bathroom. Pokémon might stop by to wash themselves.",
+      "reqs": [
+        {
+          "name": "Shower",
+          "icon": "assets/items/shower.png",
+          "qty": 1
+        },
+        {
+          "name": "Bathtub",
+          "icon": "assets/items/bathtub.png",
+          "qty": 1
+        }
+      ]
+    },
     "wingfossildisplay": {
       "name": "Wing Fossil Display",
       "flavor": "A display of ancient Pokémon fossils. This fine skeletal specimen was once ruler of the skies",
@@ -23703,22 +28351,6 @@
         }
       ]
     },
-    "simplebathroom": {
-      "name": "Simple bathroom",
-      "flavor": "An ordinary bathroom. Pokémon might stop by to wash themselves.",
-      "reqs": [
-        {
-          "name": "Shower",
-          "icon": "assets/items/shower.png",
-          "qty": 1
-        },
-        {
-          "name": "Bathtub",
-          "icon": "assets/items/bathtub.png",
-          "qty": 1
-        }
-      ]
-    },
     "watersidedinghy": {
       "name": "Waterside dinghy",
       "flavor": "Board the canoe, or just enjoy some tranquil time relaxing by the waterside",
@@ -23761,6 +28393,22 @@
         }
       ]
     },
+    "fireplacenapspot": {
+      "name": "Fireplace nap spot",
+      "flavor": "If you're feeling chilly, you can sit by this fireplace and it will gently warm you.",
+      "reqs": [
+        {
+          "name": "Stone fireplace",
+          "icon": "assets/items/stonefireplace.png",
+          "qty": 1
+        },
+        {
+          "name": "Seat (wide)",
+          "icon": null,
+          "qty": 1
+        }
+      ]
+    },
     "toppop": {
       "name": "Top pop",
       "flavor": "The colorful pop-art furniture gives off a cheerful atmosphere that'll lift your spirits in no time!",
@@ -23779,22 +28427,6 @@
           "name": "Pop art table",
           "icon": "assets/items/poparttable.png",
           "qty": null
-        }
-      ]
-    },
-    "fireplacenapspot": {
-      "name": "Fireplace nap spot",
-      "flavor": "If you're feeling chilly, you can sit by this fireplace and it will gently warm you.",
-      "reqs": [
-        {
-          "name": "Stone fireplace",
-          "icon": "assets/items/stonefireplace.png",
-          "qty": 1
-        },
-        {
-          "name": "Seat (wide)",
-          "icon": null,
-          "qty": 1
         }
       ]
     },
@@ -24114,27 +28746,6 @@
         }
       ]
     },
-    "harmonioushotspring": {
-      "name": "Harmonious hot spring",
-      "flavor": "Some Pokémon enjoy moving between the hot spring and the cold bath to feel light and refreshed",
-      "reqs": [
-        {
-          "name": "Hot-spring spout",
-          "icon": "assets/items/hot-springspout.png",
-          "qty": 1
-        },
-        {
-          "name": "Water Basin",
-          "icon": "assets/items/waterbasin.png",
-          "qty": 1
-        },
-        {
-          "name": "Hot-spring water",
-          "icon": "assets/items/hot-springwater.png",
-          "qty": 2
-        }
-      ]
-    },
     "dock": {
       "name": "Dock",
       "flavor": "A cozy little dock on the beach. Swimming Pokémon might stop by now and then.",
@@ -24152,6 +28763,27 @@
         {
           "name": "Ocean Water",
           "icon": "assets/items/oceanwater.png",
+          "qty": 2
+        }
+      ]
+    },
+    "harmonioushotspring": {
+      "name": "Harmonious hot spring",
+      "flavor": "Some Pokémon enjoy moving between the hot spring and the cold bath to feel light and refreshed",
+      "reqs": [
+        {
+          "name": "Hot-spring spout",
+          "icon": "assets/items/hot-springspout.png",
+          "qty": 1
+        },
+        {
+          "name": "Water Basin",
+          "icon": "assets/items/waterbasin.png",
+          "qty": 1
+        },
+        {
+          "name": "Hot-spring water",
+          "icon": "assets/items/hot-springwater.png",
           "qty": 2
         }
       ]
@@ -24338,6 +28970,64 @@
           "name": "Skyland flowers",
           "icon": "assets/items/skylandflowers.png",
           "qty": 4
+        }
+      ]
+    },
+    "readyfornight-night": {
+      "name": "Ready for night-night",
+      "flavor": "Your alarm clock is set and your clothes for tomorrow are ready - now you can get a good night's sleep!",
+      "reqs": [
+        {
+          "name": "Futon",
+          "icon": "assets/items/futon.png",
+          "qty": 1
+        },
+        {
+          "name": "Shirt stack",
+          "icon": "assets/items/shirtstack.png",
+          "qty": 1
+        },
+        {
+          "name": "Alarm clock",
+          "icon": "assets/items/alarmclock.png",
+          "qty": 1
+        }
+      ]
+    },
+    "breezyrelaxationzone": {
+      "name": "Breezy relaxation zone",
+      "flavor": "Lounge around and enjoy the fan's breeze. Pokémon may be fascinated by the TV.",
+      "reqs": [
+        {
+          "name": "Futon",
+          "icon": "assets/items/futon.png",
+          "qty": 1
+        },
+        {
+          "name": "Retro television",
+          "icon": "assets/items/retrotelevision.png",
+          "qty": 1
+        },
+        {
+          "name": "Fan",
+          "icon": "assets/items/fan.png",
+          "qty": 1
+        }
+      ]
+    },
+    "presentdelivery": {
+      "name": "Present delivery",
+      "flavor": "Two Stantler are pulling a big sleigh. It looks like they're transporting presents.",
+      "reqs": [
+        {
+          "name": "Sleigh",
+          "icon": "assets/items/sleigh.png",
+          "qty": 1
+        },
+        {
+          "name": "Ornamental Stantler",
+          "icon": "assets/items/ornamentalstantler.png",
+          "qty": 2
         }
       ]
     },
@@ -24557,22 +29247,6 @@
         }
       ]
     },
-    "furnacespot": {
-      "name": "Furnace Spot",
-      "flavor": "When you fuel this amazing contraption, it generates electricity with the power of fire",
-      "reqs": [
-        {
-          "name": "Metal drum",
-          "icon": "assets/items/metaldrum.png",
-          "qty": 1
-        },
-        {
-          "name": "Furnace",
-          "icon": null,
-          "qty": 1
-        }
-      ]
-    },
     "creepychimneyrocks": {
       "name": "Creepy chimney rocks",
       "flavor": "Creepy chimney rocks surrounded by sea moss. Pick up the lantern and take a closer look",
@@ -24595,6 +29269,22 @@
         {
           "name": "Lantern",
           "icon": "assets/items/lantern.png",
+          "qty": 1
+        }
+      ]
+    },
+    "furnacespot": {
+      "name": "Furnace Spot",
+      "flavor": "When you fuel this amazing contraption, it generates electricity with the power of fire",
+      "reqs": [
+        {
+          "name": "Metal drum",
+          "icon": "assets/items/metaldrum.png",
+          "qty": 1
+        },
+        {
+          "name": "Furnace",
+          "icon": null,
           "qty": 1
         }
       ]
@@ -24651,13 +29341,13 @@
         }
       ]
     },
-    "upliftingduckweed": {
-      "name": "Uplifting duckweed",
-      "flavor": "You can walk on top of the duckweed or jump into the water and float next to them",
+    "hydratedredtallgrass": {
+      "name": "Hydrated red tall grass",
+      "flavor": "While red tall grass often grows in valleys, it also thrives just fine on the waterside",
       "reqs": [
         {
-          "name": "Duckweed",
-          "icon": "assets/items/duckweed.png",
+          "name": "Red tall grass",
+          "icon": "assets/items/redtallgrass.png",
           "qty": 4
         },
         {
@@ -24667,13 +29357,13 @@
         }
       ]
     },
-    "hydratedredtallgrass": {
-      "name": "Hydrated red tall grass",
-      "flavor": "While red tall grass often grows in valleys, it also thrives just fine on the waterside",
+    "upliftingduckweed": {
+      "name": "Uplifting duckweed",
+      "flavor": "You can walk on top of the duckweed or jump into the water and float next to them",
       "reqs": [
         {
-          "name": "Red tall grass",
-          "icon": "assets/items/redtallgrass.png",
+          "name": "Duckweed",
+          "icon": "assets/items/duckweed.png",
           "qty": 4
         },
         {
@@ -24767,27 +29457,6 @@
         }
       ]
     },
-    "treasure-huntingset": {
-      "name": "Treasure-hunting set",
-      "flavor": "A map and compass are essential treasure-hunting tools. Time to set off in search of jewels",
-      "reqs": [
-        {
-          "name": "Adventure kit",
-          "icon": "assets/items/adventurekit.png",
-          "qty": 1
-        },
-        {
-          "name": "Map and compass",
-          "icon": "assets/items/mapandcompass.png",
-          "qty": 1
-        },
-        {
-          "name": "Treasure",
-          "icon": "assets/items/treasure.png",
-          "qty": 1
-        }
-      ]
-    },
     "minilibrary": {
       "name": "Mini library",
       "flavor": "Light the lamp to peruse the books at your leisure, even in the dark ofnight",
@@ -24814,6 +29483,74 @@
         }
       ]
     },
+    "heartphotospot": {
+      "name": "Heart photo spot",
+      "flavor": "Sit on the bench and take a lovely picture with the heart in the background!",
+      "reqs": [
+        {
+          "name": "Luminous heart",
+          "icon": "assets/items/luminousheart.png",
+          "qty": 1
+        },
+        {
+          "name": "Seat (wide)",
+          "icon": null,
+          "qty": 1
+        },
+        {
+          "name": "Seashore flowers",
+          "icon": "assets/items/seashoreflowers.png",
+          "qty": 2
+        }
+      ]
+    },
+    "fluffyplaytime": {
+      "name": "Fluffy playtime",
+      "flavor": "Pokémon may sleep on the fluffy bed after they've tired themselves out playing with the toys.",
+      "reqs": [
+        {
+          "name": "Cushion bed",
+          "icon": "assets/items/cushionbed.png",
+          "qty": 1
+        },
+        {
+          "name": "Soft dice",
+          "icon": "assets/items/softdice.png",
+          "qty": 1
+        },
+        {
+          "name": "Doll (any)",
+          "icon": null,
+          "qty": 1
+        },
+        {
+          "name": "Poke Toy",
+          "icon": "assets/items/poketoy.png",
+          "qty": 1
+        }
+      ]
+    },
+    "treasure-huntingset": {
+      "name": "Treasure-hunting set",
+      "flavor": "A map and compass are essential treasure-hunting tools. Time to set off in search of jewels",
+      "reqs": [
+        {
+          "name": "Adventure kit",
+          "icon": "assets/items/adventurekit.png",
+          "qty": 1
+        },
+        {
+          "name": "Map and compass",
+          "icon": "assets/items/mapandcompass.png",
+          "qty": 1
+        },
+        {
+          "name": "Treasure",
+          "icon": "assets/items/treasure.png",
+          "qty": 1
+        }
+      ]
+    },
     "picturesquephotocutoutboard": {
       "name": "Picturesque photo cutout board",
       "flavor": "Say cheese! Stick your face in the cutoutboard and snap a photo to commemorate your hoke.",
@@ -24832,6 +29569,17 @@
           "name": "High-up location",
           "icon": "assets/items/high-uplocation.png",
           "qty": 1
+        }
+      ]
+    },
+    "hydratedflowerbed": {
+      "name": "Hydrated flower bed",
+      "flavor": "A field of blooming waterside flowers. Pokémon may be attracted by the aroma and clear water.",
+      "reqs": [
+        {
+          "name": "Wildflowers",
+          "icon": "assets/items/wildflowers.png",
+          "qty": 4
         }
       ]
     },
@@ -24856,17 +29604,6 @@
         }
       ]
     },
-    "hydratedflowerbed": {
-      "name": "Hydrated flower bed",
-      "flavor": "A field of blooming waterside flowers. Pokémon may be attracted by the aroma and clear water.",
-      "reqs": [
-        {
-          "name": "Wildflowers",
-          "icon": "assets/items/wildflowers.png",
-          "qty": 4
-        }
-      ]
-    },
     "dinnertablesurprise": {
       "name": "Dinner table surprise",
       "flavor": "There's no better thrill than lifting the lid off a dish to reveal today's meal",
@@ -24888,22 +29625,6 @@
         }
       ]
     },
-    "mossyhotspring": {
-      "name": "Mossy hot spring",
-      "flavor": "A hot spring surrounded by green moss. Soak up the calming atmosphere as you soak in warm water.",
-      "reqs": [
-        {
-          "name": "Moss",
-          "icon": "assets/items/moss.png",
-          "qty": 4
-        },
-        {
-          "name": "Hot-spring water",
-          "icon": "assets/items/hot-springwater.png",
-          "qty": 2
-        }
-      ]
-    },
     "seaweedandnetting": {
       "name": "Seaweed and netting",
       "flavor": "A bunch of seaweed near some netting. Somehow none of it gets tangled in the mesh.",
@@ -24916,6 +29637,22 @@
         {
           "name": "Lush seaweed",
           "icon": "assets/items/lushseaweed.png",
+          "qty": 2
+        }
+      ]
+    },
+    "mossyhotspring": {
+      "name": "Mossy hot spring",
+      "flavor": "A hot spring surrounded by green moss. Soak up the calming atmosphere as you soak in warm water.",
+      "reqs": [
+        {
+          "name": "Moss",
+          "icon": "assets/items/moss.png",
+          "qty": 4
+        },
+        {
+          "name": "Hot-spring water",
+          "icon": "assets/items/hot-springwater.png",
           "qty": 2
         }
       ]
@@ -24979,27 +29716,6 @@
         }
       ]
     },
-    "sandyspeech": {
-      "name": "Sandy speech",
-      "flavor": "Pokémon curious about the platform may pop out of the sandpile",
-      "reqs": [
-        {
-          "name": "Sandpile",
-          "icon": "assets/items/sandpile.png",
-          "qty": 1
-        },
-        {
-          "name": "Table (any)",
-          "icon": null,
-          "qty": 1
-        },
-        {
-          "name": "Tabletop mic",
-          "icon": "assets/items/tabletopmic.png",
-          "qty": 1
-        }
-      ]
-    },
     "oceanrestspot": {
       "name": "Ocean rest spot",
       "flavor": "Sit on the cushion beside the coral and relax while gazing at the light.",
@@ -25017,6 +29733,27 @@
         {
           "name": "Lampion",
           "icon": "assets/items/lampion.png",
+          "qty": 1
+        }
+      ]
+    },
+    "sandyspeech": {
+      "name": "Sandy speech",
+      "flavor": "Pokémon curious about the platform may pop out of the sandpile",
+      "reqs": [
+        {
+          "name": "Sandpile",
+          "icon": "assets/items/sandpile.png",
+          "qty": 1
+        },
+        {
+          "name": "Table (any)",
+          "icon": null,
+          "qty": 1
+        },
+        {
+          "name": "Tabletop mic",
+          "icon": "assets/items/tabletopmic.png",
           "qty": 1
         }
       ]
@@ -25190,6 +29927,22 @@
         }
       ]
     },
+    "hydratedstylishflowers": {
+      "name": "Hydrated stylish flowers",
+      "flavor": "A field of lovely flowers by the water's edge. There's no doubt it would look great in a picture",
+      "reqs": [
+        {
+          "name": "Lovely flowers",
+          "icon": "assets/items/lovelyflowers.png",
+          "qty": 4
+        },
+        {
+          "name": "Water",
+          "icon": "assets/items/water.png",
+          "qty": 1
+        }
+      ]
+    },
     "surroundedbystars": {
       "name": "Surrounded by stars",
       "flavor": "Surrounded by shining stars and fluffy clouds, you'll feel like you're living in a dream",
@@ -25212,6 +29965,32 @@
         {
           "name": "Jirachi lamp",
           "icon": "assets/items/jirachilamp.png",
+          "qty": 1
+        }
+      ]
+    },
+    "wabi-sabizone": {
+      "name": "Wabi-sabi zone",
+      "flavor": "",
+      "reqs": [
+        {
+          "name": "Pedestal",
+          "icon": "assets/items/pedestal.png",
+          "qty": 1
+        },
+        {
+          "name": "Torterra bonsai",
+          "icon": "assets/items/torterrabonsai.png",
+          "qty": 1
+        },
+        {
+          "name": "Simple cushion",
+          "icon": "assets/items/simplecushion.png",
+          "qty": 1
+        },
+        {
+          "name": "Hanging scroll",
+          "icon": "assets/items/hangingscroll.png",
           "qty": 1
         }
       ]
@@ -25279,6 +30058,22 @@
         }
       ]
     },
+    "skullfossildisplay": {
+      "name": "Skull Fossil display",
+      "flavor": "A display of an ancient Pokémon fossil. This fossilized skull is as hard as iron",
+      "reqs": [
+        {
+          "name": "Pedestal",
+          "icon": "assets/items/pedestal.png",
+          "qty": 1
+        },
+        {
+          "name": "Skull Fossil",
+          "icon": "assets/items/skullfossil.png",
+          "qty": 1
+        }
+      ]
+    },
     "musicandmagazines": {
       "name": "Music and magazines",
       "flavor": "Reading feels even more relaxing when you throw on some background music",
@@ -25296,22 +30091,6 @@
         {
           "name": "Magazine rack",
           "icon": "assets/items/magazinerack.png",
-          "qty": 1
-        }
-      ]
-    },
-    "skullfossildisplay": {
-      "name": "Skull Fossil display",
-      "flavor": "A display of an ancient Pokémon fossil. This fossilized skull is as hard as iron",
-      "reqs": [
-        {
-          "name": "Pedestal",
-          "icon": "assets/items/pedestal.png",
-          "qty": 1
-        },
-        {
-          "name": "Skull Fossil",
-          "icon": "assets/items/skullfossil.png",
           "qty": 1
         }
       ]
@@ -25405,6 +30184,22 @@
         }
       ]
     },
+    "roadsign": {
+      "name": "Road Sign",
+      "flavor": "A solitary sign by the middle of the road. Pokémon might head in the arrow's direction",
+      "reqs": [
+        {
+          "name": "Arrow sign",
+          "icon": "assets/items/arrowsign.png",
+          "qty": 1
+        },
+        {
+          "name": "Wooden path",
+          "icon": "assets/items/woodenpath.png",
+          "qty": 3
+        }
+      ]
+    },
     "marineshop": {
       "name": "Marine shop",
       "flavor": "Just power up the cash register, and you'll be ready for business in no time-even underwater!",
@@ -25423,22 +30218,6 @@
           "name": "Water",
           "icon": "assets/items/water.png",
           "qty": 1
-        }
-      ]
-    },
-    "roadsign": {
-      "name": "Road Sign",
-      "flavor": "A solitary sign by the middle of the road. Pokémon might head in the arrow's direction",
-      "reqs": [
-        {
-          "name": "Arrow sign",
-          "icon": "assets/items/arrowsign.png",
-          "qty": 1
-        },
-        {
-          "name": "Wooden path",
-          "icon": "assets/items/woodenpath.png",
-          "qty": 3
         }
       ]
     },
@@ -25479,6 +30258,22 @@
         }
       ]
     },
+    "chirpingrecital": {
+      "name": "Chirping recital",
+      "flavor": "Bird Pokémon may swoop in and use the microphone to show off their singing skills",
+      "reqs": [
+        {
+          "name": "Perch",
+          "icon": "assets/items/perch.png",
+          "qty": 1
+        },
+        {
+          "name": "Standing mic",
+          "icon": "assets/items/standingmic.png",
+          "qty": 1
+        }
+      ]
+    },
     "hometheater": {
       "name": "Home theater",
       "flavor": "Some big speakers and a TV make this space feel just likea  movie theater",
@@ -25496,22 +30291,6 @@
         {
           "name": "Television",
           "icon": "assets/items/television.png",
-          "qty": 1
-        }
-      ]
-    },
-    "chirpingrecital": {
-      "name": "Chirping recital",
-      "flavor": "Bird Pokémon may swoop in and use the microphone to show off their singing skills",
-      "reqs": [
-        {
-          "name": "Perch",
-          "icon": "assets/items/perch.png",
-          "qty": 1
-        },
-        {
-          "name": "Standing mic",
-          "icon": "assets/items/standingmic.png",
           "qty": 1
         }
       ]
@@ -25712,14 +30491,40 @@
         }
       ]
     },
-    "breezyflowerbed": {
-      "name": "Breezy flower bed",
-      "flavor": "A bed of refreshing seashore flowers. Pokémon are drawn in by its gentle scent",
+    "squeezy-horntraintracks": {
+      "name": "Squeezy-horn train tracks",
+      "flavor": "All aboard at the sound of the horn! Full steam ahead toward the toy-brick tower!",
       "reqs": [
         {
-          "name": "Seashore flowers",
-          "icon": "assets/items/seashoreflowers.png",
-          "qty": 4
+          "name": "Toy train set",
+          "icon": "assets/items/toytrainset.png",
+          "qty": 1
+        },
+        {
+          "name": "Squeezy horn",
+          "icon": "assets/items/squeezyhorn.png",
+          "qty": 1
+        },
+        {
+          "name": "Toy blocks",
+          "icon": "assets/items/toyblocks.png",
+          "qty": 1
+        }
+      ]
+    },
+    "fittingroomandclothes": {
+      "name": "Fitting room and clothes",
+      "flavor": "Once you've chosen all the clothes you like, try them on in the fitting room!",
+      "reqs": [
+        {
+          "name": "Fitting room",
+          "icon": "assets/items/fittingroom.png",
+          "qty": 1
+        },
+        {
+          "name": "Clothing rack",
+          "icon": "assets/items/clothingrack.png",
+          "qty": 1
         }
       ]
     },
@@ -25736,6 +30541,17 @@
           "name": "Large mirror",
           "icon": "assets/items/largemirror.png",
           "qty": 1
+        }
+      ]
+    },
+    "breezyflowerbed": {
+      "name": "Breezy flower bed",
+      "flavor": "A bed of refreshing seashore flowers. Pokémon are drawn in by its gentle scent",
+      "reqs": [
+        {
+          "name": "Seashore flowers",
+          "icon": "assets/items/seashoreflowers.png",
+          "qty": 4
         }
       ]
     },
@@ -25838,27 +30654,6 @@
         }
       ]
     },
-    "graveoffering": {
-      "name": "Grave offering",
-      "flavor": "Candles and plated food placed silently before a gravestone. Pretty creepy…",
-      "reqs": [
-        {
-          "name": "Gravestone",
-          "icon": "assets/items/gravestone.png",
-          "qty": 1
-        },
-        {
-          "name": "Slender candle",
-          "icon": "assets/items/slendercandle.png",
-          "qty": 2
-        },
-        {
-          "name": "Plated food",
-          "icon": "assets/items/platedfood.png",
-          "qty": 1
-        }
-      ]
-    },
     "creepygraveoffering": {
       "name": "Creepy grave offering",
       "flavor": "Light the candles by the gravestone to add some swaying blue flames for double the eeriness",
@@ -25877,6 +30672,27 @@
           "name": "Plated food",
           "icon": "assets/items/platedfood.png",
           "qty": null
+        }
+      ]
+    },
+    "graveoffering": {
+      "name": "Grave offering",
+      "flavor": "Candles and plated food placed silently before a gravestone. Pretty creepy…",
+      "reqs": [
+        {
+          "name": "Gravestone",
+          "icon": "assets/items/gravestone.png",
+          "qty": 1
+        },
+        {
+          "name": "Slender candle",
+          "icon": "assets/items/slendercandle.png",
+          "qty": 2
+        },
+        {
+          "name": "Plated food",
+          "icon": "assets/items/platedfood.png",
+          "qty": 1
         }
       ]
     },
@@ -25901,6 +30717,27 @@
         }
       ]
     },
+    "all-grown-upmakeupstand": {
+      "name": "All-grown-up makeup stand",
+      "flavor": "Before you head out, look in the mirror and choose your look for the day!",
+      "reqs": [
+        {
+          "name": "School handbag",
+          "icon": "assets/items/schoolhandbag.png",
+          "qty": 1
+        },
+        {
+          "name": "Dresser (any)",
+          "icon": null,
+          "qty": 1
+        },
+        {
+          "name": "Seat (any)",
+          "icon": null,
+          "qty": 1
+        }
+      ]
+    },
     "piping-hotlava": {
       "name": "Piping-hot lava",
       "flavor": "Nothin' but piping-hot lava here! Fire-type Pokémon simply can't resist visiting",
@@ -25913,6 +30750,22 @@
         {
           "name": "Lava",
           "icon": "assets/items/lava.png",
+          "qty": 2
+        }
+      ]
+    },
+    "mysteriousmagicshow": {
+      "name": "Mysterious magic show",
+      "flavor": "Once the smoke starts billowing out, the stage is set for magic tricks. Let the mysterious show begin!",
+      "reqs": [
+        {
+          "name": "Magic box",
+          "icon": "assets/items/magicbox.png",
+          "qty": 1
+        },
+        {
+          "name": "Smoke machine",
+          "icon": "assets/items/smokemachine.png",
           "qty": 2
         }
       ]
@@ -25960,22 +30813,6 @@
         }
       ]
     },
-    "jawfossildisplay": {
-      "name": "Jaw Fossil display",
-      "flavor": "A display of an ancient Pokémon fossil. It features a piece of a jawbone that could crush anything,",
-      "reqs": [
-        {
-          "name": "Pedestal",
-          "icon": "assets/items/pedestal.png",
-          "qty": 1
-        },
-        {
-          "name": "Jaw Fossil",
-          "icon": "assets/items/jawfossil.png",
-          "qty": 1
-        }
-      ]
-    },
     "despotfossildisplay": {
       "name": "Despot fossil display",
       "flavor": "A display of ancient Pokémon fossils. This fine skeletal specimen was once the ruler of the land.",
@@ -26007,6 +30844,22 @@
         }
       ]
     },
+    "jawfossildisplay": {
+      "name": "Jaw Fossil display",
+      "flavor": "A display of an ancient Pokémon fossil. It features a piece of a jawbone that could crush anything,",
+      "reqs": [
+        {
+          "name": "Pedestal",
+          "icon": "assets/items/pedestal.png",
+          "qty": 1
+        },
+        {
+          "name": "Jaw Fossil",
+          "icon": "assets/items/jawfossil.png",
+          "qty": 1
+        }
+      ]
+    },
     "sailfossildisplay": {
       "name": "Sail Fossil display",
       "flavor": "A display of an ancient Pokémon fossil. This piece of neck sail was once frozen in ice.",
@@ -26020,6 +30873,27 @@
           "name": "Sail Fossil",
           "icon": "assets/items/sailfossil.png",
           "qty": 1
+        }
+      ]
+    },
+    "lovelyribboncake": {
+      "name": "Lovely ribbon cake",
+      "flavor": "The large ribbon and heart decorations make this cake look quite lovely. It tastes incredibly sweet.",
+      "reqs": [
+        {
+          "name": "Seat",
+          "icon": "assets/items/seat.png",
+          "qty": 1
+        },
+        {
+          "name": "Table",
+          "icon": "assets/items/table.png",
+          "qty": 1
+        },
+        {
+          "name": "Ribbon Cake",
+          "icon": "assets/items/ribboncake.png",
+          "qty": null
         }
       ]
     },
@@ -26046,27 +30920,6 @@
           "name": "Tundra fossil (tail)",
           "icon": null,
           "qty": 1
-        }
-      ]
-    },
-    "lovelyribboncake": {
-      "name": "Lovely ribbon cake",
-      "flavor": "The large ribbon and heart decorations make this cake look quite lovely. It tastes incredibly sweet.",
-      "reqs": [
-        {
-          "name": "Seat",
-          "icon": "assets/items/seat.png",
-          "qty": 1
-        },
-        {
-          "name": "Table",
-          "icon": "assets/items/table.png",
-          "qty": 1
-        },
-        {
-          "name": "Ribbon Cake",
-          "icon": "assets/items/ribboncake.png",
-          "qty": null
         }
       ]
     },
@@ -26444,6 +31297,69 @@
         }
       ]
     },
+    "abundantapples": {
+      "name": "Abundant apples",
+      "flavor": "Many Syrupy Apples have been harvested here. The air is thick with their sweet scent.",
+      "reqs": [
+        {
+          "name": "Syrupy apple tree",
+          "icon": "assets/items/syrupyappletree.png",
+          "qty": 1
+        },
+        {
+          "name": "Harvest basket",
+          "icon": "assets/items/harvestbasket.png",
+          "qty": 1
+        }
+      ]
+    },
+    "sweetapplepie": {
+      "name": "Sweet apple pie",
+      "flavor": "A perfectly baked apple pie. Sweet juice oozes out with every bite.",
+      "reqs": [
+        {
+          "name": "Apple pie",
+          "icon": "assets/items/applepie.png",
+          "qty": 1
+        },
+        {
+          "name": "Table (any)",
+          "icon": null,
+          "qty": 1
+        },
+        {
+          "name": "Seat (any)",
+          "icon": null,
+          "qty": 1
+        }
+      ]
+    },
+    "applekitchen": {
+      "name": "Apple kitchen",
+      "flavor": "A kitchen full of apple-themed equipment. It makes you want to cook up some delicious sweets.",
+      "reqs": [
+        {
+          "name": "Appley blender",
+          "icon": "assets/items/appleyblender.png",
+          "qty": 1
+        },
+        {
+          "name": "Dipplin mixing bowl",
+          "icon": "assets/items/dipplinmixingbowl.png",
+          "qty": 1
+        },
+        {
+          "name": "Kitchen scale",
+          "icon": "assets/items/kitchenscale.png",
+          "qty": 1
+        },
+        {
+          "name": "Kitchen table",
+          "icon": "assets/items/kitchentable.png",
+          "qty": 3
+        }
+      ]
+    },
     "lazy-photoalbumscrolling": {
       "name": "Lazy-photo album scrolling",
       "flavor": "Kick back with a drink in your hand and use the tablet to reminisce over some photos",
@@ -26508,6 +31424,43 @@
         {
           "name": "Standing mic",
           "icon": "assets/items/standingmic.png",
+          "qty": 1
+        }
+      ]
+    },
+    "accessoryshop": {
+      "name": "Accessory shop",
+      "flavor": "A shop where a Pokémon who likes fahion will show off accessories!",
+      "reqs": [
+        {
+          "name": "School handbag",
+          "icon": "assets/items/schoolhandbag.png",
+          "qty": 1
+        },
+        {
+          "name": "Table (any)",
+          "icon": null,
+          "qty": 4
+        }
+      ]
+    },
+    "sweetsoverload": {
+      "name": "Sweets overload",
+      "flavor": "Being surrounded by all this sweet furniture will make you want to take your sweet time!",
+      "reqs": [
+        {
+          "name": "Sweet bed",
+          "icon": "assets/items/sweetbed.png",
+          "qty": 1
+        },
+        {
+          "name": "Sweet table",
+          "icon": "assets/items/sweettable.png",
+          "qty": 1
+        },
+        {
+          "name": "Sweet seat",
+          "icon": "assets/items/sweetseat.png",
           "qty": 1
         }
       ]
@@ -26616,27 +31569,6 @@
         }
       ]
     },
-    "bestbreadbakery": {
-      "name": "Best bread bakery",
-      "flavor": "Prepare some side dishes while you wait for bread to finish baking.",
-      "reqs": [
-        {
-          "name": "Bread oven",
-          "icon": "assets/items/breadoven.png",
-          "qty": 1
-        },
-        {
-          "name": "Counter",
-          "icon": "assets/items/counter.png",
-          "qty": 2
-        },
-        {
-          "name": "Plated food",
-          "icon": "assets/items/platedfood.png",
-          "qty": 1
-        }
-      ]
-    },
     "oversizeddumpingground": {
       "name": "Oversized dumping ground",
       "flavor": "A dumping ground where you can even throw away large items. Unwanted appliances can go here!",
@@ -26659,6 +31591,27 @@
         {
           "name": "Microwave oven",
           "icon": "assets/items/microwaveoven.png",
+          "qty": 1
+        }
+      ]
+    },
+    "bestbreadbakery": {
+      "name": "Best bread bakery",
+      "flavor": "Prepare some side dishes while you wait for bread to finish baking.",
+      "reqs": [
+        {
+          "name": "Bread oven",
+          "icon": "assets/items/breadoven.png",
+          "qty": 1
+        },
+        {
+          "name": "Counter",
+          "icon": "assets/items/counter.png",
+          "qty": 2
+        },
+        {
+          "name": "Plated food",
+          "icon": "assets/items/platedfood.png",
           "qty": 1
         }
       ]
@@ -27140,6 +32093,25 @@
         }
       ],
       "specialty": null
+    },
+    {
+      "category": "Bread",
+      "slug": "sweetdecoratedtoast",
+      "name": "Sweet decorated toast",
+      "icon": "assets/items/sweetdecoratedtoast.png",
+      "description": "Cute bread with whipped cream piled on top. Powers up Cut when eaten.",
+      "pp": null,
+      "ingredients": [
+        {
+          "name": "Wheat",
+          "icon": "assets/items/wheat.png"
+        },
+        {
+          "name": "Honey",
+          "icon": "assets/items/honey.png"
+        }
+      ],
+      "specialty": "Trendsetting"
     },
     {
       "category": "Steak",
