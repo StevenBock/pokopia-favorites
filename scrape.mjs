@@ -62,7 +62,8 @@ for (const cat of cats) {
   const html = await get(`${BASE}/favorites/${cat.slug}.shtml`)
   if (!html) { console.log(`  (no page) ${cat.slug}`); continue }
   // items table rows: <a href="/pokemonpokopia/items/SLUG.shtml">...<img ... alt="NAME"
-  for (const m of html.matchAll(/\/pokemonpokopia\/items\/([\w-]+)\.shtml"><img[^>]*alt="([^"]+)"/g)) {
+  // the tag column (Toy, Decoration, ...) links to items/ too, but has a <br /> label after its image; those aren't items
+  for (const m of html.matchAll(/\/pokemonpokopia\/items\/([\w-]+)\.shtml"><img[^>]*alt="([^"]+)"[^>]*>(?!\s*<br)/g)) {
     const slug = m[1]
     const it = items.get(slug) || { slug, name: ent(m[2]), icon: `${BASE}/items/${slug}.png`, categories: new Set() }
     it.categories.add(cat.name)

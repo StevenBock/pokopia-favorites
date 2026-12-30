@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-30T22:49:39.908Z",
+  "scrapedAt": "2026-12-30T23:00:19.462Z",
   "source": "serebii.net",
   "pokemon": [
     {
@@ -18571,52 +18571,6 @@
       ]
     },
     {
-      "name": "Decoration",
-      "slug": "decoration",
-      "icon": "assets/items/decoration.png",
-      "categories": [
-        "Blocky stuff",
-        "Cleanliness",
-        "Colorful stuff",
-        "Complicated stuff",
-        "Construction",
-        "Containers",
-        "Cute stuff",
-        "Electronics",
-        "Fabric",
-        "Garbage",
-        "Gatherings",
-        "Glass stuff",
-        "Group Activities",
-        "Hard stuff",
-        "Healing",
-        "Letters and words",
-        "Looks like food",
-        "Lots of dirt",
-        "Lots of fire",
-        "Lots of nature",
-        "Lots of water",
-        "Luxury",
-        "Metal stuff",
-        "Nice breezes",
-        "Ocean vibes",
-        "Pretty flowers",
-        "Round stuff",
-        "Sharp stuff",
-        "Shiny stuff",
-        "Slender objects",
-        "Soft stuff",
-        "Spinning stuff",
-        "Spooky stuff",
-        "Stone stuff",
-        "Strange stuff",
-        "Symbols",
-        "Watching stuff",
-        "Wobbly stuff",
-        "Wooden stuff"
-      ]
-    },
-    {
       "name": "Decorative bookshelf",
       "slug": "decorativebookshelf",
       "icon": "assets/items/decorativebookshelf.png",
@@ -23461,40 +23415,6 @@
       ]
     },
     {
-      "name": "Relaxation",
-      "slug": "relaxation",
-      "icon": "assets/items/relaxation.png",
-      "categories": [
-        "Blocky stuff",
-        "Cleanliness",
-        "Colorful stuff",
-        "Cute stuff",
-        "Electronics",
-        "Fabric",
-        "Group Activities",
-        "Hard stuff",
-        "Looks like food",
-        "Lots of fire",
-        "Lots of nature",
-        "Lots of water",
-        "Luxury",
-        "Metal stuff",
-        "Ocean vibes",
-        "Play spaces",
-        "Pretty flowers",
-        "Rides",
-        "Round stuff",
-        "Shiny stuff",
-        "Soft stuff",
-        "Spinning stuff",
-        "Spooky stuff",
-        "Stone stuff",
-        "Watching stuff",
-        "Wobbly stuff",
-        "Wooden stuff"
-      ]
-    },
-    {
       "name": "Repel",
       "slug": "repel",
       "icon": "assets/items/repel.png",
@@ -23673,17 +23593,6 @@
         "Lots of dirt",
         "Lots of nature",
         "Round stuff"
-      ]
-    },
-    {
-      "name": "Road",
-      "slug": "road",
-      "icon": "assets/items/road.png",
-      "categories": [
-        "Construction",
-        "Hard stuff",
-        "Metal stuff",
-        "Stone stuff"
       ]
     },
     {
@@ -25771,56 +25680,6 @@
       ]
     },
     {
-      "name": "Toy",
-      "slug": "toy",
-      "icon": "assets/items/toy.png",
-      "categories": [
-        "Blocky stuff",
-        "Cleanliness",
-        "Colorful stuff",
-        "Complicated stuff",
-        "Construction",
-        "Containers",
-        "Cute stuff",
-        "Electronics",
-        "Exercise",
-        "Fabric",
-        "Garbage",
-        "Gatherings",
-        "Glass stuff",
-        "Group Activities",
-        "Hard stuff",
-        "Healing",
-        "Letters and words",
-        "Looks like food",
-        "Lots of dirt",
-        "Lots of fire",
-        "Lots of nature",
-        "Lots of water",
-        "Luxury",
-        "Metal stuff",
-        "Nice breezes",
-        "Noisy stuff",
-        "Ocean vibes",
-        "Play spaces",
-        "Pretty flowers",
-        "Rides",
-        "Round stuff",
-        "Sharp stuff",
-        "Shiny stuff",
-        "Slender objects",
-        "Soft stuff",
-        "Spinning stuff",
-        "Spooky stuff",
-        "Stone stuff",
-        "Strange stuff",
-        "Symbols",
-        "Watching stuff",
-        "Wobbly stuff",
-        "Wooden stuff"
-      ]
-    },
-    {
       "name": "Toy blocks",
       "slug": "toyblocks",
       "icon": "assets/items/toyblocks.png",
@@ -26719,6 +26578,22 @@
         }
       ]
     },
+    "hydratedtallgrass": {
+      "name": "Hydrated tall grass",
+      "flavor": "Tall grass along the water's edge. A habitat thriving with energy thanks to an abundance of water",
+      "reqs": [
+        {
+          "name": "Tall Grass",
+          "icon": "assets/items/tallgrass.png",
+          "qty": 4
+        },
+        {
+          "name": "Water",
+          "icon": "assets/items/water.png",
+          "qty": 2
+        }
+      ]
+    },
     "floatingintheshade": {
       "name": "Floating in the shade",
       "flavor": "Have fun on the inflatable boat! If you get tired, you can take a break under the umbrella",
@@ -26732,22 +26607,6 @@
           "name": "Beach Parasol",
           "icon": "assets/items/beachparasol.png",
           "qty": 1
-        },
-        {
-          "name": "Water",
-          "icon": "assets/items/water.png",
-          "qty": 2
-        }
-      ]
-    },
-    "hydratedtallgrass": {
-      "name": "Hydrated tall grass",
-      "flavor": "Tall grass along the water's edge. A habitat thriving with energy thanks to an abundance of water",
-      "reqs": [
-        {
-          "name": "Tall Grass",
-          "icon": "assets/items/tallgrass.png",
-          "qty": 4
         },
         {
           "name": "Water",
@@ -26942,17 +26801,6 @@
         }
       ]
     },
-    "fluffyflowerbed": {
-      "name": "Fluffy flower bed",
-      "flavor": "A cute field full of lots of puffy skyland flowers",
-      "reqs": [
-        {
-          "name": "Skyland flowers",
-          "icon": "assets/items/skylandflowers.png",
-          "qty": 4
-        }
-      ]
-    },
     "nineflames": {
       "name": "Nine flames",
       "flavor": "The gentle sway of these nine blazing flames gives their surroundings a subtly mystical ambeience",
@@ -26961,6 +26809,17 @@
           "name": "Firepit",
           "icon": "assets/items/firepit.png",
           "qty": 9
+        }
+      ]
+    },
+    "fluffyflowerbed": {
+      "name": "Fluffy flower bed",
+      "flavor": "A cute field full of lots of puffy skyland flowers",
+      "reqs": [
+        {
+          "name": "Skyland flowers",
+          "icon": "assets/items/skylandflowers.png",
+          "qty": 4
         }
       ]
     },
@@ -27022,38 +26881,6 @@
         }
       ]
     },
-    "parkbench": {
-      "name": "Park bench",
-      "flavor": "After eating a snack, put your trash in the trash can. …Think Pokémon can remember to do that?",
-      "reqs": [
-        {
-          "name": "Seat (Wide)",
-          "icon": null,
-          "qty": 1
-        },
-        {
-          "name": "Garbage Bin",
-          "icon": "assets/items/garbagebin.png",
-          "qty": 1
-        }
-      ]
-    },
-    "tropicalvibes": {
-      "name": "Tropical vibes",
-      "flavor": "Seashore flowers rest beneath the leaves of a palm tree. Their tropical aroma drifts around the area",
-      "reqs": [
-        {
-          "name": "Large palm tree",
-          "icon": "assets/items/largepalmtree.png",
-          "qty": 1
-        },
-        {
-          "name": "seashore flowers",
-          "icon": "assets/items/seashoreflowers.png",
-          "qty": 4
-        }
-      ]
-    },
     "chanseyrestingarea": {
       "name": "Chansey Resting area",
       "flavor": "A peaceful, refreshing spot to take a break while Chansey watches over you",
@@ -27075,6 +26902,22 @@
         }
       ]
     },
+    "parkbench": {
+      "name": "Park bench",
+      "flavor": "After eating a snack, put your trash in the trash can. …Think Pokémon can remember to do that?",
+      "reqs": [
+        {
+          "name": "Seat (Wide)",
+          "icon": null,
+          "qty": 1
+        },
+        {
+          "name": "Garbage Bin",
+          "icon": "assets/items/garbagebin.png",
+          "qty": 1
+        }
+      ]
+    },
     "elevatedflowerbed": {
       "name": "Elevated flower bed",
       "flavor": "A bed of flowers blooming at high elevation. The wind carries their sweet aroma all around",
@@ -27088,6 +26931,22 @@
           "name": "High-up location",
           "icon": "assets/items/high-uplocation.png",
           "qty": null
+        }
+      ]
+    },
+    "tropicalvibes": {
+      "name": "Tropical vibes",
+      "flavor": "Seashore flowers rest beneath the leaves of a palm tree. Their tropical aroma drifts around the area",
+      "reqs": [
+        {
+          "name": "Large palm tree",
+          "icon": "assets/items/largepalmtree.png",
+          "qty": 1
+        },
+        {
+          "name": "seashore flowers",
+          "icon": "assets/items/seashoreflowers.png",
+          "qty": 4
         }
       ]
     },
@@ -27139,6 +26998,22 @@
         }
       ]
     },
+    "tree-shadedredtallgrass": {
+      "name": "Tree-shaded red tall grass",
+      "flavor": "Pokmon are drawn to this place, invited by the damp aroma of the red tall grass.",
+      "reqs": [
+        {
+          "name": "Red tall grass",
+          "icon": "assets/items/redtallgrass.png",
+          "qty": 4
+        },
+        {
+          "name": "Large tree",
+          "icon": "assets/items/largetree.png",
+          "qty": 1
+        }
+      ]
+    },
     "containersnacking": {
       "name": "Container snacking",
       "flavor": "Looks like someone snuck a snack by some storage containers. Pokémon might like a spot like this",
@@ -27161,22 +27036,6 @@
         {
           "name": "Plated food",
           "icon": "assets/items/platedfood.png",
-          "qty": 1
-        }
-      ]
-    },
-    "tree-shadedredtallgrass": {
-      "name": "Tree-shaded red tall grass",
-      "flavor": "Pokmon are drawn to this place, invited by the damp aroma of the red tall grass.",
-      "reqs": [
-        {
-          "name": "Red tall grass",
-          "icon": "assets/items/redtallgrass.png",
-          "qty": 4
-        },
-        {
-          "name": "Large tree",
-          "icon": "assets/items/largetree.png",
           "qty": 1
         }
       ]
@@ -27234,6 +27093,27 @@
         }
       ]
     },
+    "hot-springshower": {
+      "name": "Hot-spring shower",
+      "flavor": "You can't jump in the hot spring without rinsing off at a shower first! Pokémon might enjoy soaking here",
+      "reqs": [
+        {
+          "name": "Shower",
+          "icon": "assets/items/shower.png",
+          "qty": 1
+        },
+        {
+          "name": "Seat",
+          "icon": "assets/items/seat.png",
+          "qty": 1
+        },
+        {
+          "name": "Hot-spring water",
+          "icon": "assets/items/hot-springwater.png",
+          "qty": 2
+        }
+      ]
+    },
     "evilorganizationhq": {
       "name": "Evil organization HQ",
       "flavor": "A comfy couch in front of an organization's emblem. Sitting here makes you feel like a boss.",
@@ -27267,27 +27147,6 @@
         {
           "name": "Toy",
           "icon": "assets/items/toy.png",
-          "qty": 2
-        }
-      ]
-    },
-    "hot-springshower": {
-      "name": "Hot-spring shower",
-      "flavor": "You can't jump in the hot spring without rinsing off at a shower first! Pokémon might enjoy soaking here",
-      "reqs": [
-        {
-          "name": "Shower",
-          "icon": "assets/items/shower.png",
-          "qty": 1
-        },
-        {
-          "name": "Seat",
-          "icon": "assets/items/seat.png",
-          "qty": 1
-        },
-        {
-          "name": "Hot-spring water",
-          "icon": "assets/items/hot-springwater.png",
           "qty": 2
         }
       ]
@@ -27360,6 +27219,38 @@
         }
       ]
     },
+    "hydratedfluffyflowerbed": {
+      "name": "Hydrated fluffy flower bed",
+      "flavor": "Water can't diminish the gentle aroma wafting from these skyland flowers.",
+      "reqs": [
+        {
+          "name": "Skyland flowers",
+          "icon": "assets/items/skylandflowers.png",
+          "qty": 4
+        },
+        {
+          "name": "Water",
+          "icon": "assets/items/water.png",
+          "qty": 2
+        }
+      ]
+    },
+    "squeakyclean": {
+      "name": "Squeaky clean",
+      "flavor": "Put lots of cleaner on the Mareep spone and make that bathroom shine",
+      "reqs": [
+        {
+          "name": "Bathtub",
+          "icon": "assets/items/bathtub.png",
+          "qty": 1
+        },
+        {
+          "name": "Cleaning supplies",
+          "icon": "assets/items/cleaningsupplies.png",
+          "qty": 1
+        }
+      ]
+    },
     "sewerholeinspection": {
       "name": "Sewer hole inspection",
       "flavor": "Looks like repairs are being carried out here. Only workers are allowed in-no exceptions!",
@@ -27383,38 +27274,6 @@
           "name": "Traffic cone",
           "icon": "assets/items/trafficcone.png",
           "qty": 1
-        }
-      ]
-    },
-    "squeakyclean": {
-      "name": "Squeaky clean",
-      "flavor": "Put lots of cleaner on the Mareep spone and make that bathroom shine",
-      "reqs": [
-        {
-          "name": "Bathtub",
-          "icon": "assets/items/bathtub.png",
-          "qty": 1
-        },
-        {
-          "name": "Cleaning supplies",
-          "icon": "assets/items/cleaningsupplies.png",
-          "qty": 1
-        }
-      ]
-    },
-    "hydratedfluffyflowerbed": {
-      "name": "Hydrated fluffy flower bed",
-      "flavor": "Water can't diminish the gentle aroma wafting from these skyland flowers.",
-      "reqs": [
-        {
-          "name": "Skyland flowers",
-          "icon": "assets/items/skylandflowers.png",
-          "qty": 4
-        },
-        {
-          "name": "Water",
-          "icon": "assets/items/water.png",
-          "qty": 2
         }
       ]
     },
@@ -27471,27 +27330,6 @@
         }
       ]
     },
-    "boxtotherhythm": {
-      "name": "Box to the rhythm",
-      "flavor": "Pokémon can feel the rhythm here and get pumped for a training session",
-      "reqs": [
-        {
-          "name": "Punching bag",
-          "icon": "assets/items/punchingbag.png",
-          "qty": 1
-        },
-        {
-          "name": "Table",
-          "icon": "assets/items/table.png",
-          "qty": 1
-        },
-        {
-          "name": "CD player",
-          "icon": "assets/items/cdplayer.png",
-          "qty": 1
-        }
-      ]
-    },
     "boulder-shadedtallgrass": {
       "name": "Boulder-shaded Tall Grass",
       "flavor": "tall grass near a large boulder. Perfect for hide-and-seek",
@@ -27521,6 +27359,27 @@
           "name": "Red tall grass",
           "icon": "assets/items/redtallgrass.png",
           "qty": 4
+        }
+      ]
+    },
+    "boxtotherhythm": {
+      "name": "Box to the rhythm",
+      "flavor": "Pokémon can feel the rhythm here and get pumped for a training session",
+      "reqs": [
+        {
+          "name": "Punching bag",
+          "icon": "assets/items/punchingbag.png",
+          "qty": 1
+        },
+        {
+          "name": "Table",
+          "icon": "assets/items/table.png",
+          "qty": 1
+        },
+        {
+          "name": "CD player",
+          "icon": "assets/items/cdplayer.png",
+          "qty": 1
         }
       ]
     },
@@ -27624,6 +27483,22 @@
         }
       ]
     },
+    "bedwithaplush": {
+      "name": "Bed with a plush",
+      "flavor": "A bed with a cute doll. Small Pokémon would probably feel safe sleeping here",
+      "reqs": [
+        {
+          "name": "Bed",
+          "icon": "assets/items/bed.png",
+          "qty": 1
+        },
+        {
+          "name": "Doll (any)",
+          "icon": null,
+          "qty": 1
+        }
+      ]
+    },
     "seasidetallgrass": {
       "name": "Seaside Tall Grass",
       "flavor": "Tall grass that stands firm against the spray of saltwater. Good for escaping the seaside heat",
@@ -27640,18 +27515,23 @@
         }
       ]
     },
-    "bedwithaplush": {
-      "name": "Bed with a plush",
-      "flavor": "A bed with a cute doll. Small Pokémon would probably feel safe sleeping here",
+    "fishingpond": {
+      "name": "Fishing pond",
+      "flavor": "Cast a line and wait patiently. Perhaps a Water-type Pokémon will appear!",
       "reqs": [
         {
-          "name": "Bed",
-          "icon": "assets/items/bed.png",
+          "name": "Fishing Rod",
+          "icon": "assets/items/fishingrod.png",
           "qty": 1
         },
         {
-          "name": "Doll (any)",
-          "icon": null,
+          "name": "Seat",
+          "icon": "assets/items/seat.png",
+          "qty": 1
+        },
+        {
+          "name": "Water",
+          "icon": "assets/items/water.png",
           "qty": 1
         }
       ]
@@ -27678,27 +27558,6 @@
         {
           "name": "Jumbled cords",
           "icon": "assets/items/jumbledcords.png",
-          "qty": 1
-        }
-      ]
-    },
-    "fishingpond": {
-      "name": "Fishing pond",
-      "flavor": "Cast a line and wait patiently. Perhaps a Water-type Pokémon will appear!",
-      "reqs": [
-        {
-          "name": "Fishing Rod",
-          "icon": "assets/items/fishingrod.png",
-          "qty": 1
-        },
-        {
-          "name": "Seat",
-          "icon": "assets/items/seat.png",
-          "qty": 1
-        },
-        {
-          "name": "Water",
-          "icon": "assets/items/water.png",
           "qty": 1
         }
       ]
@@ -27809,24 +27668,24 @@
         }
       ]
     },
-    "basintallgrassandcoral": {
-      "name": "Basin tall grass and coral",
-      "flavor": "Bushy tall grass and a variety of corals make this a perfect resting spot for Pokémon",
+    "swayingflowerbedandseaweed": {
+      "name": "Swaying flower bed and seaweed",
+      "flavor": "Flowers and seaweed sway gently beside rugged chimney rocks",
       "reqs": [
         {
-          "name": "Seabed tall grass",
-          "icon": "assets/items/seabedtallgrass.png",
+          "name": "Chimney rocks",
+          "icon": "assets/items/chimneyrocks.png",
+          "qty": 1
+        },
+        {
+          "name": "Seabed flowers",
+          "icon": "assets/items/seabedflowers.png",
           "qty": 4
         },
         {
-          "name": "Small coral",
-          "icon": "assets/items/smallcoral.png",
-          "qty": 1
-        },
-        {
-          "name": "Tall coral",
-          "icon": "assets/items/tallcoral.png",
-          "qty": 1
+          "name": "Lush seaweed",
+          "icon": "assets/items/lushseaweed.png",
+          "qty": 2
         }
       ]
     },
@@ -27846,24 +27705,24 @@
         }
       ]
     },
-    "swayingflowerbedandseaweed": {
-      "name": "Swaying flower bed and seaweed",
-      "flavor": "Flowers and seaweed sway gently beside rugged chimney rocks",
+    "basintallgrassandcoral": {
+      "name": "Basin tall grass and coral",
+      "flavor": "Bushy tall grass and a variety of corals make this a perfect resting spot for Pokémon",
       "reqs": [
         {
-          "name": "Chimney rocks",
-          "icon": "assets/items/chimneyrocks.png",
-          "qty": 1
-        },
-        {
-          "name": "Seabed flowers",
-          "icon": "assets/items/seabedflowers.png",
+          "name": "Seabed tall grass",
+          "icon": "assets/items/seabedtallgrass.png",
           "qty": 4
         },
         {
-          "name": "Lush seaweed",
-          "icon": "assets/items/lushseaweed.png",
-          "qty": 2
+          "name": "Small coral",
+          "icon": "assets/items/smallcoral.png",
+          "qty": 1
+        },
+        {
+          "name": "Tall coral",
+          "icon": "assets/items/tallcoral.png",
+          "qty": 1
         }
       ]
     },
@@ -27999,22 +27858,6 @@
         }
       ]
     },
-    "exerciserestingspot": {
-      "name": "Exercise resting spot",
-      "flavor": "After a fierce training session, Pokémon can rest their tired bodies on this bench",
-      "reqs": [
-        {
-          "name": "Punching Bag",
-          "icon": "assets/items/punchingbag.png",
-          "qty": 1
-        },
-        {
-          "name": "Seat",
-          "icon": "assets/items/seat.png",
-          "qty": 1
-        }
-      ]
-    },
     "trashcollectionsite": {
       "name": "Trash collection site",
       "flavor": "A place to dump everyone's garbage. You might even spot some trash-hunting Pokémon here!",
@@ -28032,6 +27875,22 @@
         {
           "name": "Garbage bags",
           "icon": "assets/items/garbagebags.png",
+          "qty": 1
+        }
+      ]
+    },
+    "exerciserestingspot": {
+      "name": "Exercise resting spot",
+      "flavor": "After a fierce training session, Pokémon can rest their tired bodies on this bench",
+      "reqs": [
+        {
+          "name": "Punching Bag",
+          "icon": "assets/items/punchingbag.png",
+          "qty": 1
+        },
+        {
+          "name": "Seat",
+          "icon": "assets/items/seat.png",
           "qty": 1
         }
       ]
@@ -28152,6 +28011,27 @@
         }
       ]
     },
+    "tropicalseaside": {
+      "name": "Tropical seaside",
+      "flavor": "Kick back by a palm tree and feel the ocean breeze for the full tropical experience",
+      "reqs": [
+        {
+          "name": "Large palm tree",
+          "icon": "assets/items/largepalmtree.png",
+          "qty": 1
+        },
+        {
+          "name": "Hedge",
+          "icon": "assets/items/hedge.png",
+          "qty": 4
+        },
+        {
+          "name": "Ocean Water",
+          "icon": "assets/items/oceanwater.png",
+          "qty": 2
+        }
+      ]
+    },
     "oceanfishingspot": {
       "name": "Ocean fishing spot",
       "flavor": "Ocean fishing can be fun! You may meet different species of Pokémon than you would in fresh water.",
@@ -28169,6 +28049,27 @@
         {
           "name": "Ocean Water",
           "icon": "assets/items/oceanwater.png",
+          "qty": 1
+        }
+      ]
+    },
+    "boundlessbluebeverage": {
+      "name": "Boundless blue beverage",
+      "flavor": "A clear-blue ice-cream float. It's like looking deep into the ocean",
+      "reqs": [
+        {
+          "name": "Seat",
+          "icon": "assets/items/seat.png",
+          "qty": 1
+        },
+        {
+          "name": "Table",
+          "icon": "assets/items/table.png",
+          "qty": 1
+        },
+        {
+          "name": "Soda Float",
+          "icon": "assets/items/sodafloat.png",
           "qty": 1
         }
       ]
@@ -28199,69 +28100,6 @@
         }
       ]
     },
-    "tropicalseaside": {
-      "name": "Tropical seaside",
-      "flavor": "Kick back by a palm tree and feel the ocean breeze for the full tropical experience",
-      "reqs": [
-        {
-          "name": "Large palm tree",
-          "icon": "assets/items/largepalmtree.png",
-          "qty": 1
-        },
-        {
-          "name": "Hedge",
-          "icon": "assets/items/hedge.png",
-          "qty": 4
-        },
-        {
-          "name": "Ocean Water",
-          "icon": "assets/items/oceanwater.png",
-          "qty": 2
-        }
-      ]
-    },
-    "boundlessbluebeverage": {
-      "name": "Boundless blue beverage",
-      "flavor": "A clear-blue ice-cream float. It's like looking deep into the ocean",
-      "reqs": [
-        {
-          "name": "Seat",
-          "icon": "assets/items/seat.png",
-          "qty": 1
-        },
-        {
-          "name": "Table",
-          "icon": "assets/items/table.png",
-          "qty": 1
-        },
-        {
-          "name": "Soda Float",
-          "icon": "assets/items/sodafloat.png",
-          "qty": 1
-        }
-      ]
-    },
-    "electrifyingpotatoes": {
-      "name": "Electrifying potatoes",
-      "flavor": "A basket of crispy potato stars. They're shockingly delicious!",
-      "reqs": [
-        {
-          "name": "Seat",
-          "icon": "assets/items/seat.png",
-          "qty": 1
-        },
-        {
-          "name": "Table",
-          "icon": "assets/items/table.png",
-          "qty": 1
-        },
-        {
-          "name": "Fried Potatoes",
-          "icon": "assets/items/friedpotatoes.png",
-          "qty": 1
-        }
-      ]
-    },
     "burning-hotspice": {
       "name": "Burning-hot spice",
       "flavor": "Putting hot sauce on this round pizza will make it so spicy that you'll feel like you're breathing fire.",
@@ -28283,18 +28121,23 @@
         }
       ]
     },
-    "simplebathroom": {
-      "name": "Simple bathroom",
-      "flavor": "An ordinary bathroom. Pokémon might stop by to wash themselves.",
+    "electrifyingpotatoes": {
+      "name": "Electrifying potatoes",
+      "flavor": "A basket of crispy potato stars. They're shockingly delicious!",
       "reqs": [
         {
-          "name": "Shower",
-          "icon": "assets/items/shower.png",
+          "name": "Seat",
+          "icon": "assets/items/seat.png",
           "qty": 1
         },
         {
-          "name": "Bathtub",
-          "icon": "assets/items/bathtub.png",
+          "name": "Table",
+          "icon": "assets/items/table.png",
+          "qty": 1
+        },
+        {
+          "name": "Fried Potatoes",
+          "icon": "assets/items/friedpotatoes.png",
           "qty": 1
         }
       ]
@@ -28335,22 +28178,6 @@
         }
       ]
     },
-    "tree-shadedsnoozingsnorlax": {
-      "name": "Tree-shaded snoozing Snorlax",
-      "flavor": "Pokémon might come here mistakenly thinking that this is an actual sleeping Snorlax!",
-      "reqs": [
-        {
-          "name": "Large tree",
-          "icon": "assets/items/largetree.png",
-          "qty": 1
-        },
-        {
-          "name": "Naptime bed",
-          "icon": "assets/items/naptimebed.png",
-          "qty": null
-        }
-      ]
-    },
     "watersidedinghy": {
       "name": "Waterside dinghy",
       "flavor": "Board the canoe, or just enjoy some tranquil time relaxing by the waterside",
@@ -28373,6 +28200,38 @@
         {
           "name": "High-up location",
           "icon": "assets/items/high-uplocation.png",
+          "qty": 1
+        }
+      ]
+    },
+    "tree-shadedsnoozingsnorlax": {
+      "name": "Tree-shaded snoozing Snorlax",
+      "flavor": "Pokémon might come here mistakenly thinking that this is an actual sleeping Snorlax!",
+      "reqs": [
+        {
+          "name": "Large tree",
+          "icon": "assets/items/largetree.png",
+          "qty": 1
+        },
+        {
+          "name": "Naptime bed",
+          "icon": "assets/items/naptimebed.png",
+          "qty": null
+        }
+      ]
+    },
+    "simplebathroom": {
+      "name": "Simple bathroom",
+      "flavor": "An ordinary bathroom. Pokémon might stop by to wash themselves.",
+      "reqs": [
+        {
+          "name": "Shower",
+          "icon": "assets/items/shower.png",
+          "qty": 1
+        },
+        {
+          "name": "Bathtub",
+          "icon": "assets/items/bathtub.png",
           "qty": 1
         }
       ]
@@ -28409,6 +28268,27 @@
         }
       ]
     },
+    "canoedock": {
+      "name": "Canoe dock",
+      "flavor": "A cozy little canoe dock. Pokémon may come by to ride the canoe",
+      "reqs": [
+        {
+          "name": "Canoe",
+          "icon": "assets/items/canoe.png",
+          "qty": 1
+        },
+        {
+          "name": "Floating logs",
+          "icon": "assets/items/floatinglogs.png",
+          "qty": 2
+        },
+        {
+          "name": "Water",
+          "icon": "assets/items/water.png",
+          "qty": 2
+        }
+      ]
+    },
     "toppop": {
       "name": "Top pop",
       "flavor": "The colorful pop-art furniture gives off a cheerful atmosphere that'll lift your spirits in no time!",
@@ -28438,27 +28318,6 @@
           "name": "Seabed tall grass",
           "icon": "assets/items/seabedtallgrass.png",
           "qty": null
-        }
-      ]
-    },
-    "canoedock": {
-      "name": "Canoe dock",
-      "flavor": "A cozy little canoe dock. Pokémon may come by to ride the canoe",
-      "reqs": [
-        {
-          "name": "Canoe",
-          "icon": "assets/items/canoe.png",
-          "qty": 1
-        },
-        {
-          "name": "Floating logs",
-          "icon": "assets/items/floatinglogs.png",
-          "qty": 2
-        },
-        {
-          "name": "Water",
-          "icon": "assets/items/water.png",
-          "qty": 2
         }
       ]
     },
@@ -28994,23 +28853,23 @@
         }
       ]
     },
-    "breezyrelaxationzone": {
-      "name": "Breezy relaxation zone",
-      "flavor": "Lounge around and enjoy the fan's breeze. Pokémon may be fascinated by the TV.",
+    "marinemakeupstand": {
+      "name": "Marine makeup stand",
+      "flavor": "An elegant space adorned with shell and pearl furniture. You could probably get extra stylish here.",
       "reqs": [
         {
-          "name": "Futon",
-          "icon": "assets/items/futon.png",
+          "name": "Marine closet",
+          "icon": "assets/items/marinecloset.png",
           "qty": 1
         },
         {
-          "name": "Retro television",
-          "icon": "assets/items/retrotelevision.png",
+          "name": "Marine dresser",
+          "icon": "assets/items/marinedresser.png",
           "qty": 1
         },
         {
-          "name": "Fan",
-          "icon": "assets/items/fan.png",
+          "name": "Marine chair",
+          "icon": "assets/items/marinechair.png",
           "qty": 1
         }
       ]
@@ -29031,23 +28890,23 @@
         }
       ]
     },
-    "marinemakeupstand": {
-      "name": "Marine makeup stand",
-      "flavor": "An elegant space adorned with shell and pearl furniture. You could probably get extra stylish here.",
+    "breezyrelaxationzone": {
+      "name": "Breezy relaxation zone",
+      "flavor": "Lounge around and enjoy the fan's breeze. Pokémon may be fascinated by the TV.",
       "reqs": [
         {
-          "name": "Marine closet",
-          "icon": "assets/items/marinecloset.png",
+          "name": "Futon",
+          "icon": "assets/items/futon.png",
           "qty": 1
         },
         {
-          "name": "Marine dresser",
-          "icon": "assets/items/marinedresser.png",
+          "name": "Retro television",
+          "icon": "assets/items/retrotelevision.png",
           "qty": 1
         },
         {
-          "name": "Marine chair",
-          "icon": "assets/items/marinechair.png",
+          "name": "Fan",
+          "icon": "assets/items/fan.png",
           "qty": 1
         }
       ]
@@ -29115,43 +28974,6 @@
         }
       ]
     },
-    "gymfirstaid": {
-      "name": "Gym first aid",
-      "flavor": "A first-aid kit is on hand in case any Pokémon injure themselves exercising",
-      "reqs": [
-        {
-          "name": "Table (any)",
-          "icon": null,
-          "qty": 1
-        },
-        {
-          "name": "Punching bag",
-          "icon": "assets/items/punchingbag.png",
-          "qty": 1
-        },
-        {
-          "name": "First aid kit",
-          "icon": "assets/items/firstaidkit.png",
-          "qty": 1
-        }
-      ]
-    },
-    "vendingmachineset": {
-      "name": "Vending machine set",
-      "flavor": "A trash can beside a vending machine. Doesn't look like there are any empty cans inside",
-      "reqs": [
-        {
-          "name": "Waste bin (any)",
-          "icon": null,
-          "qty": 1
-        },
-        {
-          "name": "Vending Machine",
-          "icon": "assets/items/vendingmachine.png",
-          "qty": 1
-        }
-      ]
-    },
     "cutenessoverload": {
       "name": "Cuteness overload",
       "flavor": "Being surrounded by all this cute furniture will make you feel perfectly pampered",
@@ -29191,6 +29013,43 @@
           "name": "Moss",
           "icon": "assets/items/moss.png",
           "qty": 4
+        }
+      ]
+    },
+    "gymfirstaid": {
+      "name": "Gym first aid",
+      "flavor": "A first-aid kit is on hand in case any Pokémon injure themselves exercising",
+      "reqs": [
+        {
+          "name": "Table (any)",
+          "icon": null,
+          "qty": 1
+        },
+        {
+          "name": "Punching bag",
+          "icon": "assets/items/punchingbag.png",
+          "qty": 1
+        },
+        {
+          "name": "First aid kit",
+          "icon": "assets/items/firstaidkit.png",
+          "qty": 1
+        }
+      ]
+    },
+    "vendingmachineset": {
+      "name": "Vending machine set",
+      "flavor": "A trash can beside a vending machine. Doesn't look like there are any empty cans inside",
+      "reqs": [
+        {
+          "name": "Waste bin (any)",
+          "icon": null,
+          "qty": 1
+        },
+        {
+          "name": "Vending Machine",
+          "icon": "assets/items/vendingmachine.png",
+          "qty": 1
         }
       ]
     },
@@ -29247,6 +29106,32 @@
         }
       ]
     },
+    "muddyplaytime": {
+      "name": "Muddy playtime",
+      "flavor": "Have fun in the muddy water by playing with the toys or riding the floating logs.",
+      "reqs": [
+        {
+          "name": "Windup Inkay",
+          "icon": "assets/items/windupinkay.png",
+          "qty": 1
+        },
+        {
+          "name": "Towel rack",
+          "icon": "assets/items/towelrack.png",
+          "qty": 1
+        },
+        {
+          "name": "Floating logs",
+          "icon": "assets/items/floatinglogs.png",
+          "qty": 1
+        },
+        {
+          "name": "Muddy water",
+          "icon": "assets/items/muddywater.png",
+          "qty": 2
+        }
+      ]
+    },
     "creepychimneyrocks": {
       "name": "Creepy chimney rocks",
       "flavor": "Creepy chimney rocks surrounded by sea moss. Pick up the lantern and take a closer look",
@@ -29286,32 +29171,6 @@
           "name": "Furnace",
           "icon": null,
           "qty": 1
-        }
-      ]
-    },
-    "muddyplaytime": {
-      "name": "Muddy playtime",
-      "flavor": "Have fun in the muddy water by playing with the toys or riding the floating logs.",
-      "reqs": [
-        {
-          "name": "Windup Inkay",
-          "icon": "assets/items/windupinkay.png",
-          "qty": 1
-        },
-        {
-          "name": "Towel rack",
-          "icon": "assets/items/towelrack.png",
-          "qty": 1
-        },
-        {
-          "name": "Floating logs",
-          "icon": "assets/items/floatinglogs.png",
-          "qty": 1
-        },
-        {
-          "name": "Muddy water",
-          "icon": "assets/items/muddywater.png",
-          "qty": 2
         }
       ]
     },
@@ -29357,22 +29216,6 @@
         }
       ]
     },
-    "upliftingduckweed": {
-      "name": "Uplifting duckweed",
-      "flavor": "You can walk on top of the duckweed or jump into the water and float next to them",
-      "reqs": [
-        {
-          "name": "Duckweed",
-          "icon": "assets/items/duckweed.png",
-          "qty": 4
-        },
-        {
-          "name": "Water",
-          "icon": "assets/items/water.png",
-          "qty": 2
-        }
-      ]
-    },
     "hot-springfishingspot": {
       "name": "Hot-spring Fishing Spot",
       "flavor": "Pokémon enjoying a nice dip in the hot spring might be lure in with some bait.",
@@ -29391,22 +29234,6 @@
           "name": "Hot-Spring Water",
           "icon": "assets/items/hot-springwater.png",
           "qty": null
-        }
-      ]
-    },
-    "windyflowerbed": {
-      "name": "Windy Flower Bed",
-      "flavor": "A breeze whooshes over this cool flower bed. As the windmill turns, a floral aroma  spreads far and wide.",
-      "reqs": [
-        {
-          "name": "Windmill",
-          "icon": "assets/items/windmill.png",
-          "qty": 1
-        },
-        {
-          "name": "seashore flowers",
-          "icon": "assets/items/seashoreflowers.png",
-          "qty": 4
         }
       ]
     },
@@ -29433,6 +29260,38 @@
           "name": "Pencil holder",
           "icon": "assets/items/pencilholder.png",
           "qty": 1
+        }
+      ]
+    },
+    "upliftingduckweed": {
+      "name": "Uplifting duckweed",
+      "flavor": "You can walk on top of the duckweed or jump into the water and float next to them",
+      "reqs": [
+        {
+          "name": "Duckweed",
+          "icon": "assets/items/duckweed.png",
+          "qty": 4
+        },
+        {
+          "name": "Water",
+          "icon": "assets/items/water.png",
+          "qty": 2
+        }
+      ]
+    },
+    "windyflowerbed": {
+      "name": "Windy Flower Bed",
+      "flavor": "A breeze whooshes over this cool flower bed. As the windmill turns, a floral aroma  spreads far and wide.",
+      "reqs": [
+        {
+          "name": "Windmill",
+          "icon": "assets/items/windmill.png",
+          "qty": 1
+        },
+        {
+          "name": "seashore flowers",
+          "icon": "assets/items/seashoreflowers.png",
+          "qty": 4
         }
       ]
     },
@@ -29480,27 +29339,6 @@
           "name": "Lighting (any)",
           "icon": null,
           "qty": 1
-        }
-      ]
-    },
-    "heartphotospot": {
-      "name": "Heart photo spot",
-      "flavor": "Sit on the bench and take a lovely picture with the heart in the background!",
-      "reqs": [
-        {
-          "name": "Luminous heart",
-          "icon": "assets/items/luminousheart.png",
-          "qty": 1
-        },
-        {
-          "name": "Seat (wide)",
-          "icon": null,
-          "qty": 1
-        },
-        {
-          "name": "Seashore flowers",
-          "icon": "assets/items/seashoreflowers.png",
-          "qty": 2
         }
       ]
     },
@@ -29583,6 +29421,27 @@
         }
       ]
     },
+    "heartphotospot": {
+      "name": "Heart photo spot",
+      "flavor": "Sit on the bench and take a lovely picture with the heart in the background!",
+      "reqs": [
+        {
+          "name": "Luminous heart",
+          "icon": "assets/items/luminousheart.png",
+          "qty": 1
+        },
+        {
+          "name": "Seat (wide)",
+          "icon": null,
+          "qty": 1
+        },
+        {
+          "name": "Seashore flowers",
+          "icon": "assets/items/seashoreflowers.png",
+          "qty": 2
+        }
+      ]
+    },
     "tantalizingdiningset": {
       "name": "Tantalizing dining set",
       "flavor": "A table set with dishes-and a chair for sitting. Hungry Pokémon might swing by here..",
@@ -29601,6 +29460,22 @@
           "name": "Wooden Stool",
           "icon": "assets/items/woodenstool.png",
           "qty": 1
+        }
+      ]
+    },
+    "mossyhotspring": {
+      "name": "Mossy hot spring",
+      "flavor": "A hot spring surrounded by green moss. Soak up the calming atmosphere as you soak in warm water.",
+      "reqs": [
+        {
+          "name": "Moss",
+          "icon": "assets/items/moss.png",
+          "qty": 4
+        },
+        {
+          "name": "Hot-spring water",
+          "icon": "assets/items/hot-springwater.png",
+          "qty": 2
         }
       ]
     },
@@ -29637,22 +29512,6 @@
         {
           "name": "Lush seaweed",
           "icon": "assets/items/lushseaweed.png",
-          "qty": 2
-        }
-      ]
-    },
-    "mossyhotspring": {
-      "name": "Mossy hot spring",
-      "flavor": "A hot spring surrounded by green moss. Soak up the calming atmosphere as you soak in warm water.",
-      "reqs": [
-        {
-          "name": "Moss",
-          "icon": "assets/items/moss.png",
-          "qty": 4
-        },
-        {
-          "name": "Hot-spring water",
-          "icon": "assets/items/hot-springwater.png",
           "qty": 2
         }
       ]
@@ -29700,22 +29559,6 @@
         }
       ]
     },
-    "birdsonggarden": {
-      "name": "Birdsong garden",
-      "flavor": "A comfy birdhouse with a neatly trimmed hedge. You can almost hear chirping",
-      "reqs": [
-        {
-          "name": "Stylish hedge",
-          "icon": "assets/items/stylishhedge.png",
-          "qty": 1
-        },
-        {
-          "name": "Wooden Birdhouse",
-          "icon": "assets/items/woodenbirdhouse.png",
-          "qty": 1
-        }
-      ]
-    },
     "oceanrestspot": {
       "name": "Ocean rest spot",
       "flavor": "Sit on the cushion beside the coral and relax while gazing at the light.",
@@ -29733,6 +29576,22 @@
         {
           "name": "Lampion",
           "icon": "assets/items/lampion.png",
+          "qty": 1
+        }
+      ]
+    },
+    "birdsonggarden": {
+      "name": "Birdsong garden",
+      "flavor": "A comfy birdhouse with a neatly trimmed hedge. You can almost hear chirping",
+      "reqs": [
+        {
+          "name": "Stylish hedge",
+          "icon": "assets/items/stylishhedge.png",
+          "qty": 1
+        },
+        {
+          "name": "Wooden Birdhouse",
+          "icon": "assets/items/woodenbirdhouse.png",
           "qty": 1
         }
       ]
@@ -29832,22 +29691,6 @@
         }
       ]
     },
-    "trashsitetv": {
-      "name": "Trash site TV",
-      "flavor": "A lone TV left out with the garbage. It looks like it can still be turned on.",
-      "reqs": [
-        {
-          "name": "Garbage bags",
-          "icon": "assets/items/garbagebags.png",
-          "qty": 2
-        },
-        {
-          "name": "Television",
-          "icon": "assets/items/television.png",
-          "qty": 1
-        }
-      ]
-    },
     "welcomingresort": {
       "name": "Welcoming resort",
       "flavor": "Relax on the sofa or lie down on the hammock, and you'll feel like you're in the lap of luxury.",
@@ -29870,6 +29713,22 @@
         {
           "name": "Resort light",
           "icon": "assets/items/resortlight.png",
+          "qty": 1
+        }
+      ]
+    },
+    "trashsitetv": {
+      "name": "Trash site TV",
+      "flavor": "A lone TV left out with the garbage. It looks like it can still be turned on.",
+      "reqs": [
+        {
+          "name": "Garbage bags",
+          "icon": "assets/items/garbagebags.png",
+          "qty": 2
+        },
+        {
+          "name": "Television",
+          "icon": "assets/items/television.png",
           "qty": 1
         }
       ]
@@ -29927,22 +29786,6 @@
         }
       ]
     },
-    "hydratedstylishflowers": {
-      "name": "Hydrated stylish flowers",
-      "flavor": "A field of lovely flowers by the water's edge. There's no doubt it would look great in a picture",
-      "reqs": [
-        {
-          "name": "Lovely flowers",
-          "icon": "assets/items/lovelyflowers.png",
-          "qty": 4
-        },
-        {
-          "name": "Water",
-          "icon": "assets/items/water.png",
-          "qty": 1
-        }
-      ]
-    },
     "surroundedbystars": {
       "name": "Surrounded by stars",
       "flavor": "Surrounded by shining stars and fluffy clouds, you'll feel like you're living in a dream",
@@ -29995,23 +29838,18 @@
         }
       ]
     },
-    "waterwheelspot": {
-      "name": "Waterwheel Spot",
-      "flavor": "This amazing facility generaes electriciy through the power of a waterfall",
+    "hydratedstylishflowers": {
+      "name": "Hydrated stylish flowers",
+      "flavor": "A field of lovely flowers by the water's edge. There's no doubt it would look great in a picture",
       "reqs": [
         {
-          "name": "Waterwheel",
-          "icon": "assets/items/waterwheel.png",
-          "qty": 1
+          "name": "Lovely flowers",
+          "icon": "assets/items/lovelyflowers.png",
+          "qty": 4
         },
         {
           "name": "Water",
           "icon": "assets/items/water.png",
-          "qty": 2
-        },
-        {
-          "name": "Waterfall",
-          "icon": "assets/items/waterfall.png",
           "qty": 1
         }
       ]
@@ -30043,6 +29881,27 @@
         {
           "name": "Plated food",
           "icon": "assets/items/platedfood.png",
+          "qty": 1
+        }
+      ]
+    },
+    "waterwheelspot": {
+      "name": "Waterwheel Spot",
+      "flavor": "This amazing facility generaes electriciy through the power of a waterfall",
+      "reqs": [
+        {
+          "name": "Waterwheel",
+          "icon": "assets/items/waterwheel.png",
+          "qty": 1
+        },
+        {
+          "name": "Water",
+          "icon": "assets/items/water.png",
+          "qty": 2
+        },
+        {
+          "name": "Waterfall",
+          "icon": "assets/items/waterfall.png",
           "qty": 1
         }
       ]
@@ -30095,6 +29954,22 @@
         }
       ]
     },
+    "armorfossildisplay": {
+      "name": "Armor Fossil display",
+      "flavor": "A display of an ancient Pokémon fossil. It features a hard neck frill that looks like a shield.",
+      "reqs": [
+        {
+          "name": "Pedestal",
+          "icon": "assets/items/pedestal.png",
+          "qty": 1
+        },
+        {
+          "name": "Armor Fossil",
+          "icon": "assets/items/armorfossil.png",
+          "qty": 1
+        }
+      ]
+    },
     "headbuttfossildisplay": {
       "name": "Headbutt Fossil display",
       "flavor": "A display of ancient Pokémon fossils. This speciment's skull was harder than steel",
@@ -30117,22 +29992,6 @@
         {
           "name": "Headbutt fossil (tail)",
           "icon": null,
-          "qty": 1
-        }
-      ]
-    },
-    "armorfossildisplay": {
-      "name": "Armor Fossil display",
-      "flavor": "A display of an ancient Pokémon fossil. It features a hard neck frill that looks like a shield.",
-      "reqs": [
-        {
-          "name": "Pedestal",
-          "icon": "assets/items/pedestal.png",
-          "qty": 1
-        },
-        {
-          "name": "Armor Fossil",
-          "icon": "assets/items/armorfossil.png",
           "qty": 1
         }
       ]
@@ -30258,22 +30117,6 @@
         }
       ]
     },
-    "chirpingrecital": {
-      "name": "Chirping recital",
-      "flavor": "Bird Pokémon may swoop in and use the microphone to show off their singing skills",
-      "reqs": [
-        {
-          "name": "Perch",
-          "icon": "assets/items/perch.png",
-          "qty": 1
-        },
-        {
-          "name": "Standing mic",
-          "icon": "assets/items/standingmic.png",
-          "qty": 1
-        }
-      ]
-    },
     "hometheater": {
       "name": "Home theater",
       "flavor": "Some big speakers and a TV make this space feel just likea  movie theater",
@@ -30291,6 +30134,22 @@
         {
           "name": "Television",
           "icon": "assets/items/television.png",
+          "qty": 1
+        }
+      ]
+    },
+    "chirpingrecital": {
+      "name": "Chirping recital",
+      "flavor": "Bird Pokémon may swoop in and use the microphone to show off their singing skills",
+      "reqs": [
+        {
+          "name": "Perch",
+          "icon": "assets/items/perch.png",
+          "qty": 1
+        },
+        {
+          "name": "Standing mic",
+          "icon": "assets/items/standingmic.png",
           "qty": 1
         }
       ]
@@ -30443,17 +30302,6 @@
         }
       ]
     },
-    "freshveggiefield": {
-      "name": "Fresh Veggie Field",
-      "flavor": "Vegetables growing in a nice, wild field. Seems likely to attact Pokémon who enjoy farming",
-      "reqs": [
-        {
-          "name": "Vegetables",
-          "icon": "assets/items/vegetables.png",
-          "qty": 8
-        }
-      ]
-    },
     "largeluggagecarrier": {
       "name": "Large luggage carrier",
       "flavor": "This long, wide cart can fit two large crates",
@@ -30488,6 +30336,17 @@
           "name": "Iron pipes",
           "icon": "assets/items/ironpipes.png",
           "qty": 1
+        }
+      ]
+    },
+    "freshveggiefield": {
+      "name": "Fresh Veggie Field",
+      "flavor": "Vegetables growing in a nice, wild field. Seems likely to attact Pokémon who enjoy farming",
+      "reqs": [
+        {
+          "name": "Vegetables",
+          "icon": "assets/items/vegetables.png",
+          "qty": 8
         }
       ]
     },
@@ -30528,22 +30387,6 @@
         }
       ]
     },
-    "changingarea": {
-      "name": "Changing area",
-      "flavor": "Give your look a once-over in the mirror after you change clothes. A place to become your ideal self!",
-      "reqs": [
-        {
-          "name": "Plain closet",
-          "icon": "assets/items/plaincloset.png",
-          "qty": 1
-        },
-        {
-          "name": "Large mirror",
-          "icon": "assets/items/largemirror.png",
-          "qty": 1
-        }
-      ]
-    },
     "breezyflowerbed": {
       "name": "Breezy flower bed",
       "flavor": "A bed of refreshing seashore flowers. Pokémon are drawn in by its gentle scent",
@@ -30552,27 +30395,6 @@
           "name": "Seashore flowers",
           "icon": "assets/items/seashoreflowers.png",
           "qty": 4
-        }
-      ]
-    },
-    "privatemakeupstand": {
-      "name": "Private makeup stand",
-      "flavor": "The partition helps keep prying eyes away before you're ready for the public",
-      "reqs": [
-        {
-          "name": "Wooden partition",
-          "icon": "assets/items/woodenpartition.png",
-          "qty": 2
-        },
-        {
-          "name": "Plain closet",
-          "icon": "assets/items/plaincloset.png",
-          "qty": 1
-        },
-        {
-          "name": "Dresser (any)",
-          "icon": null,
-          "qty": 1
         }
       ]
     },
@@ -30602,6 +30424,43 @@
         }
       ]
     },
+    "changingarea": {
+      "name": "Changing area",
+      "flavor": "Give your look a once-over in the mirror after you change clothes. A place to become your ideal self!",
+      "reqs": [
+        {
+          "name": "Plain closet",
+          "icon": "assets/items/plaincloset.png",
+          "qty": 1
+        },
+        {
+          "name": "Large mirror",
+          "icon": "assets/items/largemirror.png",
+          "qty": 1
+        }
+      ]
+    },
+    "privatemakeupstand": {
+      "name": "Private makeup stand",
+      "flavor": "The partition helps keep prying eyes away before you're ready for the public",
+      "reqs": [
+        {
+          "name": "Wooden partition",
+          "icon": "assets/items/woodenpartition.png",
+          "qty": 2
+        },
+        {
+          "name": "Plain closet",
+          "icon": "assets/items/plaincloset.png",
+          "qty": 1
+        },
+        {
+          "name": "Dresser (any)",
+          "icon": null,
+          "qty": 1
+        }
+      ]
+    },
     "oceantreasures": {
       "name": "Ocean treasures",
       "flavor": "Sparkling jewelry and a bottled ship. These should be stored very carefully",
@@ -30619,6 +30478,27 @@
         {
           "name": "Sparkling jewelry",
           "icon": "assets/items/sparklingjewelry.png",
+          "qty": 1
+        }
+      ]
+    },
+    "graveoffering": {
+      "name": "Grave offering",
+      "flavor": "Candles and plated food placed silently before a gravestone. Pretty creepy…",
+      "reqs": [
+        {
+          "name": "Gravestone",
+          "icon": "assets/items/gravestone.png",
+          "qty": 1
+        },
+        {
+          "name": "Slender candle",
+          "icon": "assets/items/slendercandle.png",
+          "qty": 2
+        },
+        {
+          "name": "Plated food",
+          "icon": "assets/items/platedfood.png",
           "qty": 1
         }
       ]
@@ -30675,27 +30555,6 @@
         }
       ]
     },
-    "graveoffering": {
-      "name": "Grave offering",
-      "flavor": "Candles and plated food placed silently before a gravestone. Pretty creepy…",
-      "reqs": [
-        {
-          "name": "Gravestone",
-          "icon": "assets/items/gravestone.png",
-          "qty": 1
-        },
-        {
-          "name": "Slender candle",
-          "icon": "assets/items/slendercandle.png",
-          "qty": 2
-        },
-        {
-          "name": "Plated food",
-          "icon": "assets/items/platedfood.png",
-          "qty": 1
-        }
-      ]
-    },
     "cozyloghandicrafts": {
       "name": "Cozy log handicrafts",
       "flavor": "This space is packed with wooden furniture. It feels almost like you're in a mountain cabin",
@@ -30717,6 +30576,22 @@
         }
       ]
     },
+    "piping-hotlava": {
+      "name": "Piping-hot lava",
+      "flavor": "Nothin' but piping-hot lava here! Fire-type Pokémon simply can't resist visiting",
+      "reqs": [
+        {
+          "name": "Molten rock",
+          "icon": "assets/items/moltenrock.png",
+          "qty": 1
+        },
+        {
+          "name": "Lava",
+          "icon": "assets/items/lava.png",
+          "qty": 2
+        }
+      ]
+    },
     "all-grown-upmakeupstand": {
       "name": "All-grown-up makeup stand",
       "flavor": "Before you head out, look in the mirror and choose your look for the day!",
@@ -30735,22 +30610,6 @@
           "name": "Seat (any)",
           "icon": null,
           "qty": 1
-        }
-      ]
-    },
-    "piping-hotlava": {
-      "name": "Piping-hot lava",
-      "flavor": "Nothin' but piping-hot lava here! Fire-type Pokémon simply can't resist visiting",
-      "reqs": [
-        {
-          "name": "Molten rock",
-          "icon": "assets/items/moltenrock.png",
-          "qty": 1
-        },
-        {
-          "name": "Lava",
-          "icon": "assets/items/lava.png",
-          "qty": 2
         }
       ]
     },
@@ -30813,6 +30672,22 @@
         }
       ]
     },
+    "jawfossildisplay": {
+      "name": "Jaw Fossil display",
+      "flavor": "A display of an ancient Pokémon fossil. It features a piece of a jawbone that could crush anything,",
+      "reqs": [
+        {
+          "name": "Pedestal",
+          "icon": "assets/items/pedestal.png",
+          "qty": 1
+        },
+        {
+          "name": "Jaw Fossil",
+          "icon": "assets/items/jawfossil.png",
+          "qty": 1
+        }
+      ]
+    },
     "despotfossildisplay": {
       "name": "Despot fossil display",
       "flavor": "A display of ancient Pokémon fossils. This fine skeletal specimen was once the ruler of the land.",
@@ -30844,22 +30719,6 @@
         }
       ]
     },
-    "jawfossildisplay": {
-      "name": "Jaw Fossil display",
-      "flavor": "A display of an ancient Pokémon fossil. It features a piece of a jawbone that could crush anything,",
-      "reqs": [
-        {
-          "name": "Pedestal",
-          "icon": "assets/items/pedestal.png",
-          "qty": 1
-        },
-        {
-          "name": "Jaw Fossil",
-          "icon": "assets/items/jawfossil.png",
-          "qty": 1
-        }
-      ]
-    },
     "sailfossildisplay": {
       "name": "Sail Fossil display",
       "flavor": "A display of an ancient Pokémon fossil. This piece of neck sail was once frozen in ice.",
@@ -30873,27 +30732,6 @@
           "name": "Sail Fossil",
           "icon": "assets/items/sailfossil.png",
           "qty": 1
-        }
-      ]
-    },
-    "lovelyribboncake": {
-      "name": "Lovely ribbon cake",
-      "flavor": "The large ribbon and heart decorations make this cake look quite lovely. It tastes incredibly sweet.",
-      "reqs": [
-        {
-          "name": "Seat",
-          "icon": "assets/items/seat.png",
-          "qty": 1
-        },
-        {
-          "name": "Table",
-          "icon": "assets/items/table.png",
-          "qty": 1
-        },
-        {
-          "name": "Ribbon Cake",
-          "icon": "assets/items/ribboncake.png",
-          "qty": null
         }
       ]
     },
@@ -30920,6 +30758,27 @@
           "name": "Tundra fossil (tail)",
           "icon": null,
           "qty": 1
+        }
+      ]
+    },
+    "lovelyribboncake": {
+      "name": "Lovely ribbon cake",
+      "flavor": "The large ribbon and heart decorations make this cake look quite lovely. It tastes incredibly sweet.",
+      "reqs": [
+        {
+          "name": "Seat",
+          "icon": "assets/items/seat.png",
+          "qty": 1
+        },
+        {
+          "name": "Table",
+          "icon": "assets/items/table.png",
+          "qty": 1
+        },
+        {
+          "name": "Ribbon Cake",
+          "icon": "assets/items/ribboncake.png",
+          "qty": null
         }
       ]
     },
@@ -30986,27 +30845,6 @@
         }
       ]
     },
-    "givemesomethinggoodtoeat": {
-      "name": "Give me something good to eat",
-      "flavor": "Trickster ghosts have been eyeing these delicious sweets",
-      "reqs": [
-        {
-          "name": "Table (any)",
-          "icon": null,
-          "qty": 1
-        },
-        {
-          "name": "Candy bucket",
-          "icon": "assets/items/candybucket.png",
-          "qty": 1
-        },
-        {
-          "name": "Ghost smoke projector",
-          "icon": "assets/items/ghostsmokeprojector.png",
-          "qty": 1
-        }
-      ]
-    },
     "creepypumpkins": {
       "name": "Creepy pumpkins",
       "flavor": "Pokémon may be drawn here by the mysterious light",
@@ -31024,6 +30862,27 @@
         {
           "name": "Pumpkin lantern tower",
           "icon": "assets/items/pumpkinlanterntower.png",
+          "qty": 1
+        }
+      ]
+    },
+    "givemesomethinggoodtoeat": {
+      "name": "Give me something good to eat",
+      "flavor": "Trickster ghosts have been eyeing these delicious sweets",
+      "reqs": [
+        {
+          "name": "Table (any)",
+          "icon": null,
+          "qty": 1
+        },
+        {
+          "name": "Candy bucket",
+          "icon": "assets/items/candybucket.png",
+          "qty": 1
+        },
+        {
+          "name": "Ghost smoke projector",
+          "icon": "assets/items/ghostsmokeprojector.png",
           "qty": 1
         }
       ]
@@ -31107,6 +30966,22 @@
         }
       ]
     },
+    "vendingmachinebreakarea": {
+      "name": "Vending machine break area",
+      "flavor": "A long bench beside a vending machine. Pokémon might swing by to take a breather.",
+      "reqs": [
+        {
+          "name": "Vending machine",
+          "icon": "assets/items/vendingmachine.png",
+          "qty": 1
+        },
+        {
+          "name": "Seat (Wide)",
+          "icon": null,
+          "qty": 1
+        }
+      ]
+    },
     "elegantconcert": {
       "name": "Elegant concert",
       "flavor": "A harp that gleams in the lamplight. Try strumming a melody inspired by the ocean.",
@@ -31125,22 +31000,6 @@
           "name": "Shell lamp",
           "icon": "assets/items/shelllamp.png",
           "qty": 2
-        }
-      ]
-    },
-    "vendingmachinebreakarea": {
-      "name": "Vending machine break area",
-      "flavor": "A long bench beside a vending machine. Pokémon might swing by to take a breather.",
-      "reqs": [
-        {
-          "name": "Vending machine",
-          "icon": "assets/items/vendingmachine.png",
-          "qty": 1
-        },
-        {
-          "name": "Seat (Wide)",
-          "icon": null,
-          "qty": 1
         }
       ]
     },
@@ -31428,22 +31287,6 @@
         }
       ]
     },
-    "accessoryshop": {
-      "name": "Accessory shop",
-      "flavor": "A shop where a Pokémon who likes fahion will show off accessories!",
-      "reqs": [
-        {
-          "name": "School handbag",
-          "icon": "assets/items/schoolhandbag.png",
-          "qty": 1
-        },
-        {
-          "name": "Table (any)",
-          "icon": null,
-          "qty": 4
-        }
-      ]
-    },
     "sweetsoverload": {
       "name": "Sweets overload",
       "flavor": "Being surrounded by all this sweet furniture will make you want to take your sweet time!",
@@ -31462,6 +31305,22 @@
           "name": "Sweet seat",
           "icon": "assets/items/sweetseat.png",
           "qty": 1
+        }
+      ]
+    },
+    "accessoryshop": {
+      "name": "Accessory shop",
+      "flavor": "A shop where a Pokémon who likes fahion will show off accessories!",
+      "reqs": [
+        {
+          "name": "School handbag",
+          "icon": "assets/items/schoolhandbag.png",
+          "qty": 1
+        },
+        {
+          "name": "Table (any)",
+          "icon": null,
+          "qty": 4
         }
       ]
     },
@@ -31569,6 +31428,27 @@
         }
       ]
     },
+    "bestbreadbakery": {
+      "name": "Best bread bakery",
+      "flavor": "Prepare some side dishes while you wait for bread to finish baking.",
+      "reqs": [
+        {
+          "name": "Bread oven",
+          "icon": "assets/items/breadoven.png",
+          "qty": 1
+        },
+        {
+          "name": "Counter",
+          "icon": "assets/items/counter.png",
+          "qty": 2
+        },
+        {
+          "name": "Plated food",
+          "icon": "assets/items/platedfood.png",
+          "qty": 1
+        }
+      ]
+    },
     "oversizeddumpingground": {
       "name": "Oversized dumping ground",
       "flavor": "A dumping ground where you can even throw away large items. Unwanted appliances can go here!",
@@ -31595,43 +31475,6 @@
         }
       ]
     },
-    "bestbreadbakery": {
-      "name": "Best bread bakery",
-      "flavor": "Prepare some side dishes while you wait for bread to finish baking.",
-      "reqs": [
-        {
-          "name": "Bread oven",
-          "icon": "assets/items/breadoven.png",
-          "qty": 1
-        },
-        {
-          "name": "Counter",
-          "icon": "assets/items/counter.png",
-          "qty": 2
-        },
-        {
-          "name": "Plated food",
-          "icon": "assets/items/platedfood.png",
-          "qty": 1
-        }
-      ]
-    },
-    "glowingstageforthree": {
-      "name": "Glowing stage for three",
-      "flavor": "A shiny stage perfect for a trio. Gather everyone and get singing!",
-      "reqs": [
-        {
-          "name": "Standing mic",
-          "icon": "assets/items/standingmic.png",
-          "qty": 3
-        },
-        {
-          "name": "Wireless power-transmitter post",
-          "icon": "assets/items/wirelesspower-transmitterpost.png",
-          "qty": 3
-        }
-      ]
-    },
     "creepywhiterocks": {
       "name": "Creepy white rocks",
       "flavor": "The thick moss near the stalagmites and the long glowing lantern create a slightly creepy vibe.",
@@ -31655,6 +31498,22 @@
           "name": "Lantern",
           "icon": "assets/items/lantern.png",
           "qty": 1
+        }
+      ]
+    },
+    "glowingstageforthree": {
+      "name": "Glowing stage for three",
+      "flavor": "A shiny stage perfect for a trio. Gather everyone and get singing!",
+      "reqs": [
+        {
+          "name": "Standing mic",
+          "icon": "assets/items/standingmic.png",
+          "qty": 3
+        },
+        {
+          "name": "Wireless power-transmitter post",
+          "icon": "assets/items/wirelesspower-transmitterpost.png",
+          "qty": 3
         }
       ]
     },
